@@ -1,12 +1,29 @@
 {
   "dimension": "backrooms:level_588",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_37",
-      "desc": "若在该层级的一座金字塔状结构体顶端的床铺上入睡，将进入Level 37",
-      "weight": 3
+      "desc": "睡在金字塔頂端的那張床上",
+      "trigger": "kneel:cloud_pillow"
+    },
+    {
+      "how": "noclip",
+      "to": "backrooms:level_220",
+      "desc": "切進結構體的牆裡"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_299",
+      "desc": "藍色的絲綢簾子後面",
+      "trigger": "in:blue_silk"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_371",
+      "desc": "泡在池子裡，不要起來",
+      "trigger": "swim"
     }
   ]
 }

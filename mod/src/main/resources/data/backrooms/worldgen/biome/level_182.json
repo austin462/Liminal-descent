@@ -8,6 +8,7 @@
     "water_color": 9091232,
     "water_fog_color": 1714722,
     "grass_color": 5020220,
+    "foliage_color": 4293683,
     "mood_sound": {
       "sound": "minecraft:ambient.cave",
       "tick_delay": 6000,

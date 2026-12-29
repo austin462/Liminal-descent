@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "3700CB17D8B71335"
-			icon: { id: "minecraft:black_concrete" }
+			icon: { id: "backrooms:noneuclid_sign" }
 			shape: "circle"
 			x: 0.0d
 			y: 0.0d

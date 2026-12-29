@@ -1,24 +1,27 @@
 {
   "dimension": "backrooms:level_557",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_195",
-      "desc": "切出通常会来到Level 195，Level 365或者Level 725",
-      "weight": 6
+      "desc": "摸到世界的邊緣：一面會反光的玻璃",
+      "weight": 8,
+      "trigger": "touch:globe_glass"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_365",
-      "desc": "切出通常会来到Level 195，Level 365或者Level 725",
-      "weight": 6
+      "desc": "摸到世界的邊緣",
+      "weight": 8,
+      "trigger": "touch:globe_glass"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_725",
-      "desc": "切出通常会来到Level 195，Level 365或者Level 725",
-      "weight": 6
+      "desc": "摸到世界的邊緣",
+      "weight": 2,
+      "trigger": "touch:globe_glass"
     }
   ]
 }

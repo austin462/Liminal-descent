@@ -27,7 +27,8 @@
       "how": "special",
       "to": "backrooms:level_515",
       "desc": "從山頂跳下去",
-      "trigger": "leap"
+      "trigger": "leap",
+      "weight": 4
     }
   ]
 }

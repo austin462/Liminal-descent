@@ -744,6 +744,7 @@ for k, d in {"moon": dim(False, 0.55, 18000, INDOOR_SKY),        # 24：黑色�
              "blank": dim(False, 0.85, 18000, INDOOR_SKY),       # 138、155：一片白
              "gloom": dim(True, 0.14, 13800, INDOOR_SKY),        # 28、42：沒有太陽的微光
              "sky_day": dim(True, 0.0, 5000, REAL_SKY),
+             "luminous": dim(True, 0.7, 5000, INDOOR_SKY),       # 544：光從整片天空照下來，沒有影子
              "dusk": dim(True, 0.08, 13150, REAL_SKY),           # 39：永恆的黃昏
              "sunset": dim(True, 0.05, 12300, REAL_SKY),         # 48：晴朗的日落
              "moonsea": dim(True, 0.22, 18000, REAL_SKY),        # 59、73：永恆的滿月
@@ -760,8 +761,9 @@ import levels_101_200  # noqa: E402
 import levels_201_300  # noqa: E402
 import levels_301_400  # noqa: E402
 import levels_401_500  # noqa: E402
+import levels_501_600  # noqa: E402
 import levels_901_999  # noqa: E402
-OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_901_999.build(E, S)
+OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_501_600.build(E, S) | levels_901_999.build(E, S)
 
 for lid, r in WIKI.items():
     n = r["n"]
@@ -776,6 +778,7 @@ for lid, r in WIKI.items():
     if own:
         kind = own["kind"]
         dtype = own.get("dtype", "liminal")
+        assert dtype in ("liminal", "poolrooms", "bright", "outdoor_night", "outdoor_day", "outdoor_stars", "dawn") or os.path.exists(os.path.join(RES, f"data/{NS}/dimension_type/{dtype}.json")), f"{lid} 的 dtype 不存在：{dtype}"
         outdoor = kind in ("OCEAN", "FOREST", "DESERT", "SNOW", "CITY", "FIELD")
         fog = own["fog"]
         PLACEHOLDERS[lid].update({"kind": kind, "fog": fog, "far": own["far"]} | ({"drain": own["drain"]} if "drain" in own else {}))
@@ -786,7 +789,7 @@ for lid, r in WIKI.items():
     w(f"data/{NS}/worldgen/biome/{lid}.json", {
         "has_precipitation": False, "temperature": 0.8, "downfall": 0.0,
         "effects": {"fog_color": fog, "sky_color": own.get("sky", fog) if own else 0x9CB8D8 if outdoor and not r["night"] else fog,
-                    "water_color": (own or {}).get("water", 0x3F5A4A), "water_fog_color": 0x1A2A22, "grass_color": (own or {}).get("grass", 0x8AA860),
+                    "water_color": (own or {}).get("water", 0x3F5A4A), "water_fog_color": 0x1A2A22, "grass_color": (own or {}).get("grass", 0x8AA860), **({"foliage_color": sum(int((own["grass"] >> s & 255) * 0.86) << s for s in (0, 8, 16))} if own and "grass" in own else {}),
                     "mood_sound": {"sound": "minecraft:ambient.cave", "tick_delay": 6000, "block_search_extent": 8, "offset": 2.0},
                     **({"ambient_sound": f"{NS}:ambient.{own['ambient']}"} if own and own.get("ambient") else {})},
         "spawners": {}, "spawn_costs": {}, "carvers": {}, "features": [],
@@ -992,6 +995,43 @@ MSG = {
     "boss.hint.whirl": ("The current is pulling you in. Get out while you can.", "水流正把你往裡面拉。趁還走得掉快離開。"),
     "push.thin": ("The wall is giving way…", "牆在往後退……", "墙在往后退……"),
     "hazard.trench": ("Rifles in no man's land have found you. GET BACK IN THE TRENCH.", "無人區的步槍已經瞄準你了。快回戰壕裡！", "无人区的步枪已经瞄准你了。快回战壕里！"),
+    "hazard.hot_servers": ("The heat off the servers makes your head swim.", "伺服器吹出來的熱風讓你頭暈。", "服务器吹出来的热风让你头晕。"),
+    "hazard.wires": ("Cables are tightening around your ankles.", "電線正纏上你的腳踝。", "电线正缠上你的脚踝。"),
+    "hazard.hate_door": ("HATE. A bulkhead slams somewhere behind you.", "恨。身後某處的艙門重重關上。", "恨。身后某处的舱门重重关上。"),
+    "hazard.hate_floor": ("The floor plates hum. It is running current through them.", "地板在嗡嗡響。它通了電。", "地板在嗡嗡响。它通了电。"),
+    "hazard.hate_air": ("It is taking the air away.", "它正在抽走空氣。", "它正在抽走空气。"),
+    "hazard.hate_core": ("Your skin prickles. The canisters are very close.", "皮膚刺刺的。那圈容器離你很近。", "皮肤刺刺的。那圈容器离你很近。"),
+    "hazard.corn": ("Something moves in the corn, exactly when you do.", "玉米裡有東西在動。你動，它就動。", "玉米里有东西在动。你动，它就动。"),
+    "hazard.sos": ("... --- ...", "… ─ ─ ─ …", "… ─ ─ ─ …"),
+    "hazard.sos_dizzy": ("The corridor sways.", "走廊在晃。", "走廊在晃。"),
+    "hazard.sos_cough": ("You cough up something soft and grey.", "你咳出了一點軟軟的、灰色的東西。", "你咳出了一点软软的、灰色的东西。"),
+    "hazard.sos_tall": ("The ceiling is further away than before. Or you are smaller.", "天花板比剛才遠了。還是你變小了。", "天花板比刚才远了。还是你变小了。"),
+    "hazard.sos_feather": ("There are feathers under your sleeves.", "袖子底下長出了羽毛。", "袖子底下长出了羽毛。"),
+    "hazard.plague": ("Your throat burns. You have caught something here.", "喉嚨在燒。你在這裡染上了什麼。", "喉咙在烧。你在这里染上了什么。"),
+    "hazard.entity_9": ("ENTITY_TYPE=9 is standing on the road.", "ENTITY_TYPE=9 站在公路上。", "ENTITY_TYPE=9 站在公路上。"),
+    "hazard.ignition": ("The ground beneath the engines is still hot.", "引擎底下的地面還是燙的。", "引擎底下的地面还是烫的。"),
+    "hazard.abyss_white": ("Far above, the sky turns white.", "很高很高的地方，天空變白了。", "很高很高的地方，天空变白了。"),
+    "hazard.abyss_black": ("The sky goes out. The shadows come off the walls.", "天空熄了。影子從牆上走下來。", "天空熄了。影子从墙上走下来。"),
+    "hazard.one_eye": ("'Sit down,' it says, without a mouth. 'We have time.'", "「坐吧。」牠沒有嘴，卻說了話。「我們有的是時間。」", "“坐吧。”它没有嘴，却说了话。“我们有的是时间。”"),
+    "hazard.fountain": ("The fountain water tastes sweet. You are suddenly starving.", "噴泉的水是甜的。你忽然好餓。", "喷泉的水是甜的。你忽然好饿。"),
+    "hazard.film": ("You forgot to blink. You are watching yourself walk.", "你忘了眨眼。你正在看著自己走路。", "你忘了眨眼。你正在看着自己走路。"),
+    "hazard.bleed": ("It smells the blood. Every blade in the walls starts to turn.", "它聞到血了。牆裡每一片鋸子都開始轉動。", "它闻到血了。墙里每一片锯子都开始转动。"),
+    "hazard.bored": ("The heartbeat slows. It is losing interest.", "心跳聲慢了下來。它開始覺得無聊。", "心跳声慢了下来。它开始觉得无聊。"),
+    "hazard.vines": ("Vines have grown over your feet. Keep moving.", "藤蔓長過了你的腳背。不要停下來。", "藤蔓长过了你的脚背。不要停下来。"),
+    "hazard.star_fall": ("A star is falling. It is falling here.", "有一顆星星掉下來了。朝你這裡。", "有一颗星星掉下来了。朝你这里。"),
+    "hazard.ascend": ("Your heels leave the ground. How beautiful.", "腳跟離開了地面。真美。", "脚跟离开了地面。真美。"),
+    "hazard.sticky_air": ("The air is thick as glue. You feel dizzy.", "空氣黏得像膠水。頭好暈。", "空气黏得像胶水。头好晕。"),
+    "hazard.blue_rain": ("The blue rain runs down your neck. Someone is knocking on a window.", "藍色的雨流進你的衣領。有人在敲窗戶。", "蓝色的雨流进你的衣领。有人在敲窗户。"),
+    "hazard.hate_puddle": ("The puddle hates you.", "那灘水在恨你。", "那滩水在恨你。"),
+    "hazard.dark_shift": ("DARK SHIFT. The lights go out one ward at a time.", "黑暗輪班。燈一間一間熄掉。", "黑暗轮班。灯一间一间熄掉。"),
+    "hazard.mold": ("You are breathing spores.", "你正在吸進孢子。", "你正在吸进孢子。"),
+    "hazard.no_machine": ("Your light dies in your hand. Nothing with a battery works here.", "手裡的燈熄了。這裡沒有任何機器能動。", "手里的灯熄了。这里没有任何机器能动。"),
+    "hazard.rams": ("Three sheep are looking at you.", "三頭羊在看著你。", "三头羊在看着你。"),
+    "hazard.lost_data": ("[data missing]", "［資料遺失］", "［数据丢失］"),
+    "hazard.addict": ("There is no reason to leave.", "沒有任何理由要離開。", "没有任何理由要离开。"),
+    "hazard.glass_light": ("Every light in here has moved.", "所有的光都換了位置。", "所有的光都换了位置。"),
+    "hazard.nadir": ("Nadir is pulling at you.", "Nadir 正在把你往下拉。", "Nadir 正在把你往下拉。"),
+    "hazard.room_sign": ("The sign says you are on floor -01.1.", "牌子上寫著：你在 -01.1 樓。", "牌子上写着：你在 -01.1 楼。"),
     "flight.wait": ("Flight to Level %s is not boarding yet. Please wait %s s.", "前往 Level %s 的航班尚未開始登機，請再等候 %s 秒。"),
     "matrix.sit": ("You sit down. It is very quiet.", "你坐了下來。非常安靜。"),
     "matrix.sit_more": ("Your thoughts start to blur. Keep sitting.", "思緒開始變得模糊。再坐一會兒。"),

@@ -1,41 +1,47 @@
 {
   "dimension": "backrooms:level_532",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
       "how": "door",
       "to": "backrooms:level_78",
-      "desc": "标有星星图案的门通向Level 78",
+      "desc": "刻著星星的門",
       "style": "metal",
-      "weight": 3
+      "weight": 4
     },
     {
       "how": "door",
       "to": "backrooms:level_117",
-      "desc": "标有书籍图像的门通向Level 117",
-      "style": "metal",
-      "weight": 3
+      "desc": "刻著書的門",
+      "style": "dark_wood",
+      "weight": 4
     },
     {
       "how": "door",
       "to": "backrooms:level_112",
-      "desc": "一扇标有被划掉的大脑图像的门通向Level 112",
-      "style": "metal",
-      "weight": 3
+      "desc": "刻著打叉大腦的門",
+      "style": "white",
+      "weight": 4
     },
     {
       "how": "door",
       "to": "backrooms:level_584",
-      "desc": "标有十字图形的门通向Level 584",
-      "style": "metal",
-      "weight": 3
+      "desc": "刻著十字的門",
+      "style": "rusty"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_155",
+      "desc": "刻著火花的門",
+      "style": "blue",
+      "weight": 4
     },
     {
       "how": "door",
       "to": "backrooms:level_404",
-      "desc": "一扇没有标记的门通向 level 404",
-      "style": "metal",
-      "weight": 3
+      "desc": "沒有任何記號的門",
+      "style": "wooden",
+      "weight": 4
     }
   ]
 }

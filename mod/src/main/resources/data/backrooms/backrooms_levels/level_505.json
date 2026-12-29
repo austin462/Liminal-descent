@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_505",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "機器核心正下方的斜坡。沒有人知道它通到哪裡",
+      "trigger": "on:machine_ramp"
+    }
+  ]
 }

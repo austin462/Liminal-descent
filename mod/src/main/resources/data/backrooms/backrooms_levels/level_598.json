@@ -1,36 +1,61 @@
 {
   "dimension": "backrooms:level_598",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_7",
-      "desc": "藉由对在层级内的自然水体切出会到达以水为主的层级，像是Level 7与leve…",
-      "weight": 3
+      "desc": "洞裡天然的水池",
+      "trigger": "swim",
+      "weight": 4
     },
     {
-      "how": "other",
+      "how": "special",
+      "to": "backrooms:level_37",
+      "desc": "洞裡天然的水池",
+      "trigger": "swim",
+      "weight": 4
+    },
+    {
+      "how": "door",
       "to": "backrooms:level_11_3",
-      "desc": "藉由层级内闪烁着红光的建筑到达Level 11.3",
-      "weight": 3
+      "desc": "閃著紅光的房子",
+      "style": "rusty",
+      "weight": 4
     },
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_711",
-      "desc": "藉由层级内的废弃船骸可以进入Level 711",
-      "weight": 3
+      "desc": "卡在玻璃裡的船骸",
+      "trigger": "in:ship_hatch"
     },
     {
-      "how": "noclip",
+      "how": "special",
+      "to": "backrooms:level_75",
+      "desc": "一灘會流動的金屬",
+      "trigger": "on:gallium",
+      "weight": 4
+    },
+    {
+      "how": "special",
       "to": "backrooms:level_197",
-      "desc": "在该层级内发现绿松石水晶，即可在这里切入Level 197的绿松石水晶区",
-      "weight": 3
+      "desc": "綠松石色的水晶",
+      "trigger": "touch:turquoise_crystal",
+      "weight": 4
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_260",
-      "desc": "如果在光源呈现某种类似极光的幽绿色调时，进行切出并成功会到达Level 260",
-      "weight": 3
+      "desc": "像極光一樣綠的光",
+      "trigger": "touch:maze_mirror",
+      "weight": 4
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_399",
+      "desc": "一輛被玻璃凍住的巴士",
+      "trigger": "sit:seat_blue:8",
+      "weight": 4
     }
   ]
 }

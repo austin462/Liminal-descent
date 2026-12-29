@@ -187,3 +187,7 @@ def draw(T, base, rng, block_dir):
     a[13, 3:13] = (30, 30, 34); T("brain_terminal", a)
     import textures_400
     textures_400.draw(T, base, rng)
+    import textures_500
+    textures_500.draw(T, base, rng)
+    import textures_600
+    textures_600.draw(T, base, rng)

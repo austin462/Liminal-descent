@@ -1,5 +1,30 @@
 {
   "dimension": "backrooms:level_566",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_522",
+      "desc": "廠房底下的金屬門",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_123",
+      "desc": "廠房底下的生鏽鐵門",
+      "style": "rusty"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_56",
+      "desc": "廠房底下的白門",
+      "style": "white"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_150",
+      "desc": "廠房底下的藍門",
+      "style": "blue"
+    }
+  ]
 }

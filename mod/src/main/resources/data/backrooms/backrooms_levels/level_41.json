@@ -13,7 +13,8 @@
       "how": "door",
       "to": "backrooms:level_515",
       "desc": "倒置太空梭的助推器噴嘴",
-      "style": "vent"
+      "style": "vent",
+      "weight": 4
     },
     {
       "how": "door",

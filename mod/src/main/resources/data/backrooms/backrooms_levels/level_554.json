@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_554",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "等它玩膩了，牆上會多出一扇門",
+      "style": "metal"
+    }
+  ]
 }

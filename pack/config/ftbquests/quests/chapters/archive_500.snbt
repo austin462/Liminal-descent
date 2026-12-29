@@ -34,7 +34,7 @@
 		}
 		{
 			id: "2210456E81F85A2E"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:hot_server" }
 			shape: "circle"
 			x: 3.0d
 			y: 0.0d
@@ -67,7 +67,7 @@
 		}
 		{
 			id: "0591DFE7DB716871"
-			icon: { id: "backrooms:rusty_pipes" }
+			icon: { id: "backrooms:rad_canister" }
 			shape: "circle"
 			x: 7.5d
 			y: 0.0d
@@ -100,7 +100,7 @@
 		}
 		{
 			id: "1ADE8B037A2B8BB1"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "minecraft:wheat" }
 			shape: "circle"
 			x: 12.0d
 			y: 0.0d
@@ -122,7 +122,7 @@
 		}
 		{
 			id: "6BC8A7A8DF96DABC"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:grey_sparrow" }
 			shape: "circle"
 			x: 0.0d
 			y: 1.75d
@@ -133,7 +133,7 @@
 		}
 		{
 			id: "4C3C8B5C49A721B2"
-			icon: { id: "minecraft:white_bed" }
+			icon: { id: "backrooms:op_table" }
 			shape: "circle"
 			x: 1.5d
 			y: 1.75d
@@ -144,7 +144,7 @@
 		}
 		{
 			id: "623F4E358C2B0E10"
-			icon: { id: "minecraft:oak_door" }
+			icon: { id: "backrooms:type_label_0" }
 			shape: "circle"
 			x: 3.0d
 			y: 1.75d
@@ -177,7 +177,7 @@
 		}
 		{
 			id: "7E3EBACABA4CD991"
-			icon: { id: "backrooms:rusty_pipes" }
+			icon: { id: "backrooms:rocket_white" }
 			shape: "circle"
 			x: 7.5d
 			y: 1.75d
@@ -232,7 +232,7 @@
 		}
 		{
 			id: "015ABFCB2B503F6C"
-			icon: { id: "minecraft:barrel" }
+			icon: { id: "backrooms:container_blue" }
 			shape: "circle"
 			x: 0.0d
 			y: 3.5d
@@ -254,7 +254,7 @@
 		}
 		{
 			id: "3D36A31321EEC10C"
-			icon: { id: "backrooms:rusty_pipes" }
+			icon: { id: "backrooms:tech_junk" }
 			shape: "circle"
 			x: 3.0d
 			y: 3.5d
@@ -364,7 +364,7 @@
 		}
 		{
 			id: "5CAB330F1FCBF02B"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:ash_jar" }
 			shape: "circle"
 			x: 3.0d
 			y: 5.25d
@@ -452,7 +452,7 @@
 		}
 		{
 			id: "24811E10FA0E4A1F"
-			icon: { id: "backrooms:mall_shutter" }
+			icon: { id: "backrooms:gift_shirt" }
 			shape: "circle"
 			x: 0.0d
 			y: 7.0d
@@ -496,7 +496,7 @@
 		}
 		{
 			id: "5472FB1A9BC67740"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:luminary" }
 			shape: "circle"
 			x: 6.0d
 			y: 7.0d

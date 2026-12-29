@@ -1,5 +1,47 @@
 {
   "dimension": "backrooms:level_544",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_162",
+      "desc": "一排古老的石拱門底下",
+      "style": "wooden",
+      "weight": 4
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_170",
+      "desc": "水泥峭壁裡，掛著鎖的鐵艙口",
+      "trigger": "on:rust_hatch",
+      "weight": 4
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_834",
+      "desc": "半埋的水泥箱涵盡頭",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_299",
+      "desc": "&c扭曲的鐵樓梯上的防火門。單向，而且致命",
+      "style": "rusty",
+      "weight": 1.6
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_350",
+      "desc": "貼著會變色的巨岩",
+      "weight": 1.6,
+      "trigger": "touch:opal_rock"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_246",
+      "desc": "爬滿藤蔓的鐘樓",
+      "weight": 2.0,
+      "trigger": "touch:clock_dial"
+    }
+  ]
 }

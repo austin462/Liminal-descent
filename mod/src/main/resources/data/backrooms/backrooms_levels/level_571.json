@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_571",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_511",
+      "desc": "五樓黑霧裡的鐵門",
+      "style": "metal"
+    }
+  ]
 }

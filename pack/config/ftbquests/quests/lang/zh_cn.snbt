@@ -2183,7 +2183,7 @@
 	task.52F9275B2A67403A.title: "抵达 Level 501"
 	quest.2210456E81F85A2E.title: "Level 502「灵魂服务器」"
 	quest.2210456E81F85A2E.quest_subtitle: "M.E.G. 层级档案"
-	quest.2210456E81F85A2E.quest_desc: ["{image:backrooms:textures/card/a23803379fab.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l少量实体&r", "", "Level 502是一个无限且封闭的服务器机房。这些服务器在不断地运转且摸起来正过热。迄今为止，所有连接到这些服务器的尝试都失败了。这些服务器排列成了一座迷宫。这里会不定期地发生一种叫做热浪的事件。热浪是一种表现为Level 502的服务器突然且毫无提示地开始加热到40摄氏度左右的事件。这样的热量会持续2-4小时，经常导致流浪者中暑或热晕厥（即昏厥）。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2210456E81F85A2E.quest_desc: ["{image:backrooms:textures/card/a23803379fab.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l少量实体&r", "", "Level 502是一个无限且封闭的服务器机房。这些服务器在不断地运转且摸起来正过热。迄今为止，所有连接到这些服务器的尝试都失败了。这些服务器排列成了一座迷宫。这里会不定期地发生一种叫做热浪的事件。热浪是一种表现为Level 502的服务器突然且毫无提示地开始加热到40摄氏度左右的事件。这样的热量会持续2-4小时，经常导致流浪者中暑或热晕厥（即昏厥）。", "", "过热的机房迷宫。&c热风会让你昏倒，电线会做剩下的事。&r中间那座黑色方尖碑里关著什么。", "", "&a&l纪录过的走法&r", "・找一台还开著的终端机，试著连进伺服器。成功的机会很小", "・跳进方尖碑周围的洞", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.016A40C9FF1C9955.title: "抵达 Level 502"
 	quest.68EE9535E5AF4910.title: "Level 503「！！此页面不存在！！」"
 	quest.68EE9535E5AF4910.quest_subtitle: "M.E.G. 层级档案"
@@ -2195,7 +2195,7 @@
 	task.059E916ABEC08003.title: "抵达 Level 504"
 	quest.0591DFE7DB716871.title: "Level 505「憎恶机器」"
 	quest.0591DFE7DB716871.quest_subtitle: "M.E.G. 层级档案"
-	quest.0591DFE7DB716871.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "约四平方英里的封闭通道与维修走廊，钢墙藏在外露的管线后面，管道会泄漏乙醇，切勿点火。中心是一台“恨着的机器”。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0591DFE7DB716871.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "约四平方英里的封闭通道与维修走廊，钢墙藏在外露的管线后面，管道会泄漏乙醇，切勿点火。中心是一台“恨着的机器”。", "", "&c恨。&r一整座机器都在恨你：它关门、通电、抽走空气。", "", "&a&l纪录过的走法&r", "・机器核心正下方的斜坡。没有人知道它通到哪里", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.242CB56407274480.title: "抵达 Level 505"
 	quest.11A00C692FEF5B40.title: "Level 506（尚无记录）"
 	quest.11A00C692FEF5B40.quest_subtitle: "M.E.G. 层级档案"
@@ -2207,7 +2207,7 @@
 	task.24559ACF14FABC2A.title: "抵达 Level 507"
 	quest.1ADE8B037A2B8BB1.title: "Level 508「玉米迷宫」"
 	quest.1ADE8B037A2B8BB1.quest_subtitle: "M.E.G. 层级档案"
-	quest.1ADE8B037A2B8BB1.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "一座玉米迷宫，密集的玉米朝各个方向延伸到看不见的远方。白天天空湛蓝，之后会变成黑夜。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1ADE8B037A2B8BB1.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "一座玉米迷宫，密集的玉米朝各个方向延伸到看不见的远方。白天天空湛蓝，之后会变成黑夜。", "", "一望无际的玉米迷宫。你大概是一个人。大概。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.33DD4CE8411A9F4E.title: "抵达 Level 508"
 	quest.62DB52B4C15FD23F.title: "Level 509（尚无记录）"
 	quest.62DB52B4C15FD23F.quest_subtitle: "M.E.G. 层级档案"
@@ -2215,15 +2215,15 @@
 	task.3EDE16F0EC8E3E68.title: "抵达 Level 509"
 	quest.6BC8A7A8DF96DABC.title: "Level 510「... --- ...」"
 	quest.6BC8A7A8DF96DABC.quest_subtitle: "M.E.G. 层级档案"
-	quest.6BC8A7A8DF96DABC.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "Level 510 由单调的灰色走廊构成，此类走廊呈无限重复分布，每条走廊的宽度与高度均为两米。该层级被认为具有与 Level 0 相似的孤立效应，因迄今为止，尚未在其中发现任何其他人类存在的痕迹。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.6BC8A7A8DF96DABC.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "Level 510 由单调的灰色走廊构成，此类走廊呈无限重复分布，每条走廊的宽度与高度均为两米。该层级被认为具有与 Level 0 相似的孤立效应，因迄今为止，尚未在其中发现任何其他人类存在的痕迹。", "", "两公尺宽的灰走廊，墙里一直有人在敲 SOS。&c不要在这里超过二十五分钟。", "", "&a&l纪录过的走法&r", "・走廊右边，有一条会发光的岔路", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.28D5DA53DFCB191F.title: "抵达 Level 510"
 	quest.4C3C8B5C49A721B2.title: "Level 511「疫病之源」"
 	quest.4C3C8B5C49A721B2.quest_subtitle: "M.E.G. 层级档案"
-	quest.4C3C8B5C49A721B2.quest_desc: ["{image:backrooms:textures/card/10d6d0b9aa67.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不稳定&r", "&#CC3333◆&r &l潜在危害常存&r", "", "Level 511的外观表现为无尽的医院走廊，房间与楼梯，并不遵循任何常规的布局构造。Level 511的所有房间几乎均为现代设计风格，无一不展现出距今不到五年的建筑结构与科技水平。漫长的走廊组成了Level 511的大部分空间，几米之内通常鲜少出现交叉路口及门道。而这些过道中的家具则仅有医疗担架与座椅。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4C3C8B5C49A721B2.quest_desc: ["{image:backrooms:textures/card/10d6d0b9aa67.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不稳定&r", "&#CC3333◆&r &l潜在危害常存&r", "", "Level 511的外观表现为无尽的医院走廊，房间与楼梯，并不遵循任何常规的布局构造。Level 511的所有房间几乎均为现代设计风格，无一不展现出距今不到五年的建筑结构与科技水平。漫长的走廊组成了Level 511的大部分空间，几米之内通常鲜少出现交叉路口及门道。而这些过道中的家具则仅有医疗担架与座椅。", "", "&c所有疫病的源头。&r走廊一条比一条怪，每一条的颜色都不一样。", "", "&a&l纪录过的走法&r", "・大厅里的玻璃双开门", "・门牌上的字读不通的房门", "・在空荡的大厅里待得太久", "・在同一条长廊里一直走", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.568D48D4C64F4E3C.title: "抵达 Level 511"
 	quest.623F4E358C2B0E10.title: "Level 512"
 	quest.623F4E358C2B0E10.quest_subtitle: "M.E.G. 层级档案"
-	quest.623F4E358C2B0E10.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "LEVEL_512是后室的第_513个层级。这一层级是由标准_结构的墙和地板以及天花板组成的.它在天天/月月/年年年年被发现.", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.623F4E358C2B0E10.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "LEVEL_512是后室的第_513个层级。这一层级是由标准_结构的墙和地板以及天花板组成的.它在天天/月月/年年年年被发现.", "", "系统自己生成的层级：一栋房子、一条公路、一片田，标签都还没撕掉。", "", "&a&l纪录过的走法&r", "・地下室里，地板还没写完的地方", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.7DEC518826888FE3.title: "抵达 Level 512"
 	quest.7E1E7A361A122892.title: "Level 513（尚无记录）"
 	quest.7E1E7A361A122892.quest_subtitle: "M.E.G. 层级档案"
@@ -2235,7 +2235,7 @@
 	task.4EBF6450951BEC30.title: "抵达 Level 514"
 	quest.7E3EBACABA4CD991.title: "Level 515「土星五号」"
 	quest.7E3EBACABA4CD991.quest_subtitle: "M.E.G. 层级档案"
-	quest.7E3EBACABA4CD991.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 515由其特殊结构——发射塔台39B——组成，有四条100m宽的水泥路以塔台为中心向四周延伸，并且这些路都与塔台的一侧完美对齐，延伸尽头未知。发射塔台39B上的“土星五号”火箭处于未发射状态。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7E3EBACABA4CD991.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 515由其特殊结构——发射塔台39B——组成，有四条100m宽的水泥路以塔台为中心向四周延伸，并且这些路都与塔台的一侧完美对齐，延伸尽头未知。发射塔台39B上的“土星五号”火箭处于未发射状态。", "", "发射塔台 39B。火箭还站在那里，爬得上去，里面有床。", "", "&a&l纪录过的走法&r", "・组装大楼一楼的电梯", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.74CCA89CA9CD43F6.title: "抵达 Level 515"
 	quest.4394134DFB9ED449.title: "Level 516（尚无记录）"
 	quest.4394134DFB9ED449.quest_subtitle: "M.E.G. 层级档案"
@@ -2255,7 +2255,7 @@
 	task.3257A8C23C77C881.title: "抵达 Level 519"
 	quest.015ABFCB2B503F6C.title: "Level 520「仓库」"
 	quest.015ABFCB2B503F6C.quest_subtitle: "M.E.G. 层级档案"
-	quest.015ABFCB2B503F6C.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "Level 520，又称仓库，是B.N.T.G.乃至整个后室名副其实的粮仓。无论需要什么——我们都有。货架工联合会正是维系物资流向最需要之处的生命线。本文档将让你熟悉本层级及我们的运作方式，确保你在仓库的过渡尽可能顺利且高效。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.015ABFCB2B503F6C.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "Level 520，又称仓库，是B.N.T.G.乃至整个后室名副其实的粮仓。无论需要什么——我们都有。货架工联合会正是维系物资流向最需要之处的生命线。本文档将让你熟悉本层级及我们的运作方式，确保你在仓库的过渡尽可能顺利且高效。", "", "搬架工的仓库：货柜里住著人，三十扇卷门通往三十个地方。", "", "&a&l纪录过的走法&r", "・装卸区北墙的三十扇卷门，每一扇通往不同的地方", "・还没登记过的卷门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.79A9110E515FC8AE.title: "抵达 Level 520"
 	quest.323C381C74D7A4EB.title: "Level 521（尚无记录）"
 	quest.323C381C74D7A4EB.quest_subtitle: "M.E.G. 层级档案"
@@ -2263,7 +2263,7 @@
 	task.537E6ADB8B72977A.title: "抵达 Level 521"
 	quest.3D36A31321EEC10C.title: "Level 522「后室机器人科技总部」"
 	quest.3D36A31321EEC10C.quest_subtitle: "M.E.G. 层级档案"
-	quest.3D36A31321EEC10C.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "一栋没有任何有机物的建筑，里面只有机械装置。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3D36A31321EEC10C.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "一栋没有任何有机物的建筑，里面只有机械装置。", "", "没有顶、没有底的钢铁大楼。每一间都堆满还在动的零件，窗外什么都没有。", "", "&a&l纪录过的走法&r", "・上面亮著 EXIT 的门", "・还会动的电梯", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.114229B2611B78F7.title: "抵达 Level 522"
 	quest.40BF389270215A70.title: "Level 523（尚无记录）"
 	quest.40BF389270215A70.quest_subtitle: "M.E.G. 层级档案"
@@ -2303,7 +2303,7 @@
 	task.2CC5B3901EAD4656.title: "抵达 Level 531"
 	quest.5CAB330F1FCBF02B.title: "Level 532「绝望的深渊」"
 	quest.5CAB330F1FCBF02B.quest_subtitle: "M.E.G. 层级档案"
-	quest.5CAB330F1FCBF02B.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "Level 532是一个方形的小庭院，四周被风化的石墙所包围。这些墙向上延伸至视线尽头之处，环绕着一片毫无特色的天空。如同模拟标准的昼夜循环般，天空每12小时在黑白之间切换一次，在大约2分钟的时间内迅速褪色并转换为另一种颜色。分散在Level 532的是一系列由11个巨大罐子组成的墙，这些罐子由相同的石头制成，其中似乎是细腻的燃灰以及大块碎骨。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5CAB330F1FCBF02B.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "Level 532是一个方形的小庭院，四周被风化的石墙所包围。这些墙向上延伸至视线尽头之处，环绕着一片毫无特色的天空。如同模拟标准的昼夜循环般，天空每12小时在黑白之间切换一次，在大约2分钟的时间内迅速褪色并转换为另一种颜色。分散在Level 532的是一系列由11个巨大罐子组成的墙，这些罐子由相同的石头制成，其中似乎是细腻的燃灰以及大块碎骨。", "", "四面墙往上看不到头，十一个骨灰罐，七道门。&c有骷髅的那扇门从里面打不开。", "", "&a&l纪录过的走法&r", "・刻著星星的门", "・刻著书的门", "・刻著打叉大脑的门", "・刻著十字的门", "・刻著火花的门", "・没有任何记号的门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.3A0FA5ED54F49A4A.title: "抵达 Level 532"
 	quest.296B215CC9201B9D.title: "Level 533（尚无记录）"
 	quest.296B215CC9201B9D.quest_subtitle: "M.E.G. 层级档案"
@@ -2335,7 +2335,7 @@
 	task.3816FB571A3BF408.title: "抵达 Level 539"
 	quest.24811E10FA0E4A1F.title: "Level 540「狂野情结」"
 	quest.24811E10FA0E4A1F.quest_subtitle: "M.E.G. 层级档案"
-	quest.24811E10FA0E4A1F.quest_desc: ["{image:backrooms:textures/card/b39f62c5ffea.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不稳定&r", "&#FE5040◆&r &l大量实体&r", "", "Level 540 是一片规模巨大的室内动物园，由各种可由中心广场进入的不同部分组成。层级的墙壁由橡木与涂漆混凝土混合而成。据信，该层级最初由 U.E.C. 发现。（详见礼品商店）", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.24811E10FA0E4A1F.quest_desc: ["{image:backrooms:textures/card/b39f62c5ffea.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不稳定&r", "&#FE5040◆&r &l大量实体&r", "", "Level 540 是一片规模巨大的室内动物园，由各种可由中心广场进入的不同部分组成。层级的墙壁由橡木与涂漆混凝土混合而成。据信，该层级最初由 U.E.C. 发现。（详见礼品商店）", "", "一座室内动物园。笼子的玻璃是从里面打破的。", "", "&a&l纪录过的走法&r", "・礼品店后面那扇亮著 EXIT 的绿门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.2C2850EED7FF92BF.title: "抵达 Level 540"
 	quest.2617EF306D57242F.title: "Level 541（尚无记录）"
 	quest.2617EF306D57242F.quest_subtitle: "M.E.G. 层级档案"
@@ -2351,7 +2351,7 @@
 	task.6BB6AEB07646C4FF.title: "抵达 Level 543"
 	quest.5472FB1A9BC67740.title: "Level 544「辉光夺目」"
 	quest.5472FB1A9BC67740.quest_subtitle: "M.E.G. 层级档案"
-	quest.5472FB1A9BC67740.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "Level 544 是一片面积不确定的森林湿地。有别于其他类似区域，这里的天空被巨大的发光体占据。各种湿地生物群落构成了地面，这些生物群落各具特色，虽然常见，但整体规模惊人，极不寻常。这片广袤的湿地并非源自某一条河流，而是由无尽的水与土相互交织而成。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5472FB1A9BC67740.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "Level 544 是一片面积不确定的森林湿地。有别于其他类似区域，这里的天空被巨大的发光体占据。各种湿地生物群落构成了地面，这些生物群落各具特色，虽然常见，但整体规模惊人，极不寻常。这片广袤的湿地并非源自某一条河流，而是由无尽的水与土相互交织而成。", "", "天空被巨大的光球占满，湿地里插著别的层级的残骸。&c铁楼梯上的防火门别开。", "", "&a&l纪录过的走法&r", "・一排古老的石拱门底下", "・水泥峭壁里，挂著锁的铁舱口", "・半埋的水泥箱涵尽头", "・&c扭曲的铁楼梯上的防火门。单向，而且致命", "・贴著会变色的巨岩", "・爬满藤蔓的钟楼", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.4FAA521F81897C63.title: "抵达 Level 544"
 	quest.3C4A616A36A639FC.title: "Level 545（尚无记录）"
 	quest.3C4A616A36A639FC.quest_subtitle: "M.E.G. 层级档案"
@@ -2375,7 +2375,7 @@
 	task.10B077313BC31BED.title: "抵达 Level 549"
 	quest.0E71DA8757F3F3EE.title: "Level 550「真正的失传媒体」"
 	quest.0E71DA8757F3F3EE.quest_subtitle: "M.E.G. 层级档案"
-	quest.0E71DA8757F3F3EE.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "一段约五分钟的失传视频，原先放在 YouTube 上。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0E71DA8757F3F3EE.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "一段约五分钟的失传视频，原先放在 YouTube 上。", "", "一部谁都找不到的灰色影片。街上的人会从你身体里走过去。", "", "&a&l纪录过的走法&r", "・有人在聊天室里说过：跳进窨井口", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.42F32A4FC2E4706B.title: "抵达 Level 550"
 	quest.491E3F7BBA51A9C6.title: "Level 551（尚无记录）"
 	quest.491E3F7BBA51A9C6.quest_subtitle: "M.E.G. 层级档案"
@@ -2391,11 +2391,11 @@
 	task.5BC160E1BC14D136.title: "抵达 Level 553"
 	quest.5FDBA6791C4D523E.title: "Level 554「钟鑀金械」"
 	quest.5FDBA6791C4D523E.quest_subtitle: "M.E.G. 层级档案"
-	quest.5FDBA6791C4D523E.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l潜在异常实体&r", "", "Level 554，就其如今的状态而言，是一座不再寻求鲜血滋味的废弃金属工厂。不会有机械触发，不会有伸来将访问者撕成碎片的刀刃——所余下的唯有一座未被照明，带着回荡响彻于其金属墙面上的缓慢、沉稳心跳的工厂。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5FDBA6791C4D523E.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l潜在异常实体&r", "", "Level 554，就其如今的状态而言，是一座不再寻求鲜血滋味的废弃金属工厂。不会有机械触发，不会有伸来将访问者撕成碎片的刀刃——所余下的唯有一座未被照明，带着回荡响彻于其金属墙面上的缓慢、沉稳心跳的工厂。", "", "&c不要流血。&r这座工厂闻得到。", "", "&a&l纪录过的走法&r", "・等它玩腻了，墙上会多出一扇门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.68887C9683D54228.title: "抵达 Level 554"
 	quest.37792EA9613C4DAA.title: "Level 555「失落之城」"
 	quest.37792EA9613C4DAA.quest_subtitle: "M.E.G. 层级档案"
-	quest.37792EA9613C4DAA.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "“失落之城”，星星已全部熄灭的黑暗天空。传说完成“飞升”之人的灵魂会来到这里。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.37792EA9613C4DAA.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "“失落之城”，星星已全部熄灭的黑暗天空。传说完成“飞升”之人的灵魂会来到这里。", "", "星星全死掉以后的大地。站著不动会长满藤蔓。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.2796BD4EFE8D8D72.title: "抵达 Level 555"
 	quest.56CD4079C83317FC.title: "Level 556（尚无记录）"
 	quest.56CD4079C83317FC.quest_subtitle: "M.E.G. 层级档案"
@@ -2403,7 +2403,7 @@
 	task.5520F342A523E21F.title: "抵达 Level 556"
 	quest.1A06A8A5AF79296A.title: "Level 557「雪景球」"
 	quest.1A06A8A5AF79296A.quest_subtitle: "M.E.G. 层级档案"
-	quest.1A06A8A5AF79296A.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 557为一块白雪皑皑的小片土地，各种类型的人造地标遍布其中。Level 557的地形一马平川，覆有积雪的土地上偶尔会出现标定界线的干砌石墙，除此之外高度便再无增长。尽管Level 557中存在树木，但其分布以及生长的土地表明，它们实则是果树，可能是像石墙一样种植来划分农田的。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1A06A8A5AF79296A.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 557为一块白雪皑皑的小片土地，各种类型的人造地标遍布其中。Level 557的地形一马平川，覆有积雪的土地上偶尔会出现标定界线的干砌石墙，除此之外高度便再无增长。尽管Level 557中存在树木，但其分布以及生长的土地表明，它们实则是果树，可能是像石墙一样种植来划分农田的。", "", "五百公尺宽的平坦雪地，雾里只看得见十几步。边缘是玻璃。", "", "&a&l纪录过的走法&r", "・摸到世界的边缘：一面会反光的玻璃", "・摸到世界的边缘", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.31B3606A5F88900A.title: "抵达 Level 557"
 	quest.7FE822C8DD9B8F7E.title: "Level 558（尚无记录）"
 	quest.7FE822C8DD9B8F7E.quest_subtitle: "M.E.G. 层级档案"
@@ -2411,7 +2411,7 @@
 	task.3B31FFD1A29661B6.title: "抵达 Level 558"
 	quest.4947065EB64A0F8D.title: "Level 559「愚者之天堂」"
 	quest.4947065EB64A0F8D.quest_subtitle: "M.E.G. 层级档案"
-	quest.4947065EB64A0F8D.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "区域零是一座村庄，其风貌与前厅中荷兰、丹麦地区常见的村庄极为相似。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4947065EB64A0F8D.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "区域零是一座村庄，其风貌与前厅中荷兰、丹麦地区常见的村庄极为相似。", "", "岩石顶上是疗养池。&c从边缘往下看，那里一直在下蓝色的雨。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.3C16984262B01F44.title: "抵达 Level 559"
 	quest.0FD6EE2E25EBBEB1.title: "Level 560（尚无记录）"
 	quest.0FD6EE2E25EBBEB1.quest_subtitle: "M.E.G. 层级档案"
@@ -2427,7 +2427,7 @@
 	task.047D2997813D7B8C.title: "抵达 Level 562"
 	quest.493C7F2A63B3D910.title: "Level 563「无尽之梦」"
 	quest.493C7F2A63B3D910.quest_subtitle: "M.E.G. 层级档案"
-	quest.493C7F2A63B3D910.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 563 的外观是一条永无止境的道路，道路两边长满了许多树木，其中布满了岩石。本层级内不存在昼夜循环，其永远处于白天。此外，本层级闻名的原因还在于其物资种类丰富，在 Level 563 内，会刷新许多珍贵的物资，如打火机、子弹、杏仁水、智能手机等。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.493C7F2A63B3D910.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 563 的外观是一条永无止境的道路，道路两边长满了许多树木，其中布满了岩石。本层级内不存在昼夜循环，其永远处于白天。此外，本层级闻名的原因还在于其物资种类丰富，在 Level 563 内，会刷新许多珍贵的物资，如打火机、子弹、杏仁水、智能手机等。", "", "一条永远是白天的路，两旁是树和石头。大楼在左边，雾在最后面。", "", "&a&l纪录过的走法&r", "・路的左边，摩天大楼的玻璃门", "・一直往前走。走很远很远", "・路边偶尔会有的一间茅屋", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.725A256CF07EDFDF.title: "抵达 Level 563"
 	quest.5EA0CCDCE482CCCC.title: "Level 564（尚无记录）"
 	quest.5EA0CCDCE482CCCC.quest_subtitle: "M.E.G. 层级档案"
@@ -2439,7 +2439,7 @@
 	task.525DE6F58FC1570F.title: "抵达 Level 565"
 	quest.0FFF05E5C8579B1A.title: "Level 566「工厂」"
 	quest.0FFF05E5C8579B1A.quest_subtitle: "M.E.G. 层级档案"
-	quest.0FFF05E5C8579B1A.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 566是位于一大片的牧场中心的一座废弃的工厂。尽管该层级的面积看起来是无法测量的，但若有一个人试图离开工厂，那么就会发现，在离开一段时间后，他们将保持相对于周围环境的同一位置，实际上，无论他们走多远，都不会离该层级更远。需要触发该效应的距离尚未能精确测量，但流浪者所需触发效应的距离大约有1英里左右。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0FFF05E5C8579B1A.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 566是位于一大片的牧场中心的一座废弃的工厂。尽管该层级的面积看起来是无法测量的，但若有一个人试图离开工厂，那么就会发现，在离开一段时间后，他们将保持相对于周围环境的同一位置，实际上，无论他们走多远，都不会离该层级更远。需要触发该效应的距离尚未能精确测量，但流浪者所需触发效应的距离大约有1英里左右。", "", "大牧场正中央的工厂，两根大烟囱。里面比外面大得多。", "", "&a&l纪录过的走法&r", "・厂房底下的金属门", "・厂房底下的生锈铁门", "・厂房底下的白门", "・厂房底下的蓝门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.04C86776AAC3444A.title: "抵达 Level 566"
 	quest.633FE3B4EE5F3FB9.title: "Level 567（尚无记录）"
 	quest.633FE3B4EE5F3FB9.quest_subtitle: "M.E.G. 层级档案"
@@ -2459,7 +2459,7 @@
 	task.69C469D1993CE3AB.title: "抵达 Level 570"
 	quest.0F532CFC2A3D7841.title: "Level 571「撰者之殇」"
 	quest.0F532CFC2A3D7841.quest_subtitle: "M.E.G. 层级档案"
-	quest.0F532CFC2A3D7841.quest_desc: ["{image:backrooms:textures/card/b39f62c5ffea.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不稳定&r", "&#FE5040◆&r &l大量实体&r", "", "Level 571 为一大约六层楼的现代风格急救中心。楼层的真实数字由于每隔 2.5 小时出现的数个建筑结构上的迁移而无法确定。 这些转移似乎并不遵循任何已知的规律，并且会对内部产生较大的改造。 然而，要注意的是 1 楼（三级护理处）和 3 楼（急救处）似乎完全不受这些迁移的影响。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0F532CFC2A3D7841.quest_desc: ["{image:backrooms:textures/card/b39f62c5ffea.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不稳定&r", "&#FE5040◆&r &l大量实体&r", "", "Level 571 为一大约六层楼的现代风格急救中心。楼层的真实数字由于每隔 2.5 小时出现的数个建筑结构上的迁移而无法确定。 这些转移似乎并不遵循任何已知的规律，并且会对内部产生较大的改造。 然而，要注意的是 1 楼（三级护理处）和 3 楼（急救处）似乎完全不受这些迁移的影响。", "", "六层楼的急救中心。&c听到「黑暗轮班」就躲起来。&r地下室淹水了，而且没有尽头。", "", "&a&l纪录过的走法&r", "・五楼黑雾里的铁门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.2F7F08F15D13109F.title: "抵达 Level 571"
 	quest.36FC6CAECD542E86.title: "Level 572（尚无记录）"
 	quest.36FC6CAECD542E86.quest_subtitle: "M.E.G. 层级档案"
@@ -2495,7 +2495,7 @@
 	task.339AF7D9EBC57D0F.title: "抵达 Level 579"
 	quest.62DDF4206847B8B1.title: "Level 580「一个没有机械神的世界」"
 	quest.62DDF4206847B8B1.quest_subtitle: "M.E.G. 层级档案"
-	quest.62DDF4206847B8B1.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "Level 580已然成了一片令人触目惊心的坟场，夺去了将近五百人的灵魂。它满怀恶意的魔爪会毫无差别地扼窒人息，焚毁人迹，蒸腾生命。那些不幸切入其中者会发掘自己的每根骨头都扭曲成了难以想象的模样，仿佛违抗了自然定律一般自顾瓦解开来。从不留情的它会以死亡将任何落入其掌控中的事物湮灭殆尽。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.62DDF4206847B8B1.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "Level 580已然成了一片令人触目惊心的坟场，夺去了将近五百人的灵魂。它满怀恶意的魔爪会毫无差别地扼窒人息，焚毁人迹，蒸腾生命。那些不幸切入其中者会发掘自己的每根骨头都扭曲成了难以想象的模样，仿佛违抗了自然定律一般自顾瓦解开来。从不留情的它会以死亡将任何落入其掌控中的事物湮灭殆尽。", "", "琉璃般的海、一座小岛、三头又肥又笨的羊。这里没有机器能动。", "", "&a&l纪录过的走法&r", "・游开小岛，潜到琉璃般的水面底下，穿过去", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.46B07504DDC9DD5D.title: "抵达 Level 580"
 	quest.0B6C251F7DE03BF6.title: "Level 581（尚无记录）"
 	quest.0B6C251F7DE03BF6.quest_subtitle: "M.E.G. 层级档案"
@@ -2519,15 +2519,15 @@
 	task.3EC508927F0043D5.title: "抵达 Level 585"
 	quest.2E901BBCF575DF92.title: "Level 586「迷失数据」"
 	quest.2E901BBCF575DF92.quest_subtitle: "M.E.G. 层级档案"
-	quest.2E901BBCF575DF92.quest_desc: ["{image:backrooms:textures/card/f244195aa959.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l不存在&r", "&#CCCCCC◆&r &l缺失物质&r", "&#CCCCCC◆&r &l不适合生命存在&r", "", "本层级中没有实体出现，因为这里没有给实体依存的物理实体。本层级全覆盖无线局域网，Koko 通过 WiFi 信号将信息回传。奇怪的是，大部分在 Level 586 中存在的数据并不像是来自后室，而更像是来自于前厅。这也间接性的证实了数据可以像物质一样切入后室之中。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2E901BBCF575DF92.quest_desc: ["{image:backrooms:textures/card/f244195aa959.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l不存在&r", "&#CCCCCC◆&r &l缺失物质&r", "&#CCCCCC◆&r &l不适合生命存在&r", "", "本层级中没有实体出现，因为这里没有给实体依存的物理实体。本层级全覆盖无线局域网，Koko 通过 WiFi 信号将信息回传。奇怪的是，大部分在 Level 586 中存在的数据并不像是来自后室，而更像是来自于前厅。这也间接性的证实了数据可以像物质一样切入后室之中。", "", "黑色虚空里漂著摸得到的 1 和 0。这里是资料死掉以后去的地方。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.6160AB55ABA81BA0.title: "抵达 Level 586"
 	quest.0BA0E3DB8614A62C.title: "Level 587「我们昔日的欢乐之地」"
 	quest.0BA0E3DB8614A62C.quest_subtitle: "M.E.G. 层级档案"
-	quest.0BA0E3DB8614A62C.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "『没多远呢现在！来嘛，我们都还没走多远呢！』『「还没」走多远？都过了一个小时了！我以前还从没进过边境森林这部分过呢。』『好吧……我迷路了。不过！现在我们肯定离那里很近了。你看！我都认出那边那条路了。』", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0BA0E3DB8614A62C.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "『没多远呢现在！来嘛，我们都还没走多远呢！』『「还没」走多远？都过了一个小时了！我以前还从没进过边境森林这部分过呢。』『好吧……我迷路了。不过！现在我们肯定离那里很近了。你看！我都认出那边那条路了。』", "", "森林深处的树屋，毯子搭的城堡还在，她们不在了。", "", "&a&l纪录过的走法&r", "・离开树屋，一直往森林深处走", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.3B300624C346954A.title: "抵达 Level 587"
 	quest.7CFDC5D7B9590992.title: "Level 588「沉迷」"
 	quest.7CFDC5D7B9590992.quest_subtitle: "M.E.G. 层级档案"
-	quest.7CFDC5D7B9590992.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level C-588是一片极为广阔的平坦大陆。从天顶到地平线上方，天空的颜色逐渐从粉紫过渡到橘黄——太阳挂在地平线上，亮度与色相都极似前厅的夕阳。整片大陆的地势都十分低洼，海拔最高不到二十米。Level C-588的地面如同电脑建模一般，极为光洁，没有任何可见的瑕疵和污渍，人类也无法在其上留下痕迹。同时，该层级的一切事物的触感都只被人描述为“无法言喻”，不像任何一种已知物质。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7CFDC5D7B9590992.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level C-588是一片极为广阔的平坦大陆。从天顶到地平线上方，天空的颜色逐渐从粉紫过渡到橘黄——太阳挂在地平线上，亮度与色相都极似前厅的夕阳。整片大陆的地势都十分低洼，海拔最高不到二十米。Level C-588的地面如同电脑建模一般，极为光洁，没有任何可见的瑕疵和污渍，人类也无法在其上留下痕迹。同时，该层级的一切事物的触感都只被人描述为“无法言喻”，不像任何一种已知物质。", "", "永远停在夕阳的粉色大陆，舒服得不想走。&c这就是问题。", "", "&a&l纪录过的走法&r", "・睡在金字塔顶端的那张床上", "・切进结构体的墙里", "・蓝色的丝绸帘子后面", "・泡在池子里，不要起来", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.1CEBC9CB601414E2.title: "抵达 Level 588"
 	quest.60696AF4365BC2CE.title: "Level 589（尚无记录）"
 	quest.60696AF4365BC2CE.quest_subtitle: "M.E.G. 层级档案"
@@ -2555,7 +2555,7 @@
 	task.26F6829DCD178F42.title: "抵达 Level 594"
 	quest.3A4CD5FB28DE44D5.title: "Level 595「天杀的大坝」"
 	quest.3A4CD5FB28DE44D5.quest_subtitle: "M.E.G. 层级档案"
-	quest.3A4CD5FB28DE44D5.quest_desc: ["{image:backrooms:textures/card/a23803379fab.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l少量实体&r", "", "“天杀的大坝”。页面以往来邮件写成，没有正式的层级描述。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3A4CD5FB28DE44D5.quest_desc: ["{image:backrooms:textures/card/a23803379fab.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l少量实体&r", "", "“天杀的大坝”。页面以往来邮件写成，没有正式的层级描述。", "", "永夜里的一座大坝：西边是无尽的湖，东边是塑胶树的森林。", "", "&a&l纪录过的走法&r", "・大坝侧面的防水门", "・森林里标著「波维塔」的对开门", "・沿著森林里的泥路一直走", "・潜进湖里", "・坐进小岛上的购物车", "・小岛上的镜子", "・走进森林尽头的蓝色通道", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.5088FC39E98F890E.title: "抵达 Level 595"
 	quest.360595415A01B289.title: "Level 596（尚无记录）"
 	quest.360595415A01B289.quest_subtitle: "M.E.G. 层级档案"
@@ -2567,15 +2567,15 @@
 	task.24AC0216C6B0642E.title: "抵达 Level 597"
 	quest.55E88730F4254953.title: "Level 598「万花筒地狱」"
 	quest.55E88730F4254953.quest_subtitle: "M.E.G. 层级档案"
-	quest.55E88730F4254953.quest_desc: ["{image:backrooms:textures/card/10d6d0b9aa67.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不稳定&r", "&#CC3333◆&r &l实体横行&r", "", "Level C-598是由各种不同成分之玻璃构成的高度复杂类地洞环境。而该层级的玻璃地面也十分脆弱，加之下述环境状态，流浪者们无可避免的随时面对坠落、踩破玻璃地面后被玻璃地刺穿而死之风险。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.55E88730F4254953.quest_desc: ["{image:backrooms:textures/card/10d6d0b9aa67.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不稳定&r", "&#CC3333◆&r &l实体横行&r", "", "Level C-598是由各种不同成分之玻璃构成的高度复杂类地洞环境。而该层级的玻璃地面也十分脆弱，加之下述环境状态，流浪者们无可避免的随时面对坠落、踩破玻璃地面后被玻璃地刺穿而死之风险。", "", "一整座玻璃做的洞穴。&c地板很薄，那些光也不是出口。", "", "&a&l纪录过的走法&r", "・洞里天然的水池", "・闪著红光的房子", "・卡在玻璃里的船骸", "・一滩会流动的金属", "・绿松石色的水晶", "・像极光一样绿的光", "・一辆被玻璃冻住的巴士", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.6BA54A6CEC6D6F61.title: "抵达 Level 598"
 	quest.47A6AB58ACBCDA7D.title: "Level 599"
 	quest.47A6AB58ACBCDA7D.quest_subtitle: "M.E.G. 层级档案"
-	quest.47A6AB58ACBCDA7D.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境性危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l实体绝迹&r", "", "Level 599 类似于前厅中发现的球状星团，最常见的星体为 M 型主序恒星（红矮星），这一星体约占星团的 60%，但其他几类主序恒星也存在于其中。这些恒星无所施加的引力，与在太空中所发现的恒星相比，它们往往发出极少的热量。但仍然也有其他类型的天体，如小行星或恒星碎片也可在 Level 599 找到。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.47A6AB58ACBCDA7D.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境性危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l实体绝迹&r", "", "Level 599 类似于前厅中发现的球状星团，最常见的星体为 M 型主序恒星（红矮星），这一星体约占星团的 60%，但其他几类主序恒星也存在于其中。这些恒星无所施加的引力，与在太空中所发现的恒星相比，它们往往发出极少的热量。但仍然也有其他类型的天体，如小行星或恒星碎片也可在 Level 599 找到。", "", "不发热的星团。小行星正慢慢掉进中央那颗蓝色的星。&c你也是。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.15ABD292AD4A434B.title: "抵达 Level 599"
 	quest.3700CB17D8B71335.title: "Level 600「空白地带」"
 	quest.3700CB17D8B71335.quest_subtitle: "M.E.G. 层级档案"
-	quest.3700CB17D8B71335.quest_desc: ["{image:backrooms:textures/card/f244195aa959.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l不存在&r", "&#CCCCCC◆&r &l缺失物质&r", "&#CCCCCC◆&r &l不适合生命存在&r", "", "Level 600是一片虚无。它无法进入，由Level 599与Level 601之间的虚空构成。该层级无法出入，其存在只能通过实验被证明。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3700CB17D8B71335.quest_desc: ["{image:backrooms:textures/card/f244195aa959.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l不存在&r", "&#CCCCCC◆&r &l缺失物质&r", "&#CCCCCC◆&r &l不适合生命存在&r", "", "Level 600是一片虚无。它无法进入，由Level 599与Level 601之间的虚空构成。该层级无法出入，其存在只能通过实验被证明。", "", "场景 -01.1：空城、山路、自己在开的车。没有任何一间房子有家具。", "", "&a&l纪录过的走法&r", "・城里某栋空屋最里面的玻璃门", "・在森林里走著走著，就不在那里了", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.1965F61135863F51.title: "抵达 Level 600"
 	quest.22296D8C4FC061A1.title: "Level 601「终点」"
 	quest.22296D8C4FC061A1.quest_subtitle: "M.E.G. 层级档案"

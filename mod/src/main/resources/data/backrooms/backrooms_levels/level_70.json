@@ -103,7 +103,8 @@
       "how": "door",
       "to": "backrooms:level_571",
       "desc": "金屬門",
-      "style": "metal"
+      "style": "metal",
+      "weight": 4
     },
     {
       "how": "door",
@@ -115,7 +116,8 @@
       "how": "special",
       "to": "backrooms:level_540",
       "desc": "切入結冰的樹",
-      "trigger": "touch:minecraft.stripped_spruce_log"
+      "trigger": "touch:minecraft.stripped_spruce_log",
+      "weight": 4
     }
   ]
 }

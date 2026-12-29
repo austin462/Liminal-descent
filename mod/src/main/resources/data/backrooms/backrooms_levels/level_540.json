@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_540",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_990",
+      "desc": "禮品店後面那扇亮著 EXIT 的綠門",
+      "style": "metal"
+    }
+  ]
 }

@@ -1,5 +1,25 @@
 {
   "dimension": "backrooms:level_522",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_2",
+      "desc": "上面亮著 EXIT 的門",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_3",
+      "desc": "上面亮著 EXIT 的門",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_11",
+      "desc": "還會動的電梯",
+      "style": "elevator",
+      "weight": 0.5
+    }
+  ]
 }

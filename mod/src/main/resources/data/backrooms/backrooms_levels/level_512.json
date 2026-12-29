@@ -1,5 +1,13 @@
 {
   "dimension": "backrooms:level_512",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "地下室裡，地板還沒寫完的地方",
+      "weight": 0.6,
+      "trigger": "on:no_texture"
+    }
+  ]
 }

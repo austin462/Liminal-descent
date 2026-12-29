@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_580",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "游開小島，潛到琉璃般的水面底下，穿過去",
+      "trigger": "low:44"
+    }
+  ]
 }

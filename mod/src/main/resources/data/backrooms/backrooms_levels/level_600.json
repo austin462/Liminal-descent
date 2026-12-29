@@ -1,5 +1,19 @@
 {
   "dimension": "backrooms:level_600",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "城裡某棟空屋最裡面的玻璃門",
+      "style": "glass"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "在森林裡走著走著，就不在那裡了",
+      "weight": 0.4,
+      "trigger": "time:900-600"
+    }
+  ]
 }

@@ -1,5 +1,42 @@
 {
   "dimension": "backrooms:level_520",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_1",
+      "desc": "裝卸區北牆的三十扇捲門，每一扇通往不同的地方",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_2",
+      "desc": "裝卸區北牆的三十扇捲門，每一扇通往不同的地方",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_4",
+      "desc": "裝卸區北牆的三十扇捲門，每一扇通往不同的地方",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_5",
+      "desc": "裝卸區北牆的三十扇捲門，每一扇通往不同的地方",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_11",
+      "desc": "裝卸區北牆的三十扇捲門，每一扇通往不同的地方",
+      "style": "metal"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "還沒登記過的捲門",
+      "style": "metal"
+    }
+  ]
 }

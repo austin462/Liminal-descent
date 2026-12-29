@@ -1,17 +1,19 @@
 {
   "dimension": "backrooms:level_502",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_195",
-      "desc": "尝试访问服务器有小概率进入Level 195"
+      "desc": "找一台還開著的終端機，試著連進伺服器。成功的機會很小",
+      "weight": 0.25,
+      "trigger": "near:terminal:6"
     },
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_400",
-      "desc": "掉入方尖碑周围的洞会进入Level 400",
-      "weight": 3
+      "desc": "跳進方尖碑周圍的洞",
+      "trigger": "low:14"
     }
   ]
 }

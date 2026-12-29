@@ -65,7 +65,8 @@
       "how": "special",
       "to": "backrooms:level_532",
       "desc": "瀑布後面的深坑",
-      "trigger": "touch:falls_deep"
+      "trigger": "touch:falls_deep",
+      "weight": 4
     },
     {
       "how": "special",

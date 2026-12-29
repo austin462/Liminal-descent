@@ -122,3 +122,8 @@ BLOCKS_300 = [
 
 from blocks_400 import BLOCKS_400  # noqa: E402
 BLOCKS_300 += BLOCKS_400
+
+from blocks_500 import BLOCKS_500  # noqa: E402
+BLOCKS_300 += BLOCKS_500
+from blocks_600 import BLOCKS_600  # noqa: E402
+BLOCKS_300 += BLOCKS_600

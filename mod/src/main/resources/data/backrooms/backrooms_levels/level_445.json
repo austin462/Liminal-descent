@@ -13,7 +13,8 @@
       "how": "special",
       "to": "backrooms:level_544",
       "desc": "沉進那座狹小、奇異的水池",
-      "trigger": "in:odd_pool"
+      "trigger": "in:odd_pool",
+      "weight": 4
     },
     {
       "how": "special",

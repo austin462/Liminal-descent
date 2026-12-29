@@ -25,7 +25,7 @@ public final class Hazards {
     /** Level 16 的雨林重力很弱；變成冰河期的地方就恢復正常。 */
     private static void gravity(ServerPlayer p) {
         String lv = p.level().dimension().location().getPath();
-        boolean weak = lv.equals("level_78") || lv.equals("level_149") || lv.equals("level_463") || lv.equals("level_16") && !iceAge(p);     // 78：太空站，幾乎沒有重力
+        boolean weak = lv.equals("level_78") || lv.equals("level_149") || lv.equals("level_463") || lv.equals("level_599") || lv.equals("level_16") && !iceAge(p);     // 78：太空站，幾乎沒有重力
         var g = p.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.GRAVITY);
         var fall = p.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.SAFE_FALL_DISTANCE);
         if (g == null || fall == null || weak == g.hasModifier(WEAK)) return;
@@ -201,6 +201,50 @@ public final class Hazards {
             }
             case "level_495" -> { if (p.isInWater()) { warn(p, "acheron"); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 2, true, false)); if (p.tickCount % 60 < 20) p.hurt(p.damageSources().magic(), 2); } else if (stay(p) % 200 == 60) warn(p, "ferryman"); }
             case "level_499" -> { if (on(p).equals("black_concrete") || on(p).equals("crying_obsidian")) p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 60, 0, true, false)); }      // 迷宮裡的虛空地帶
+            case "level_502" -> { int n = stay(p); if (n % 70 == 45) { warn(p, "hot_servers"); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 140, 0, true, false)); } if (n > 240 && n % 60 == 0) { warn(p, "wires"); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 200, 1, true, false)); p.hurt(p.damageSources().hotFloor(), 1); } }
+            case "level_505" -> {      // 它在玩你：關門、通電、抽氧氣；越靠近核心輻射越強
+                int n = stay(p), P = 832; double r = Math.hypot(Math.floorMod(at.getX(), P) - 416, Math.floorMod(at.getZ(), P) - 416);
+                if (r < 110) { if (n % 12 == 0) warn(p, "hate_core"); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 140, 0, true, false)); if (r < 40 && n % 4 == 0) p.hurt(p.damageSources().magic(), 2); }
+                else switch (n % 120) { case 40 -> { warn(p, "hate_door"); p.playNotifySound(SoundEvents.IRON_DOOR_CLOSE, SoundSource.HOSTILE, 1.4f, 0.4f); } case 75 -> warn(p, "hate_floor"); case 80, 81, 82 -> { if (p.onGround() && on(p).equals("metal_grating")) p.hurt(p.damageSources().lightningBolt(), 2); } case 110 -> { warn(p, "hate_air"); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 160, 1, true, false)); p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 160, 0, true, false)); } default -> { } }
+            }
+            case "level_508" -> { if (stay(p) % 80 == 50) { warn(p, "corn"); p.playNotifySound(SoundEvents.CROP_BREAK, SoundSource.HOSTILE, 1.6f, 0.5f); } }
+            case "level_510" -> {      // 510 症候群：五分鐘頭暈、十分鐘咳嗽、十五分鐘天花板變高、二十五分鐘長出羽毛
+                int n = stay(p); if (n % 75 == 20) { warn(p, "sos"); p.playNotifySound(SoundEvents.ZOMBIE_ATTACK_WOODEN_DOOR, SoundSource.AMBIENT, 0.25f, 0.5f); }
+                if (n == 300 || n > 300 && n % 90 == 0) { warn(p, n < 600 ? "sos_dizzy" : n < 900 ? "sos_cough" : n < 1500 ? "sos_tall" : "sos_feather"); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 160, 0, true, false)); }
+                if (n > 600 && n % 60 == 0) p.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 1300, 0, true, false)); if (n > 1500 && n % 10 == 0) { p.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 300, 0, true, false)); p.hurt(p.damageSources().magic(), 2); }
+            }
+            case "level_511" -> { int n = stay(p); if (n == 150 || n > 150 && n % 120 == 0) { warn(p, "plague"); p.addEffect(new MobEffectInstance(MobEffects.POISON, 100, 0, true, false)); p.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 1200, 0, true, false)); } if (n > 420 && n % 20 == 0) p.causeFoodExhaustion(4); }
+            case "level_512" -> { if (on(p).equals("asphalt") && stay(p) % 40 == 30) warn(p, "entity_9"); else stay(p); }
+            case "level_515" -> { if (on(p).equals("magma_block")) warn(p, "ignition"); }
+            case "level_532" -> {      // 每半天天空黑白交換一次；夜裡影子會走下來
+                boolean night = p.level().getGameTime() / 6000 % 2 == 1; int n = stay(p); if (at.getY() < 14) { if (n % 60 == 10) warn(p, "one_eye"); return; } if (p.level().getGameTime() % 6000 < 20) warn(p, night ? "abyss_black" : "abyss_white"); if (night) p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 80, 0, true, false)); else p.removeEffect(MobEffects.DARKNESS);
+            }
+            case "level_540" -> { if (p.isInWater() && near(p, "waxed_oxidized", 5)) { warn(p, "fountain"); p.addEffect(new MobEffectInstance(MobEffects.HUNGER, 600, 1, true, false)); } }
+            case "level_550" -> { int n = stay(p); if (n % 90 == 60) { warn(p, "film"); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 200, 1, true, false)); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 160, 0, true, false)); } }
+            case "level_554" -> {      // 流血之後工廠才會醒；撐得夠久，它就膩了
+                var d = p.getPersistentData(); int n = stay(p), hunt = n < 3 ? 0 : d.getInt("backrooms_clock"); if (n < 3) d.putInt("backrooms_clock", 0); if (hunt == 0 && p.getHealth() < p.getMaxHealth() - 0.5f) { hunt = 1; warn(p, "bleed"); p.playNotifySound(SoundEvents.PISTON_EXTEND, SoundSource.HOSTILE, 1.6f, 0.4f); }
+                if (hunt > 0) { hunt++; d.putInt("backrooms_clock", hunt > 180 ? 0 : hunt); if (hunt % 2 == 0) p.playNotifySound(SoundEvents.WARDEN_HEARTBEAT, SoundSource.HOSTILE, 1f, 1f); if (hunt % 9 == 0 && near(p, "saw_blade", 3)) p.hurt(p.damageSources().cactus(), 4); if (hunt % 17 == 0 && near(p, "spike_floor", 2)) p.hurt(p.damageSources().cactus(), 3); if (hunt > 180) { warn(p, "bored"); p.setHealth(Math.max(p.getHealth(), p.getMaxHealth() - 0.4f)); } }
+            }
+            case "level_555" -> {      // 站著不動會長滿藤蔓；偶爾有星星掉下來；待得太久，人會開始往上飄
+                int n = stay(p); if (p.walkDist == p.walkDistO && n % 15 == 0) { warn(p, "vines"); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 120, 2, true, false)); }
+                if (n % 110 == 80) { warn(p, "star_fall"); p.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 60, 0, true, false)); } if (n % 110 == 83) { double a = p.getRandom().nextDouble() * 6.28, r = 7 + p.getRandom().nextInt(16); BlockPos q = p.level().getHeightmapPos(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING, at.offset((int) (Math.cos(a) * r), 0, (int) (Math.sin(a) * r))); p.level().explode(null, q.getX(), q.getY(), q.getZ(), 4, net.minecraft.world.level.Level.ExplosionInteraction.NONE); }
+                if (n > 600 && n % 30 == 0) { warn(p, "ascend"); p.addEffect(new MobEffectInstance(MobEffects.LEVITATION, 100, 0, true, false)); if (n > 780) p.hurt(p.damageSources().magic(), 6); }
+            }
+            case "level_557" -> { int n = stay(p); cold(p, false); if (n % 100 == 70) { warn(p, "sticky_air"); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 160, 0, true, false)); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 200, 0, true, false)); } }
+            case "level_559" -> { int n = stay(p); if (at.getY() < 90 && n % 80 == 30) warn(p, "blue_rain"); if (near(p, "hate_puddle", 1)) { warn(p, "hate_puddle"); p.addEffect(new MobEffectInstance(MobEffects.WITHER, 40, 0, true, false)); } }
+            case "level_571" -> {      // 黑暗輪班：每隔幾分鐘，燈一間一間熄掉
+                int n = stay(p) % 240; if (n == 170) warn(p, "dark_shift"); if (n >= 170 && n < 205) p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 60, 0, true, false)); if (near(p, "mold_cloud", 1)) { warn(p, "mold"); p.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0, true, false)); }
+            }
+            case "level_580" -> {      // 沒有機械神的世界：手電筒一拿出來就壞
+                int n = stay(p); if (n % 120 == 40) warn(p, "rams"); String held = BuiltInRegistries.ITEM.getKey(p.getMainHandItem().getItem()).getPath(); if (held.contains("flashlight") && p.getMainHandItem().isDamageableItem()) { var it = p.getMainHandItem(); if (it.getDamageValue() < it.getMaxDamage() - 1) { it.setDamageValue(it.getMaxDamage() - 1); warn(p, "no_machine"); } }
+            }
+            case "level_586" -> { if (stay(p) % 60 == 35) { warn(p, "lost_data"); p.playNotifySound(SoundEvents.NOTE_BLOCK_BIT.value(), SoundSource.AMBIENT, 0.5f, 0.5f + p.getRandom().nextFloat()); } }
+            case "level_588" -> { int n = stay(p); if (n > 300 && n % 90 == 0) { warn(p, "addict"); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 300, 0, true, false)); } }
+            case "level_598" -> {      // 光一直換位置；薄玻璃踩久了會破
+                int n = stay(p); if (n % 45 == 30) { warn(p, "glass_light"); p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 30, 0, true, false)); } if (p.onGround() && (on(p).equals("glass") || on(p).equals("light_blue_stained_glass")) && p.level().getBlockState(at.below(2)).isAir()) for (BlockPos q : BlockPos.betweenClosed(at.offset(-1, -1, -1), at.offset(1, -1, 1))) if (p.level().getBlockState(q.below()).isAir()) p.level().destroyBlock(q, false);
+            }
+            case "level_599" -> { int P = 700; double dx = 350 - Math.floorMod(at.getX(), P), dz = 350 - Math.floorMod(at.getZ(), P), r = Math.hypot(dx, dz); int n = stay(p); if (n % 60 == 30) warn(p, "nadir"); if (r > 1 && !p.onGround()) { p.push(dx / r * 0.12, 0, dz / r * 0.12); p.hurtMarked = true; } if (r < 82) { p.setRemainingFireTicks(60); p.hurt(p.damageSources().lava(), 4); } }
+            case "level_600" -> { if (near(p, "noneuclid_sign", 3) && stay(p) % 15 == 5) { warn(p, "room_sign"); if (p.getRandom().nextInt(4) == 0) move(p, p.getRandom().nextBoolean() ? 58 : -58); } }
             case "level_500" -> { int n = stay(p) % 40; if (n < 9) p.playNotifySound(SoundEvents.NOTE_BLOCK_BIT.value(), SoundSource.AMBIENT, 0.18f, n > 2 && n < 6 ? 0.9f : 1.5f); if (stay(p, 0) == 20) warn(p, "sos"); }      // 一直在發的 S.O.S.
             default -> { }
         }
