@@ -27,7 +27,8 @@
       "how": "special",
       "to": "backrooms:level_410",
       "desc": "黃色的霓虹門",
-      "trigger": "touch:neon_door_yellow"
+      "trigger": "touch:neon_door_yellow",
+      "weight": 4
     },
     {
       "how": "special",

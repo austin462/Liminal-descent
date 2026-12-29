@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_412",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "混凝土巨樹的樹根底下，跳進那個筆直的洞",
+      "trigger": "in:concrete_hollow"
+    }
+  ]
 }

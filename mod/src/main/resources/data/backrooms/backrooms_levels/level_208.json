@@ -20,7 +20,8 @@
       "how": "door",
       "to": "backrooms:level_432",
       "desc": "木門",
-      "style": "wooden"
+      "style": "wooden",
+      "weight": 4
     },
     {
       "how": "door",

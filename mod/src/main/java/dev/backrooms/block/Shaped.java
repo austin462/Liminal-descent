@@ -64,6 +64,11 @@ public final class Shaped {
         @Override protected void entityInside(BlockState s, Level l, BlockPos pos, Entity e) {
             if (!(e instanceof LivingEntity)) return;
             e.makeStuckInBlock(s, new Vec3(0.4, 0.25, 0.4));
+            String id = net.minecraft.core.registries.BuiltInRegistries.BLOCK.getKey(this).getPath();
+            if (id.equals("ball_pool") || id.equals("grey_quicksand") || id.equals("deep_mud") || id.equals("tide_mire")) {      // 這些只會讓人陷下去；頭埋進泥漿裡才會窒息
+                if (!l.isClientSide && !id.equals("ball_pool") && e.tickCount % 20 == 0 && l.getBlockState(BlockPos.containing(e.getEyePosition())).is(this)) e.hurt(l.damageSources().drown(), 2f);
+                return;
+            }
             if (!l.isClientSide && e.tickCount % 30 == 0) e.hurt(l.damageSources().source(net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.DAMAGE_TYPE, dev.backrooms.BackroomsMod.id("acid"))), 1f);
         }
     }

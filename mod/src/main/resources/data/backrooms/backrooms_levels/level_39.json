@@ -51,7 +51,8 @@
       "how": "special",
       "to": "backrooms:level_420",
       "desc": "邊界區域罕見的暴風雪",
-      "trigger": "on:minecraft.snow_block"
+      "trigger": "on:minecraft.snow_block",
+      "weight": 4
     },
     {
       "how": "special",

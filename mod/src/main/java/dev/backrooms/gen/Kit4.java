@@ -60,4 +60,26 @@ abstract class Kit4 extends Kit3 {
     }
 
     static BlockState dye(long seed, int a, int b, int salt, Block... c) { return v(c[ri(seed, a, b, salt, c.length)]); }
+
+    /** 山牆小屋：p、q 從 0 起，門開在 q = sz-1 的正中間。屋脊沿 p。回傳 true = 屋裡（還沒擺東西）。 */
+    static boolean cottage(Writer w, int x, int z, int p, int q, int sx, int sz, int y, int h, BlockState wall, BlockState floor, BlockState roof, BlockState glass) {
+        if (p < -1 || q < -1 || p > sx || q > sz) return false;
+        int k = Math.min(q + 1, sz - q), top = y + h + k;
+        boolean out = p < 0 || q < 0 || p >= sx || q >= sz, e = p == 0 || q == 0 || p == sx - 1 || q == sz - 1;
+        w.set(x, top, z, roof);
+        if (out) return false;
+        w.fill(x, y - 5, y - 1, z, wall); w.set(x, y, z, floor);
+        w.fill(x, y + 1, top - 1, z, e ? wall : AIR);
+        if (e) {
+            boolean corner = (p == 0 || p == sx - 1) && (q == 0 || q == sz - 1); int o = p == 0 || p == sx - 1 ? q : p;
+            if (q == sz - 1 && p == sx / 2) w.fill(x, y + 1, y + 2, z, AIR);
+            else if (!corner && fm(o, 4) == 2 && glass != null) w.fill(x, y + 2, y + 3, z, glass);
+            return false;
+        }
+        w.set(x, y + h + 1, z, floor);
+        return true;
+    }
+
+    /** 立起來的圓盤（齒輪）：u、v 是盤面座標，r 半徑，n 齒數。 */
+    static boolean gear(double u, double v, double r, int n) { double d = Math.hypot(u, v); return d > r * 0.16 && d < r * (Math.sin(Math.atan2(v, u) * n) > 0 ? 1 : 0.84) && !(d > r * 0.34 && d < r * 0.7 && Math.cos(Math.atan2(v, u) * 5) > 0.35); }
 }

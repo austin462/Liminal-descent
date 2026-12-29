@@ -9,6 +9,8 @@ public interface Layout {
 
     /** 落腳點（大概的高度就好，會自動往上下找地板）。null = 用一般的方法找。 */
     default net.minecraft.core.BlockPos spawn(int x, int z, long seed) { return null; }
+    /** 沒有地面可站的層：spawn 說哪裡就是哪裡。 */
+    default boolean floats() { return false; }
 
     default void generate(Writer w, int chunkX, int chunkZ, long seed) {
         int bx = chunkX << 4, bz = chunkZ << 4;

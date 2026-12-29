@@ -47,7 +47,8 @@
       "how": "special",
       "to": "backrooms:level_404",
       "desc": "右鍵吃掉沒有標籤的麵包，去哪裡全看運氣",
-      "trigger": "use:cursed_pan_c"
+      "trigger": "use:cursed_pan_c",
+      "weight": 4
     },
     {
       "how": "door",

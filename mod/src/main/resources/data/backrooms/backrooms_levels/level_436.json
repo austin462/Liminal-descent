@@ -1,18 +1,36 @@
 {
   "dimension": "backrooms:level_436",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
-      "to": "backrooms:level_7",
-      "desc": "通过潜入海中，通常当水正在它的最冷温度时可能使你进入Level 7，进入任何一…",
-      "weight": 3
+      "how": "door",
+      "to": "backrooms:level_5",
+      "desc": "碼頭上某家商店的門",
+      "style": "wooden"
     },
     {
-      "how": "threshold",
-      "to": "backrooms:level_5",
-      "desc": "通过潜入海中，通常当水正在它的最冷温度时可能使你进入Level 7，进入任何一…",
-      "weight": 3
+      "how": "special",
+      "to": "backrooms:level_7",
+      "desc": "潛進變冷的海水裡",
+      "trigger": "low"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_7",
+      "desc": "駕船一直往外海去",
+      "trigger": "far:900"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_48",
+      "desc": "駕船一直往外海去",
+      "trigger": "far:900"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_422",
+      "desc": "駕船一直往外海去",
+      "trigger": "far:900"
     }
   ]
 }

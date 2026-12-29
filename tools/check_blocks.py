@@ -4,7 +4,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from blocks3 import BLOCKS3
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "mod", "src", "main")
 have = {os.path.basename(f)[:-5] for f in glob.glob(root + "/resources/assets/backrooms/blockstates/*.json")} | {b[0] for b in BLOCKS3}
-bad = []
+import json
+bad = [("沒有 blockstate", b[0]) for b in BLOCKS3 if not os.path.exists(root + f"/resources/assets/backrooms/blockstates/{b[0]}.json")]
 for f in glob.glob(root + "/java/dev/backrooms/gen/*.java"):
     t = open(f, encoding="utf-8").read()
     for m in re.finditer(r'\bm\("(\w+)"(\s*\+)?', t):

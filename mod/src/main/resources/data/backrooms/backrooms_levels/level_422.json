@@ -1,24 +1,26 @@
 {
   "dimension": "backrooms:level_422",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_291",
-      "desc": "在深水区中潜水可能会把你带到Level 291",
-      "weight": 3
+      "desc": "在深水區一直往下潛",
+      "trigger": "low",
+      "weight": 4
     },
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_628",
-      "desc": "进入沙州城中的洞穴会把你带到Level 628中的沙漠",
-      "weight": 3
+      "desc": "沉在海底的沙城，門裡一片漆黑的那一棟",
+      "trigger": "in:cave_mouth"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_39",
-      "desc": "在浅水区昏迷，你可能会在Level 39的水坑中醒来",
-      "weight": 3
+      "desc": "在淺水區睡著",
+      "weight": 2.0,
+      "trigger": "kneel:minecraft.sand"
     }
   ]
 }

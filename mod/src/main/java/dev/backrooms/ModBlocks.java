@@ -195,6 +195,7 @@ public final class ModBlocks {
                 case "flat" -> BLOCKS.registerBlock(s.id(), dev.backrooms.block.Shaped.Flat::new, soft.noCollission());
                 case "low" -> BLOCKS.registerBlock(s.id(), dev.backrooms.block.Shaped.Low::new, soft);
                 case "wade" -> BLOCKS.registerSimpleBlock(s.id(), soft.noCollission().lightLevel(x -> s.light()));      // 看起來是實心的，其實走得進去
+                case "balls" -> BLOCKS.registerSimpleBlock(s.id(), solid(MapColor.COLOR_PURPLE, SoundType.BAMBOO_WOOD).noCollission().lightLevel(x -> s.light()).isViewBlocking((a, c, d) -> true).isSuffocating((a, c, d) -> false));      // 人埋在裡面：眼前全是球，爬得動
                 case "gel" -> BLOCKS.registerBlock(s.id(), net.minecraft.world.level.block.TransparentBlock::new, solid(MapColor.COLOR_LIGHT_GREEN, SoundType.HONEY_BLOCK).noOcclusion());
                 case "bounce" -> BLOCKS.registerBlock(s.id(), net.minecraft.world.level.block.SlimeBlock::new, solid(MapColor.COLOR_BLACK, SoundType.WOOL));
                 case "wire" -> BLOCKS.registerBlock(s.id(), dev.backrooms.block.Shaped.Wire::new, soft.noCollission());

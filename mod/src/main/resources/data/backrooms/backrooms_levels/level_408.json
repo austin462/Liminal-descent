@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_408",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "五十六秒一到，你就會被請出去",
+      "trigger": "time:56-1"
+    }
+  ]
 }

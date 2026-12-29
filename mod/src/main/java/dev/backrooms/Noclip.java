@@ -133,6 +133,7 @@ public final class Noclip {
             for (int t = 0; t < 12; t++) {
                 BlockPos s = gen.layoutFor().spawn(x + (t == 0 ? 0 : r.nextInt(801) - 400), z + (t == 0 ? 0 : r.nextInt(801) - 400), gen.seed(level.getChunkSource().randomState()));
                 if (s == null) break;
+                if (gen.layoutFor().floats()) return s;
                 level.getChunk(s);
                 for (int dx = 0; dx < 7; dx++) for (int k = 0; k < 13; k++) {      // 先試原本的高度，再往上下找
                     BlockPos q = s.offset(dx, k % 2 == 0 ? -k / 2 : (k + 1) / 2, 0);

@@ -23,7 +23,7 @@
 		}
 		{
 			id: "473369C5BC9DE026"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:choice_sign" }
 			shape: "circle"
 			x: 1.5d
 			y: 0.0d
@@ -34,7 +34,7 @@
 		}
 		{
 			id: "517C7064D2F6FEBC"
-			icon: { id: "minecraft:stone_bricks" }
+			icon: { id: "backrooms:plastic_person" }
 			shape: "circle"
 			x: 3.0d
 			y: 0.0d
@@ -45,7 +45,7 @@
 		}
 		{
 			id: "5B3134B5134EA9ED"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:heart_gear" }
 			shape: "circle"
 			x: 4.5d
 			y: 0.0d
@@ -56,7 +56,7 @@
 		}
 		{
 			id: "1173A97775B474AE"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:glitch_noise" }
 			shape: "circle"
 			x: 6.0d
 			y: 0.0d
@@ -67,7 +67,7 @@
 		}
 		{
 			id: "23FD390D17C9227C"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:tide_wall" }
 			shape: "circle"
 			x: 7.5d
 			y: 0.0d
@@ -78,7 +78,7 @@
 		}
 		{
 			id: "375AE81402823DC5"
-			icon: { id: "minecraft:water_bucket" }
+			icon: { id: "backrooms:mistletoe" }
 			shape: "circle"
 			x: 9.0d
 			y: 0.0d
@@ -89,7 +89,7 @@
 		}
 		{
 			id: "078E6C527B26F5D4"
-			icon: { id: "minecraft:grass_block" }
+			icon: { id: "backrooms:glass_gravel" }
 			shape: "circle"
 			x: 10.5d
 			y: 0.0d
@@ -100,7 +100,7 @@
 		}
 		{
 			id: "203E28D9C8C1DEA7"
-			icon: { id: "backrooms:office_carpet" }
+			icon: { id: "backrooms:candy_bowl" }
 			shape: "circle"
 			x: 12.0d
 			y: 0.0d
@@ -122,7 +122,7 @@
 		}
 		{
 			id: "593267CE2CCF1BAD"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "minecraft:wheat" }
 			shape: "circle"
 			x: 0.0d
 			y: 1.75d
@@ -144,7 +144,7 @@
 		}
 		{
 			id: "5BF846AB432B48DD"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:creeping_flesh" }
 			shape: "circle"
 			x: 3.0d
 			y: 1.75d
@@ -166,7 +166,7 @@
 		}
 		{
 			id: "7F5B240C3925DAD7"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "minecraft:pink_petals" }
 			shape: "circle"
 			x: 6.0d
 			y: 1.75d
@@ -177,7 +177,7 @@
 		}
 		{
 			id: "10D12FDA16BFF5BC"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:blue_street_lamp" }
 			shape: "circle"
 			x: 7.5d
 			y: 1.75d
@@ -232,7 +232,7 @@
 		}
 		{
 			id: "57C27FCCB6CEFF31"
-			icon: { id: "minecraft:snow_block" }
+			icon: { id: "minecraft:blue_ice" }
 			shape: "circle"
 			x: 0.0d
 			y: 3.5d
@@ -243,7 +243,7 @@
 		}
 		{
 			id: "6CFCFAAE045AC014"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:ball_pool" }
 			shape: "circle"
 			x: 1.5d
 			y: 3.5d
@@ -254,7 +254,7 @@
 		}
 		{
 			id: "6A693D9DFE119DE0"
-			icon: { id: "minecraft:water_bucket" }
+			icon: { id: "minecraft:oak_boat" }
 			shape: "circle"
 			x: 3.0d
 			y: 3.5d
@@ -309,7 +309,7 @@
 		}
 		{
 			id: "212AC9A8FF9874C2"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:mill_panel" }
 			shape: "circle"
 			x: 10.5d
 			y: 3.5d
@@ -331,7 +331,7 @@
 		}
 		{
 			id: "4893AD000991FB4E"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "minecraft:snow_block" }
 			shape: "circle"
 			x: 13.5d
 			y: 3.5d
@@ -364,7 +364,7 @@
 		}
 		{
 			id: "3FD18EF3925FC4B7"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:child_drawing" }
 			shape: "circle"
 			x: 3.0d
 			y: 5.25d
@@ -386,7 +386,7 @@
 		}
 		{
 			id: "1BA567B5189D21CF"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:teddy_bear" }
 			shape: "circle"
 			x: 6.0d
 			y: 5.25d
@@ -408,7 +408,7 @@
 		}
 		{
 			id: "54576B8EB2B53998"
-			icon: { id: "minecraft:water_bucket" }
+			icon: { id: "backrooms:ghost_hull" }
 			shape: "circle"
 			x: 9.0d
 			y: 5.25d
@@ -452,7 +452,7 @@
 		}
 		{
 			id: "696A13459CE91CA4"
-			icon: { id: "minecraft:sand" }
+			icon: { id: "backrooms:ember_plant" }
 			shape: "circle"
 			x: 0.0d
 			y: 7.0d
@@ -474,7 +474,7 @@
 		}
 		{
 			id: "21F62FC70CD8E2B9"
-			icon: { id: "minecraft:grass_block" }
+			icon: { id: "minecraft:azure_bluet" }
 			shape: "circle"
 			x: 3.0d
 			y: 7.0d
@@ -496,7 +496,7 @@
 		}
 		{
 			id: "52C4950C12DA948A"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:shift_timer" }
 			shape: "circle"
 			x: 6.0d
 			y: 7.0d

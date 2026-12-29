@@ -1,25 +1,26 @@
 {
   "dimension": "backrooms:level_402",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
-    {
-      "how": "threshold",
-      "to": "backrooms:level_118",
-      "desc": "在村庄里爬上一个帐篷有小几率进入Level 118",
-      "weight": 3
-    },
-    {
-      "how": "threshold",
-      "to": "backrooms:level_182",
-      "desc": "碰到村庄里的一棵树有小几率进入Level 182",
-      "weight": 3
-    },
     {
       "how": "door",
       "to": "backrooms:level_11",
-      "desc": "打开任何建筑的入口的门都可以进入Level 11",
-      "style": "metal",
-      "weight": 3
+      "desc": "塑膠城裡某棟建築的門",
+      "style": "metal"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_118",
+      "desc": "爬上村莊裡的帳篷",
+      "weight": 0.3,
+      "trigger": "on:tent_cloth"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_182",
+      "desc": "貼著塑膠樹的樹幹",
+      "weight": 0.3,
+      "trigger": "touch:plastic_trunk"
     }
   ]
 }

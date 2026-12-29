@@ -89,7 +89,8 @@
       "how": "door",
       "to": "backrooms:level_427",
       "desc": "建築物裡的某些門",
-      "style": "wooden"
+      "style": "wooden",
+      "weight": 4
     },
     {
       "how": "special",

@@ -19,13 +19,15 @@
       "how": "special",
       "to": "backrooms:level_414",
       "desc": "走過濃霧裡的繩橋",
-      "trigger": "walk:knot_bridge:2"
+      "trigger": "walk:knot_bridge:2",
+      "weight": 4
     },
     {
       "how": "special",
       "to": "backrooms:level_422",
       "desc": "拉著繩結渡口過水面",
-      "trigger": "on:knot_ferry"
+      "trigger": "on:knot_ferry",
+      "weight": 4
     }
   ]
 }

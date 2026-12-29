@@ -480,7 +480,7 @@ BLOCKS3 = [
 ]
 from blocks_300 import BLOCKS_300  # noqa: E402
 BLOCKS3 += [b[:6] for b in BLOCKS_300]
-CUBES = [b[0] for b in BLOCKS3 if b[1] in ("cube", "slip", "lamp", "shell", "wade", "gel", "bounce")]
+CUBES = [b[0] for b in BLOCKS3 if b[1] in ("cube", "slip", "lamp", "shell", "wade", "balls", "gel", "bounce")]
 OF = lambda kind: [b[0] for b in BLOCKS3 if b[1] == kind]  # noqa: E731
 _ids = [b[0] for b in BLOCKS3]
 assert len(_ids) == len(set(_ids)), ("方塊名稱重複", sorted({i for i in _ids if _ids.count(i) > 1}))

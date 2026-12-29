@@ -1,29 +1,31 @@
 {
   "dimension": "backrooms:level_427",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
       "how": "door",
       "to": "backrooms:level_3",
-      "desc": "取而代之的是，个人只能通过很少出现、且经常被堵塞的木门离开，这些木门通向 Le…",
-      "style": "wooden"
+      "desc": "迷宮裡少數打得開的木門",
+      "style": "wooden",
+      "weight": 4
     },
     {
       "how": "door",
       "to": "backrooms:level_19",
-      "desc": "取而代之的是，个人只能通过很少出现、且经常被堵塞的木门离开，这些木门通向 Le…",
-      "style": "wooden"
+      "desc": "迷宮裡少數打得開的木門",
+      "style": "wooden",
+      "weight": 4
     },
     {
       "how": "door",
       "to": "backrooms:level_800",
-      "desc": "取而代之的是，个人只能通过很少出现、且经常被堵塞的木门离开，这些木门通向 Le…",
+      "desc": "迷宮裡少數打得開的木門",
       "style": "wooden"
     },
     {
       "how": "door",
       "to": "backrooms:level_922",
-      "desc": "取而代之的是，个人只能通过很少出现、且经常被堵塞的木门离开，这些木门通向 Le…",
+      "desc": "迷宮裡少數打得開的木門",
       "style": "wooden"
     }
   ]

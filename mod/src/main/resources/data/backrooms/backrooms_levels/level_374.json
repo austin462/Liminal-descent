@@ -33,7 +33,8 @@
       "how": "special",
       "to": "backrooms:level_414",
       "desc": "長滿發光藤蔓的洞",
-      "trigger": "in:glow_vine_hole"
+      "trigger": "in:glow_vine_hole",
+      "weight": 4
     },
     {
       "how": "noclip",

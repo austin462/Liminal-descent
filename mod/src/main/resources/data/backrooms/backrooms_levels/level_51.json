@@ -40,7 +40,8 @@
       "how": "door",
       "to": "backrooms:level_404",
       "desc": "神殿圓桌大廳裡沒上鎖的門",
-      "style": "dark_wood"
+      "style": "dark_wood",
+      "weight": 4
     }
   ]
 }

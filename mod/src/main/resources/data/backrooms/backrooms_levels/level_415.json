@@ -1,36 +1,39 @@
 {
   "dimension": "backrooms:level_415",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_39",
-      "desc": "Level 39",
-      "weight": 3
+      "desc": "岔路走到底，地上有別人留下的腳印",
+      "trigger": "on:safe_fork",
+      "weight": 4
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_60",
-      "desc": "Level 60",
-      "weight": 3
+      "desc": "岔路走到底，地上有別人留下的腳印",
+      "trigger": "on:safe_fork",
+      "weight": 4
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_77",
-      "desc": "Level 77",
-      "weight": 3
+      "desc": "岔路走到底，地上有別人留下的腳印",
+      "trigger": "on:safe_fork",
+      "weight": 4
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_469",
-      "desc": "Level 469",
-      "weight": 3
+      "desc": "岔路走到底，地上有別人留下的腳印",
+      "trigger": "on:safe_fork"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_901",
-      "desc": "Level 901",
-      "weight": 3
+      "desc": "岔路走到底，地上有別人留下的腳印",
+      "trigger": "on:safe_fork"
     }
   ]
 }

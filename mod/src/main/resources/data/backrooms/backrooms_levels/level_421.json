@@ -1,12 +1,12 @@
 {
   "dimension": "backrooms:level_421",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_729",
-      "desc": "有的人说存在通往Level 729的出口，并且只能通过从一片颜色单一的塑料球中…",
-      "weight": 3
+      "desc": "游進只剩一種顏色的球裡",
+      "trigger": "in:mono_balls"
     }
   ]
 }

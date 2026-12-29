@@ -6,8 +6,7 @@
       "how": "special",
       "to": "backrooms:level_165",
       "desc": "穿過軟得像窗簾的牆",
-      "trigger": "in:soft_drape",
-      "weight": 4
+      "trigger": "in:soft_drape"
     },
     {
       "how": "special",
@@ -19,22 +18,19 @@
       "how": "special",
       "to": "backrooms:level_194",
       "desc": "全黑的死路",
-      "trigger": "in:dark_nap",
-      "weight": 4
+      "trigger": "in:dark_nap"
     },
     {
       "how": "special",
       "to": "backrooms:level_260",
       "desc": "全黑的死路",
-      "trigger": "in:dark_nap",
-      "weight": 4
+      "trigger": "in:dark_nap"
     },
     {
       "how": "special",
       "to": "backrooms:level_302",
       "desc": "全黑的死路",
-      "trigger": "in:dark_nap",
-      "weight": 4
+      "trigger": "in:dark_nap"
     }
   ]
 }

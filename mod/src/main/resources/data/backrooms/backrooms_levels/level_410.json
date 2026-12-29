@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_410",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "那幢房子的大門。要等它燒起來",
+      "style": "dark_wood"
+    }
+  ]
 }

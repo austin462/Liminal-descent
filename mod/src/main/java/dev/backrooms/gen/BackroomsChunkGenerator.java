@@ -386,6 +386,29 @@ public class BackroomsChunkGenerator extends ChunkGenerator {
             Map.entry("level_395", ThreeHundreds6.L395::new),
             Map.entry("level_398", ThreeHundreds6.L398::new),
             Map.entry("level_400", ThreeHundreds6.L400::new),
+            Map.entry("level_401", FourHundreds1.L401::new),
+            Map.entry("level_402", FourHundreds1.L402::new),
+            Map.entry("level_403", FourHundreds1.L403::new),
+            Map.entry("level_404", FourHundreds1.L404::new),
+            Map.entry("level_405", FourHundreds1.L405::new),
+            Map.entry("level_406", FourHundreds1.L406::new),
+            Map.entry("level_407", FourHundreds1.L407::new),
+            Map.entry("level_408", FourHundreds1.L408::new),
+            Map.entry("level_410", FourHundreds1.L410::new),
+            Map.entry("level_412", FourHundreds1.L412::new),
+            Map.entry("level_414", FourHundreds1.L414::new),
+            Map.entry("level_415", FourHundreds2.L415::new),
+            Map.entry("level_420", FourHundreds2.L420::new),
+            Map.entry("level_421", FourHundreds2.L421::new),
+            Map.entry("level_422", FourHundreds2.L422::new),
+            Map.entry("level_427", FourHundreds2.L427::new),
+            Map.entry("level_429", FourHundreds2.L429::new),
+            Map.entry("level_432", FourHundreds2.L432::new),
+            Map.entry("level_434", FourHundreds2.L434::new),
+            Map.entry("level_436", FourHundreds2.L436::new),
+            Map.entry("level_440", FourHundreds2.L440::new),
+            Map.entry("level_442", FourHundreds2.L442::new),
+            Map.entry("level_444", FourHundreds2.L444::new),
             Map.entry("level_906", NineHundreds1.L906::new),
             Map.entry("the_will", WillLayout::new),
             Map.entry("frontrooms", FrontLayout::new),
@@ -431,7 +454,8 @@ public class BackroomsChunkGenerator extends ChunkGenerator {
 
     public static String genTest(int chunks) {
         var bad = new java.util.concurrent.ConcurrentSkipListMap<String, String>();
-        LAYOUTS.entrySet().parallelStream().forEach(en -> {
+        var slow = new java.util.concurrent.ConcurrentHashMap<String, Long>();
+        LAYOUTS.entrySet().parallelStream().forEach(en -> { long t0 = System.nanoTime();
             Layout l = en.getValue().get(); var r = new java.util.Random(en.getKey().hashCode());
             Writer w = new Writer((x, y, z, s) -> { if (s == null) throw new NullPointerException("null block at y=" + y); }, 0, 256);
             for (int i = 0; i < chunks; i++) {
@@ -441,8 +465,10 @@ public class BackroomsChunkGenerator extends ChunkGenerator {
                     bad.merge(en.getKey() + " " + e + " " + at.getFileName() + ":" + at.getLineNumber(), "1", (p, q) -> String.valueOf(Integer.parseInt(p) + 1));
                 }
             }
+            slow.put(en.getKey(), (System.nanoTime() - t0) / 1000 / chunks);
         });
-        return "gentest " + LAYOUTS.size() + " 層 × " + chunks + " 區塊，錯誤 " + bad.size() + "：" + bad;
+        String top = slow.entrySet().stream().sorted((p, q) -> Long.compare(q.getValue(), p.getValue())).limit(14).map(e -> e.getKey().substring(6) + "=" + e.getValue() / 1000.0).collect(java.util.stream.Collectors.joining(" "));
+        return "最慢（毫秒／區塊）" + top + "\ngentest " + LAYOUTS.size() + " 層 × " + chunks + " 區塊，錯誤 " + bad.size() + "：" + bad;
     }
 
     @Override

@@ -1,72 +1,72 @@
 {
   "dimension": "backrooms:level_414",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_10",
-      "desc": "Level 10, Level 29",
-      "weight": 3
+      "desc": "開著紫羅蘭的石徑，走過拱門",
+      "trigger": "on:petal_path_0"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_29",
-      "desc": "Level 10, Level 29",
-      "weight": 3
+      "desc": "開著紫羅蘭的石徑，走過拱門",
+      "trigger": "on:petal_path_0"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_11",
-      "desc": "Level 11, Level 125",
-      "weight": 3
+      "desc": "開著蒲公英的石徑",
+      "trigger": "on:petal_path_1"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_125",
-      "desc": "Level 11, Level 125",
-      "weight": 3
+      "desc": "開著蒲公英的石徑",
+      "trigger": "on:petal_path_1"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_48",
-      "desc": "Level 48, Level 149",
-      "weight": 3
+      "desc": "開著木槿的石徑",
+      "trigger": "on:petal_path_2"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_149",
-      "desc": "Level 48, Level 149",
-      "weight": 3
+      "desc": "開著木槿的石徑",
+      "trigger": "on:petal_path_2"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_63",
-      "desc": "Level 63",
-      "weight": 3
+      "desc": "開著牽牛花的石徑",
+      "trigger": "on:petal_path_3"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_90",
-      "desc": "Level 90, Level 186",
-      "weight": 3
+      "desc": "開著玫瑰的石徑",
+      "trigger": "on:petal_path_4"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_186",
-      "desc": "Level 90, Level 186",
-      "weight": 3
+      "desc": "開著玫瑰的石徑",
+      "trigger": "on:petal_path_4"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_178",
-      "desc": "Level 178",
-      "weight": 3
+      "desc": "開著櫻花的石徑",
+      "trigger": "on:petal_path_5"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_224",
-      "desc": "Level 224",
-      "weight": 3
+      "desc": "開著忍冬的石徑",
+      "trigger": "on:petal_path_6"
     }
   ]
 }

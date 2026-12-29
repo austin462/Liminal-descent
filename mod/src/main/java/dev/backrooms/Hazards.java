@@ -132,8 +132,60 @@ final class Hazards {
                 if (n > 2) p.hurt(p.damageSources().flyIntoWall(), 200);
             }
             case "level_322" -> { if (p.tickCount % 900 < 20 && p.tickCount > 900) { warn(p, "strobe"); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 160, 0, true, false)); } }      // 一直閃的牆
+            case "level_402" -> {      // 塑膠化：手腳先沒感覺
+                int n = stay(p); if (n > 240 && n % 30 == 0) { if (n % 120 == 0) warn(p, "plastic"); p.addEffect(new MobEffectInstance(MobEffects.DIG_SLOWDOWN, 700, n > 720 ? 1 : 0, true, false)); if (n > 480) p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 700, n > 900 ? 1 : 0, true, false)); }
+            }
+            case "level_405" -> {      // 每四分鐘一道浪：站在浮木或船上才不會被捲走
+                int n = stay(p) % 240; if (n == 150) { warn(p, "tide_far"); p.playNotifySound(SoundEvents.ELDER_GUARDIAN_AMBIENT_LAND, SoundSource.AMBIENT, 2f, 0.5f); } if (n == 205) warn(p, "tide_near"); if (n > 205) p.playNotifySound(SoundEvents.GENERIC_EXPLODE.value(), SoundSource.AMBIENT, (n - 200) / 40f, 0.5f);
+                if (n == 0 && stay(p, 0) > 0) {
+                    boolean raft = p.isPassenger() || on(p).endsWith("_slab") || on(p).equals("barrel"); p.playNotifySound(SoundEvents.PLAYER_SPLASH_HIGH_SPEED, SoundSource.AMBIENT, 2f, 0.5f);
+                    if (raft) warn(p, "tide_ride"); else { p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 80, 0, true, false)); p.setDeltaMovement(p.getRandom().nextDouble() * 4 - 2, 0.8, p.getRandom().nextDouble() * 4 - 2); p.hurtMarked = true; p.hurt(p.damageSources().drown(), 15); }
+                }
+            }
+            case "level_406" -> { p.getFoodData().eat(1, 0.5f); if (p.tickCount % 60 < 20) p.heal(1); }      // 不會餓，也不會老
+            case "level_407" -> {      // 待太久：昏過去，醒來在草地上
+                if (Math.floorMod(at.getX(), 4096) >= 2048) return; int n = stay(p); if (n == 210) warn(p, "gravel_sleep"); if (n > 210) p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 1, true, false)); if (n > 234) p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 100, 0, true, false));
+                if (n > 240) { move(p, 2048); warn(p, "gravel_wake"); }
+            }
+            case "level_408" -> { if (stay(p) == 44) { warn(p, "interview"); p.playNotifySound(SoundEvents.NOTE_BLOCK_BELL.value(), SoundSource.AMBIENT, 1f, 1f); } }
+            case "level_412" -> { int n = stay(p); if (n % 30 == 0) { p.setHealth(Math.max(n > 1200 ? 0 : 1, p.getHealth() - 1)); if (n % 90 == 0) warn(p, "rot"); } }      // 身體慢慢少掉，但不會痛（沒有受傷的聲音和紅光）
+            case "level_420" -> {      // 沒有遮蔽、沒有火就會失溫
+                if (!p.level().canSeeSky(at.above()) || p.level().getBrightness(net.minecraft.world.level.LightLayer.BLOCK, at) > 9) { p.getPersistentData().putInt("backrooms_ice", 0); return; }
+                int n = p.getPersistentData().getInt("backrooms_ice") + 1; p.getPersistentData().putInt("backrooms_ice", n); if (n > 90) cold(p, n > 300 || p.isInWater());
+            }
+            case "level_421" -> {      // 越掙扎沉得越深
+                String in = BuiltInRegistries.BLOCK.getKey(p.level().getBlockState(at).getBlock()).getPath();
+                if (in.equals("smooth_cilia")) { warn(p, "cilia"); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 3, true, false)); p.setDeltaMovement(0, -0.7, 0); p.hurtMarked = true; p.hurt(p.damageSources().magic(), 2); }
+                else if (p.isSprinting() || p.isSwimming()) { p.setDeltaMovement(p.getDeltaMovement().x * 0.3, -0.55, p.getDeltaMovement().z * 0.3); p.hurtMarked = true; if (p.tickCount % 200 < 20) warn(p, "balls"); }
+            }
+            case "level_432" -> { int n = stay(p) % 420; if (n == 390) warn(p, "power_cut"); if (n >= 390) p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 60, 0, true, false)); }      // 定時停電
+            case "level_440" -> {      // 沸騰的流沙
+                boolean hot = on(p).equals("boiling_sand") || p.level().getBlockState(at).is(BuiltInRegistries.BLOCK.get(BackroomsMod.id("boiling_sand"))); int n = hot ? p.getPersistentData().getInt("backrooms_boil") + 1 : 0; p.getPersistentData().putInt("backrooms_boil", n);
+                if (n == 1) warn(p, "boiling"); if (n > 1) { p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 30, Math.min(4, n / 2), true, false)); p.hurt(p.damageSources().hotFloor(), 1 + n / 3); }
+                if (!hot && p.tickCount % 500 < 20) { warn(p, "heat"); p.addEffect(new MobEffectInstance(MobEffects.HUNGER, 200, 0, true, false)); }
+            }
+            case "level_442" -> { int n = stay(p); if (n == 120 || n == 260 || n == 400) warn(p, "forget_" + (n == 120 ? 1 : n == 260 ? 2 : 3)); if (n > 260 && n % 90 == 0) p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 120, 0, true, false)); }
+            case "level_444" -> {      // 結構變換：燈暗、全部重排（四種排法輪流，往東 1024 格就是下一種）
+                int n = stay(p) % 480; if (n == 470) warn(p, "shift_soon"); if (n > 470) p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 80, 0, true, false));
+                if (n == 0 && stay(p, 0) > 0) { move(p, 1024); warn(p, "shift"); p.playNotifySound(SoundEvents.PISTON_CONTRACT, SoundSource.AMBIENT, 2f, 0.5f); }
+            }
             default -> { }
         }
+    }
+
+    /** 這一次在這一層待了幾秒（換層就歸零）；每秒呼叫一次。 */
+    private static int stay(ServerPlayer p) { return stay(p, 1); }
+    private static int stay(ServerPlayer p, int add) {
+        var d = p.getPersistentData(); String lv = p.level().dimension().location().getPath(); int n = (d.getString("backrooms_hz_in").equals(lv) ? d.getInt("backrooms_hz") : 0) + add;
+        d.putString("backrooms_hz_in", lv); d.putInt("backrooms_hz", n); return n;
+    }
+
+    /** 腳下的方塊名稱。 */
+    private static String on(ServerPlayer p) { return BuiltInRegistries.BLOCK.getKey(p.level().getBlockState(p.getBlockPosBelowThatAffectsMyMovement()).getBlock()).getPath(); }
+
+    /** 同一層裡往東移 dx 格，落在那邊能站的地方。 */
+    private static void move(ServerPlayer p, int dx) {
+        BlockPos to = Noclip.findSafe(p.serverLevel(), p.getBlockX() + dx, p.getBlockZ(), p.getRandom()); p.teleportTo(p.serverLevel(), to.getX() + 0.5, to.getY(), to.getZ() + 0.5, p.getYRot(), 0);
     }
 
     private Hazards() {}

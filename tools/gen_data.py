@@ -309,7 +309,7 @@ for b in LAMPS:
         "conditions": [{"condition": "minecraft:survives_explosion"}]}]})
 w("data/minecraft/tags/block/mineable/pickaxe.json", {"values": [f"{NS}:{b}" for b in LAMPS + ["jade_ore", "sage_ore"]]})
 w("data/minecraft/tags/block/mineable/axe.json", {"values": []})
-w("data/minecraft/tags/block/climbable.json", {"values": [f"{NS}:gel_climb", f"{NS}:play_rope"]})
+w("data/minecraft/tags/block/climbable.json", {"values": [f"{NS}:gel_climb", f"{NS}:play_rope", f"{NS}:ball_sea", f"{NS}:mono_balls"]})
 for _b in ("gel", "gel_skin", "aurora", "bubble_glass"):   # 半透明
     w(f"assets/{NS}/models/block/{_b}.json", {"parent": "minecraft:block/cube_all", "render_type": "minecraft:translucent", "textures": {"all": f"{NS}:block/{_b}"}})
 w("data/minecraft/tags/block/stairs.json", {"values": [f"{NS}:damp_carpet_stairs"]})
@@ -747,6 +747,7 @@ for k, d in {"moon": dim(False, 0.55, 18000, INDOOR_SKY),        # 24：黑色�
              "dusk": dim(True, 0.08, 13150, REAL_SKY),           # 39：永恆的黃昏
              "sunset": dim(True, 0.05, 12300, REAL_SKY),         # 48：晴朗的日落
              "moonsea": dim(True, 0.22, 18000, REAL_SKY),        # 59、73：永恆的滿月
+             "overcast": dim(True, 0.1, 6000, INDOOR_SKY),       # 405、407、442：陰天，亮但沒有太陽
              "archive": dim_type(0.13),      # 906：燭光照不到的地方也還看得見輪廓
              "crescent": dim(True, 0.18, 90000, REAL_SKY),      # 97：永恆的彎月
              "cycle": dim(True, 0.0, None, REAL_SKY),            # 46：白天、夜晚、黎明
@@ -758,8 +759,9 @@ import levels_51_100  # noqa: E402
 import levels_101_200  # noqa: E402
 import levels_201_300  # noqa: E402
 import levels_301_400  # noqa: E402
+import levels_401_500  # noqa: E402
 import levels_901_999  # noqa: E402
-OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_901_999.build(E, S)
+OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_901_999.build(E, S)
 
 for lid, r in WIKI.items():
     n = r["n"]
@@ -841,6 +843,23 @@ with open(os.path.join(RES, "backrooms_placeholders.json"), "w", encoding="utf-8
 MSG = {
     "exit.not_yet": ("It won't budge yet.", "它現在還打不開。", "它现在还打不开。"),
     "exit.sleepy": ("Your eyelids grow heavy…", "眼皮越來越重……", "眼皮越来越重……"),
+    "hazard.plastic": ("Your fingers have gone smooth and numb.", "你的手指變得光滑，沒有感覺。", "你的手指变得光滑，没有感觉。"),
+    "hazard.tide_far": ("Something is rising on the horizon.", "地平線上有什麼升起來了。", "地平线上有什么升起来了。"),
+    "hazard.tide_near": ("The wave is almost here. Get onto something that floats!", "浪快到了。快站到浮著的東西上！", "浪快到了。快站到浮着的东西上！"),
+    "hazard.tide_ride": ("The wave passes underneath you.", "浪從你腳下過去了。", "浪从你脚下过去了。"),
+    "hazard.gravel_sleep": ("Your eyes are closing. The wind sounds further and further away.", "你的眼睛快閉上了。風聲越來越遠。", "你的眼睛快闭上了。风声越来越远。"),
+    "hazard.gravel_wake": ("You wake up on dead grass. Something black is turning in the sky.", "你在枯草上醒來。天上有個黑色的東西在轉。", "你在枯草上醒来。天上有个黑色的东西在转。"),
+    "hazard.rot": ("There is less of your hand than there was. It does not hurt.", "你的手少了一點。不會痛。", "你的手少了一点。不会痛。"),
+    "hazard.balls": ("The more you struggle, the deeper you go.", "越掙扎，沉得越深。", "越挣扎，沉得越深。"),
+    "hazard.cilia": ("Something smooth has hold of your ankle.", "有個光滑的東西抓住你的腳踝。", "有个光滑的东西抓住你的脚踝。"),
+    "hazard.boiling": ("The sand is boiling under you. Keep moving!", "腳下的沙子在沸騰。別停下來！", "脚下的沙子在沸腾。别停下来！"),
+    "hazard.forget_1": ("Where were you going?", "你剛才要去哪裡？", "你刚才要去哪里？"),
+    "hazard.forget_2": ("There was a name you were trying to keep.", "有一個名字，你本來想記住的。", "有一个名字，你本来想记住的。"),
+    "hazard.forget_3": ("It is nice here. It has always been nice here.", "這裡很好。這裡一直都很好。", "这里很好。这里一直都很好。"),
+    "hazard.power_cut": ("The power is out. Do not move until it comes back.", "停電了。在電來之前不要出聲。", "停电了。在电来之前不要出声。"),
+    "hazard.shift_soon": ("Every timer on the walls has stopped.", "牆上的計時器全都停了。", "墙上的计时器全都停了。"),
+    "hazard.shift": ("When the lights come back, this is a different place.", "燈再亮起來的時候，已經是另一個地方了。", "灯再亮起来的时候，已经是另一个地方了。"),
+    "hazard.interview": ("Your time is almost up.", "你的時間快到了。", "你的时间快到了。"),
     "hazard.absolute_zero": ("The cold here is absolute.", "這裡的寒冷是絕對的。", "这里的寒冷是绝对的。"),
     "hazard.headache": ("The beige walls press on your eyes. Your head is splitting.", "米黃色的牆壓著你的眼睛，頭痛欲裂。", "米黄色的墙压着你的眼睛，头痛欲裂。"),
     "hazard.heat": ("It is far too hot. You are burning through water and food.", "熱得受不了。體力和水分流失得很快。", "热得受不了。体力和水分流失得很快。"),
