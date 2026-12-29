@@ -10,7 +10,7 @@ import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 
 /** 層級本身的危害（每秒檢查一次）。 */
-final class Hazards {
+public final class Hazards {
     /** 戰壕口的高度：腳到這裡（或人在兩條戰壕之間）、頭頂又看得到天空，就等於離開了戰壕。 */
     private static final int PARAPET = 38;
 
@@ -208,6 +208,8 @@ final class Hazards {
 
     /** 這一次在這一層待了幾秒（換層就歸零）；每秒呼叫一次。 */
     private static int stay(ServerPlayer p) { return stay(p, 1); }
+    /** 測試用：當作已經待了這麼久（/backrooms stay）。 */
+    public static void skip(ServerPlayer p, int seconds) { stay(p, seconds); }
     private static int stay(ServerPlayer p, int add) {
         var d = p.getPersistentData(); String lv = p.level().dimension().location().getPath(); int n = (d.getString("backrooms_hz_in").equals(lv) ? d.getInt("backrooms_hz") : 0) + add;
         d.putString("backrooms_hz_in", lv); d.putInt("backrooms_hz", n); return n;
