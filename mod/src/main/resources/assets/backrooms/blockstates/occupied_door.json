@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "backrooms:block/occupied_door"
+    }
+  }
+}

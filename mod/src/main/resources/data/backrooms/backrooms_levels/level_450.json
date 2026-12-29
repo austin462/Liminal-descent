@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_450",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:level_11",
+      "desc": "那兩扇一模一樣的石門。離開以後你不會記得這裡",
+      "trigger": "touch:stone_door_twin"
+    }
+  ]
 }

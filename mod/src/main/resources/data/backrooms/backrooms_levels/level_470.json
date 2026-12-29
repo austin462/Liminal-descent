@@ -1,13 +1,12 @@
 {
   "dimension": "backrooms:level_470",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
       "how": "door",
       "to": "backrooms:level_11",
-      "desc": "这扇门通往 Level 11",
-      "style": "metal",
-      "weight": 3
+      "desc": "屋子裡那扇寫著「是時候回去了」的門",
+      "style": "wooden"
     }
   ]
 }

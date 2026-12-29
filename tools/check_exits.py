@@ -16,6 +16,9 @@ for n in sorted(src):
         s = json.dumps(e, ensure_ascii=False)
         tr = e.get("trigger") or e.get("on") or ""
         if tr:
+            arg = tr.partition(":")[2]
+            want = {"low": r"\d+", "west": r"\d+", "far": r"\d+", "time": r"\d+-\d+", "drown": r"\d+-\d+", "late": r".+", "near": r".+"}.get(tr.split(":")[0])
+            if want and not re.fullmatch(want, arg): print(n, "參數不對", tr); bad += 1          # 少了數字，進遊戲會解析失敗
             m = re.match(r"(touch|near|on|in|use|walk|sit|late|kneel):?([a-z_][\w.]*)?", tr)
             if m and m[2]:
                 name = m[2]

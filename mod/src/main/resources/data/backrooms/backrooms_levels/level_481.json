@@ -1,5 +1,11 @@
 {
   "dimension": "backrooms:level_481",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "noclip",
+      "to": "backrooms:anywhere",
+      "desc": "這裡到處都切得出去，只是不知道切去哪"
+    }
+  ]
 }

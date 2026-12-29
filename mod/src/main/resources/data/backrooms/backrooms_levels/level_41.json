@@ -6,7 +6,8 @@
       "how": "door",
       "to": "backrooms:level_500",
       "desc": "爬進海軍軍艦艦橋上的破窗",
-      "style": "glass"
+      "style": "glass",
+      "weight": 4
     },
     {
       "how": "door",

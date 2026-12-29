@@ -507,7 +507,7 @@
 		}
 		{
 			id: "5955438314C62D24"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:shining_tree" }
 			shape: "circle"
 			x: 7.5d
 			y: 7.0d
@@ -540,7 +540,7 @@
 		}
 		{
 			id: "39B917199051873D"
-			icon: { id: "minecraft:water_bucket" }
+			icon: { id: "minecraft:iron_bars" }
 			shape: "circle"
 			x: 12.0d
 			y: 7.0d

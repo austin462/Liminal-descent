@@ -80,7 +80,8 @@
       "how": "special",
       "to": "backrooms:level_480",
       "desc": "房間中央的書櫃",
-      "trigger": "touch:island_bookcase"
+      "trigger": "touch:island_bookcase",
+      "weight": 4
     }
   ]
 }

@@ -1,30 +1,31 @@
 {
   "dimension": "backrooms:level_445",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_482",
-      "desc": "最为便捷的可行出口以一棵奇怪而闪闪发光的树为形式出现，它将通向Level 48…",
-      "weight": 3
+      "desc": "一棵奇怪而發亮的樹",
+      "trigger": "touch:shining_tree",
+      "weight": 4
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_544",
-      "desc": "做为取代，人们可以通过将自己沉入一块狭小而奇异的水池来到Level 544，或…",
-      "weight": 3
+      "desc": "沉進那座狹小、奇異的水池",
+      "trigger": "in:odd_pool"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_864",
-      "desc": "做为取代，人们可以通过将自己沉入一块狭小而奇异的水池来到Level 544，或…",
-      "weight": 3
+      "desc": "一棵黑得看不見的樹",
+      "trigger": "touch:jet_black_tree"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_923",
-      "desc": "做为取代，人们可以通过将自己沉入一块狭小而奇异的水池来到Level 544，或…",
-      "weight": 3
+      "desc": "一棵黑得看不見的樹",
+      "trigger": "touch:jet_black_tree"
     }
   ]
 }

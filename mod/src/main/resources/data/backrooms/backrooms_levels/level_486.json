@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_486",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:level_10",
+      "desc": "在森林裡走得夠久，樹會變成田",
+      "trigger": "far:500"
+    }
+  ]
 }

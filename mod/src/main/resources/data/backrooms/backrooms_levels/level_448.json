@@ -1,19 +1,18 @@
 {
   "dimension": "backrooms:level_448",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_377",
-      "desc": "泥质平原中的洞穴通往Level 377",
-      "weight": 3
+      "desc": "泥質平原裡的洞穴",
+      "trigger": "touch:cave_mouth"
     },
     {
       "how": "door",
       "to": "backrooms:level_155",
-      "desc": "监狱中的一些门通往Level 155",
-      "style": "metal",
-      "weight": 3
+      "desc": "監獄裡少數打得開的牢門",
+      "style": "metal"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "dimension": "backrooms:level_451",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_3",
-      "desc": "Level 451 可以由层级内巨坑底部的出口离开，从此处离开的个体会进入 L…",
-      "weight": 3
+      "desc": "花田中間那個大洞的底部",
+      "trigger": "on:dirt_hatch"
     }
   ]
 }

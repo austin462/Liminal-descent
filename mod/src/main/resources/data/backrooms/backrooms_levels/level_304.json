@@ -6,36 +6,33 @@
       "how": "special",
       "to": "backrooms:level_158",
       "desc": "右鍵吃掉暗麵包店裡的起司火腿火雞麵包（最安全的一種）",
-      "trigger": "use:cursed_pan_a",
-      "weight": 4
+      "trigger": "use:cursed_pan_a"
     },
     {
       "how": "special",
       "to": "backrooms:level_18",
       "desc": "右鍵吃掉暗麵包店裡的起司麵包",
-      "trigger": "use:cursed_pan_b",
-      "weight": 4
+      "trigger": "use:cursed_pan_b"
     },
     {
       "how": "special",
       "to": "backrooms:level_11",
       "desc": "右鍵吃掉沒有標籤的麵包，去哪裡全看運氣",
-      "weight": 12,
+      "weight": 3,
       "trigger": "use:cursed_pan_c"
     },
     {
       "how": "special",
       "to": "backrooms:level_4",
       "desc": "右鍵吃掉沒有標籤的麵包，去哪裡全看運氣",
-      "weight": 12,
+      "weight": 3,
       "trigger": "use:cursed_pan_c"
     },
     {
       "how": "special",
       "to": "backrooms:level_67",
       "desc": "右鍵吃掉沒有標籤的麵包，去哪裡全看運氣",
-      "trigger": "use:cursed_pan_c",
-      "weight": 4
+      "trigger": "use:cursed_pan_c"
     },
     {
       "how": "special",
@@ -47,15 +44,13 @@
       "how": "special",
       "to": "backrooms:level_404",
       "desc": "右鍵吃掉沒有標籤的麵包，去哪裡全看運氣",
-      "trigger": "use:cursed_pan_c",
-      "weight": 4
+      "trigger": "use:cursed_pan_c"
     },
     {
       "how": "door",
       "to": "backrooms:level_11",
       "desc": "傳聞中的一扇門",
-      "style": "metal",
-      "weight": 4
+      "style": "metal"
     }
   ]
 }

@@ -27,7 +27,8 @@
       "how": "special",
       "to": "backrooms:level_469",
       "desc": "岔路走到底，地上有別人留下的腳印",
-      "trigger": "on:safe_fork"
+      "trigger": "on:safe_fork",
+      "weight": 4
     },
     {
       "how": "special",

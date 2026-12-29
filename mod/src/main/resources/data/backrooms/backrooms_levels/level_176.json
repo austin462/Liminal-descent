@@ -12,8 +12,7 @@
       "how": "special",
       "to": "backrooms:level_162",
       "desc": "（英文 Wiki）浴室區的那個洞",
-      "trigger": "touch:minecraft.decorated_pot",
-      "weight": 4
+      "trigger": "touch:minecraft.decorated_pot"
     }
   ]
 }

@@ -1,12 +1,19 @@
 {
   "dimension": "backrooms:level_479",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
-      "to": "backrooms:level_11",
-      "desc": "如若发现有迷失的流浪者表现出任何被描述为在Level 479中遇害了的症状，我…",
-      "weight": 3
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "撐一到兩個小時，它會自己放你走",
+      "weight": 3,
+      "trigger": "time:240-120"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "有時候放你去的不是原來的地方",
+      "trigger": "time:240-120"
     }
   ]
 }

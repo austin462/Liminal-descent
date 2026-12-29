@@ -6,21 +6,21 @@
       "how": "special",
       "to": "backrooms:level_46",
       "desc": "一直走在木板路上，走得夠遠就會換地方",
-      "weight": 16,
+      "weight": 4,
       "trigger": "walk:path_plank:90"
     },
     {
       "how": "special",
       "to": "backrooms:level_10",
       "desc": "一直走在木板路上，走得夠遠就會換地方",
-      "weight": 12,
+      "weight": 3,
       "trigger": "walk:path_plank:90"
     },
     {
       "how": "special",
       "to": "backrooms:level_2",
       "desc": "一直走在木板路上，走得夠遠就會換地方",
-      "weight": 8,
+      "weight": 2,
       "trigger": "walk:path_plank:90"
     },
     {
@@ -33,8 +33,7 @@
       "how": "special",
       "to": "backrooms:level_39",
       "desc": "爬上掛著向上箭頭的那棵樹",
-      "trigger": "on:tree_nest",
-      "weight": 4
+      "trigger": "on:tree_nest"
     }
   ]
 }

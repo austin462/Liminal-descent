@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "7A83C90630A3B2D0"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:radar_screen" }
 			shape: "circle"
 			x: 0.0d
 			y: 0.0d

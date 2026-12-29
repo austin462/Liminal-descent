@@ -1955,7 +1955,7 @@
 	task.52277071AFDB6165.title: "Reach Level 444"
 	quest.5955438314C62D24.title: "Level 445"
 	quest.5955438314C62D24.quest_subtitle: "M.E.G. level file"
-	quest.5955438314C62D24.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.5955438314C62D24.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "A pitch-black forest that repeats. Walk far enough and the same hamlet returns.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.150E8D053FF8D3C2.title: "Reach Level 445"
 	quest.7E12EA1D7F32F1F2.title: "Level 446 (unrecorded)"
 	quest.7E12EA1D7F32F1F2.quest_subtitle: "M.E.G. level file"
@@ -1967,7 +1967,7 @@
 	task.1A6A975BE568CECA.title: "Reach Level 447"
 	quest.39B917199051873D.title: "Level 448"
 	quest.39B917199051873D.quest_subtitle: "M.E.G. level file"
-	quest.39B917199051873D.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.39B917199051873D.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "A stone prison in a shallow sea, bigger inside than out.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.73D74504500E2D66.title: "Reach Level 448"
 	quest.0E85423583D31D98.title: "Level 449 (unrecorded)"
 	quest.0E85423583D31D98.quest_subtitle: "M.E.G. level file"
@@ -1975,11 +1975,11 @@
 	task.47C564AA460A3525.title: "Reach Level 449"
 	quest.2695DACC4CA06F01.title: "Level 450"
 	quest.2695DACC4CA06F01.quest_subtitle: "M.E.G. level file"
-	quest.2695DACC4CA06F01.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.2695DACC4CA06F01.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "A study behind two stone doors, with the oldest Iliad. You will forget it.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.5395F1740DC0F3C9.title: "Reach Level 450"
 	quest.7B7FAAF7302119A0.title: "Level 451"
 	quest.7B7FAAF7302119A0.quest_subtitle: "M.E.G. level file"
-	quest.7B7FAAF7302119A0.quest_desc: ["{image:backrooms:textures/card/c890731aca71.png width:210 height:28 align:center}", "", "&#FE5040◆&r &lUnsafe&r", "&#FE5040◆&r &lUnsecure&r", "&#FE5040◆&r &lHigh entity count&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.7B7FAAF7302119A0.quest_desc: ["{image:backrooms:textures/card/c890731aca71.png width:210 height:28 align:center}", "", "&#FE5040◆&r &lUnsafe&r", "&#FE5040◆&r &lUnsecure&r", "&#FE5040◆&r &lHigh entity count&r", "", "A town in a flower field. A thousand people lived here. Nobody does now.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.3BCA69B0A96B4E02.title: "Reach Level 451"
 	quest.7CE0FF803CE359DD.title: "Level 452 (unrecorded)"
 	quest.7CE0FF803CE359DD.quest_subtitle: "M.E.G. level file"
@@ -1999,7 +1999,7 @@
 	task.01BB54AB45F7E56C.title: "Reach Level 455"
 	quest.2585C85FF86FCE85.title: "Level 456"
 	quest.2585C85FF86FCE85.quest_subtitle: "M.E.G. level file"
-	quest.2585C85FF86FCE85.quest_desc: ["{image:backrooms:textures/card/6d44087992f7.png width:210 height:28 align:center}", "", "&#CC8E71◆&r &l不安全&r", "&#CC8E71◆&r &l不稳定&r", "&#CC8E71◆&r &l重力改变&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.2585C85FF86FCE85.quest_desc: ["{image:backrooms:textures/card/6d44087992f7.png width:210 height:28 align:center}", "", "&#CC8E71◆&r &l不安全&r", "&#CC8E71◆&r &l不稳定&r", "&#CC8E71◆&r &l重力改变&r", "", "&c-68 °C on the surface; you have minutes.&r Find a ladder in the ruins and go down.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.6E81B289FB79AC9F.title: "Reach Level 456"
 	quest.57A9248BA3BCF605.title: "Level 457 (unrecorded)"
 	quest.57A9248BA3BCF605.quest_subtitle: "M.E.G. level file"
@@ -2007,7 +2007,7 @@
 	task.3C0839D7184E50A8.title: "Reach Level 457"
 	quest.54F74AEBB7420887.title: "Level 458"
 	quest.54F74AEBB7420887.quest_subtitle: "M.E.G. level file"
-	quest.54F74AEBB7420887.quest_desc: ["{image:backrooms:textures/card/c890731aca71.png width:210 height:28 align:center}", "", "&#FE5040◆&r &lUnsafe&r", "&#FE5040◆&r &lUnsecure&r", "&#FE5040◆&r &lHigh entity count&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.54F74AEBB7420887.quest_desc: ["{image:backrooms:textures/card/c890731aca71.png width:210 height:28 align:center}", "", "&#FE5040◆&r &lUnsafe&r", "&#FE5040◆&r &lUnsecure&r", "&#FE5040◆&r &lHigh entity count&r", "", "The deeper you go, the more the walls drip. Read the menu before you order.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.11C138D6F30AD4C9.title: "Reach Level 458"
 	quest.1D1BB3721F896FE9.title: "Level 459 (unrecorded)"
 	quest.1D1BB3721F896FE9.quest_subtitle: "M.E.G. level file"
@@ -2027,7 +2027,7 @@
 	task.67970F396387A042.title: "Reach Level 462"
 	quest.41D91437E2BBA4F2.title: "Level 463"
 	quest.41D91437E2BBA4F2.quest_subtitle: "M.E.G. level file"
-	quest.41D91437E2BBA4F2.quest_desc: ["{image:backrooms:textures/card/503600293488.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l实体横行&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.41D91437E2BBA4F2.quest_desc: ["{image:backrooms:textures/card/503600293488.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l实体横行&r", "", "A concrete wasteland at 40% gravity. Hide in the ruins when the dust comes.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.4224B6F89161D460.title: "Reach Level 463"
 	quest.063E2EDB50B68E39.title: "Level 464 (unrecorded)"
 	quest.063E2EDB50B68E39.quest_subtitle: "M.E.G. level file"
@@ -2039,7 +2039,7 @@
 	task.36CD14F8C93508FD.title: "Reach Level 465"
 	quest.644998FB6D32767C.title: "Level 466"
 	quest.644998FB6D32767C.quest_subtitle: "M.E.G. level file"
-	quest.644998FB6D32767C.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.644998FB6D32767C.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "&cThose lights are not fireflies.&r Do not chase the house on the horizon.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.0F3F15FEC31068AB.title: "Reach Level 466"
 	quest.7D08E5683910EA4C.title: "Level 467 (unrecorded)"
 	quest.7D08E5683910EA4C.quest_subtitle: "M.E.G. level file"
@@ -2051,15 +2051,15 @@
 	task.723471B95CACF1FB.title: "Reach Level 468"
 	quest.7907DCCBC90E2AC7.title: "Level 469"
 	quest.7907DCCBC90E2AC7.quest_subtitle: "M.E.G. level file"
-	quest.7907DCCBC90E2AC7.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.7907DCCBC90E2AC7.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "One road, bluebonnets, endless good weather. A rare place to rest.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.63766E7CF97C4815.title: "Reach Level 469"
 	quest.2774D10551E5971A.title: "Level 470"
 	quest.2774D10551E5971A.quest_subtitle: "M.E.G. level file"
-	quest.2774D10551E5971A.quest_desc: ["{image:backrooms:textures/card/d69f40196620.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l旧回忆&r", "&#33CCB3◆&r &l可提供日常必需品&r", "&#33CCB3◆&r &l无实体&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.2774D10551E5971A.quest_desc: ["{image:backrooms:textures/card/d69f40196620.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l旧回忆&r", "&#33CCB3◆&r &l可提供日常必需品&r", "&#33CCB3◆&r &l无实体&r", "", "The home of a friend who is gone. Stay a while, but not forever.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.1328110A146527C4.title: "Reach Level 470"
 	quest.11FA84F92D556204.title: "Level 471"
 	quest.11FA84F92D556204.quest_subtitle: "M.E.G. level file"
-	quest.11FA84F92D556204.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.11FA84F92D556204.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "Layered highways in orange fog. When the lamps all die, leave.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.0AD8B51207849C6C.title: "Reach Level 471"
 	quest.264FFB1797D67AA7.title: "Level 472 (unrecorded)"
 	quest.264FFB1797D67AA7.quest_subtitle: "M.E.G. level file"
@@ -2071,7 +2071,7 @@
 	task.0765183AFAA33935.title: "Reach Level 473"
 	quest.71D96E0F841A2560.title: "Level 474"
 	quest.71D96E0F841A2560.quest_subtitle: "M.E.G. level file"
-	quest.71D96E0F841A2560.quest_desc: ["{image:backrooms:textures/card/8155b4645dad.png width:210 height:28 align:center}", "", "&#E8C03A◆&r &l安全？&r", "&#E8C03A◆&r &l不稳定&r", "&#E8C03A◆&r &l缺乏实体？&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.71D96E0F841A2560.quest_desc: ["{image:backrooms:textures/card/8155b4645dad.png width:210 height:28 align:center}", "", "&#E8C03A◆&r &l安全？&r", "&#E8C03A◆&r &l不稳定&r", "&#E8C03A◆&r &l缺乏实体？&r", "", "Welcome to National Park 474. The four who went into the cave stopped answering.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.2F07C9C66D9F4AE8.title: "Reach Level 474"
 	quest.2D2497C47FA9DC10.title: "Level 475 (unrecorded)"
 	quest.2D2497C47FA9DC10.quest_subtitle: "M.E.G. level file"
@@ -2091,35 +2091,35 @@
 	task.00338379FB19C4A6.title: "Reach Level 478"
 	quest.579A5A5E9DCFC9A2.title: "Level 479"
 	quest.579A5A5E9DCFC9A2.quest_subtitle: "M.E.G. level file"
-	quest.579A5A5E9DCFC9A2.quest_desc: ["{image:backrooms:textures/card/c9c4c77d6477.png width:210 height:28 align:center}", "", "&#CC3333◆&r &lUnsafe&r", "&#CC3333◆&r &lUnsecure&r", "&#CC3333◆&r &lEntity infestation&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.579A5A5E9DCFC9A2.quest_desc: ["{image:backrooms:textures/card/c9c4c77d6477.png width:210 height:28 align:center}", "", "&#CC3333◆&r &lUnsafe&r", "&#CC3333◆&r &lUnsecure&r", "&#CC3333◆&r &lEntity infestation&r", "", "&cThe longer you stay, the more you lose.&r Hold on until it lets you go.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.257CEFB2C4B83316.title: "Reach Level 479"
 	quest.2AD8D32BBD017A9F.title: "Level 480"
 	quest.2AD8D32BBD017A9F.quest_subtitle: "M.E.G. level file"
-	quest.2AD8D32BBD017A9F.quest_desc: ["{image:backrooms:textures/card/907cd9e2d4c8.png width:210 height:28 align:center}", "", "&#F9823E◆&r &lUnsafe&r", "&#F9823E◆&r &lUnsecure&r", "&#F9823E◆&r &lMedium entity count&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.2AD8D32BBD017A9F.quest_desc: ["{image:backrooms:textures/card/907cd9e2d4c8.png width:210 height:28 align:center}", "", "&#F9823E◆&r &lUnsafe&r", "&#F9823E◆&r &lUnsecure&r", "&#F9823E◆&r &lMedium entity count&r", "", "The goods are delicious, and some explode. &cThink before you reach.&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.0BA71E9BEA00570E.title: "Reach Level 480"
 	quest.06E3493831F08BE7.title: "Level 481"
 	quest.06E3493831F08BE7.quest_subtitle: "M.E.G. level file"
-	quest.06E3493831F08BE7.quest_desc: ["{image:backrooms:textures/card/e05e7ab5aa06.png width:210 height:28 align:center}", "", "&#847FCC◆&r &l到处都一团糟&r", "&#847FCC◆&r &l特别容易迷路&r", "&#847FCC◆&r &l奇多的敌意实体>:(&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.06E3493831F08BE7.quest_desc: ["{image:backrooms:textures/card/e05e7ab5aa06.png width:210 height:28 align:center}", "", "&#847FCC◆&r &l到处都一团糟&r", "&#847FCC◆&r &l特别容易迷路&r", "&#847FCC◆&r &l奇多的敌意实体>:(&r", "", "Rooms that clip through each other. Trust none of the lights.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.23EF32E59ACBEB11.title: "Reach Level 481"
 	quest.4C83581ABE02CC8E.title: "Level 482"
 	quest.4C83581ABE02CC8E.quest_subtitle: "M.E.G. level file"
-	quest.4C83581ABE02CC8E.quest_desc: ["{image:backrooms:textures/card/c890731aca71.png width:210 height:28 align:center}", "", "&#FE5040◆&r &lUnsafe&r", "&#FE5040◆&r &lUnsecure&r", "&#FE5040◆&r &lHigh entity count&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.4C83581ABE02CC8E.quest_desc: ["{image:backrooms:textures/card/c890731aca71.png width:210 height:28 align:center}", "", "&#FE5040◆&r &lUnsafe&r", "&#FE5040◆&r &lUnsecure&r", "&#FE5040◆&r &lHigh entity count&r", "", "A reserve lost in blue haze. When your head hurts, you have stayed too long.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.2E8D2689249DD9C9.title: "Reach Level 482"
 	quest.1F5D6B902A813B5A.title: "Level 483"
 	quest.1F5D6B902A813B5A.quest_subtitle: "M.E.G. level file"
-	quest.1F5D6B902A813B5A.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.1F5D6B902A813B5A.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "A white forest like a pencil sketch. Do you remember how you got here?", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.3CE50AC303D64791.title: "Reach Level 483"
 	quest.5A3DE4796E909660.title: "Level 484"
 	quest.5A3DE4796E909660.quest_subtitle: "M.E.G. level file"
-	quest.5A3DE4796E909660.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.5A3DE4796E909660.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "A white mansion, half renovated. The furniture is on the ceiling.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.55F1B676359F01FF.title: "Reach Level 484"
 	quest.1F0BAC0F385C9DA4.title: "Level 485"
 	quest.1F0BAC0F385C9DA4.quest_subtitle: "M.E.G. level file"
-	quest.1F0BAC0F385C9DA4.quest_desc: ["{image:backrooms:textures/card/c9c4c77d6477.png width:210 height:28 align:center}", "", "&#CC3333◆&r &lUnsafe&r", "&#CC3333◆&r &lUnsecure&r", "&#CC3333◆&r &lEntity infestation&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.1F0BAC0F385C9DA4.quest_desc: ["{image:backrooms:textures/card/c9c4c77d6477.png width:210 height:28 align:center}", "", "&#CC3333◆&r &lUnsafe&r", "&#CC3333◆&r &lUnsecure&r", "&#CC3333◆&r &lEntity infestation&r", "", "A burnt, mouldy mansion where it is always midnight. Mind the floor.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.228B97D04F668C69.title: "Reach Level 485"
 	quest.10DDF3A8B5A84A04.title: "Level 486"
 	quest.10DDF3A8B5A84A04.quest_subtitle: "M.E.G. level file"
-	quest.10DDF3A8B5A84A04.quest_desc: ["{image:backrooms:textures/card/eba96200886c.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l已遭败坏&r", "&#CCCCCC◆&r &l极其危险&r", "&#CCCCCC◆&r &l高生物量&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.10DDF3A8B5A84A04.quest_desc: ["{image:backrooms:textures/card/eba96200886c.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l已遭败坏&r", "&#CCCCCC◆&r &l极其危险&r", "&#CCCCCC◆&r &l高生物量&r", "", "&cThe radiation adds up.&r Stay away from the glow and head for the woods.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.04B5407529E4050E.title: "Reach Level 486"
 	quest.546F4A24E319FAC6.title: "Level 487 (unrecorded)"
 	quest.546F4A24E319FAC6.quest_subtitle: "M.E.G. level file"
@@ -2135,7 +2135,7 @@
 	task.43DDEFCFB8A50C63.title: "Reach Level 489"
 	quest.1EC6399E2516D842.title: "Level 490"
 	quest.1EC6399E2516D842.quest_subtitle: "M.E.G. level file"
-	quest.1EC6399E2516D842.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.1EC6399E2516D842.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "Meetinghouse after meetinghouse. They are kind, if you agree to be baptised.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.03DDDE75D95724E8.title: "Reach Level 490"
 	quest.4B75A5D1EADFF842.title: "Level 491 (unrecorded)"
 	quest.4B75A5D1EADFF842.quest_subtitle: "M.E.G. level file"
@@ -2151,11 +2151,11 @@
 	task.2E41349792E39D57.title: "Reach Level 493"
 	quest.2BD24CD4A1D6D0E7.title: "Level 494"
 	quest.2BD24CD4A1D6D0E7.quest_subtitle: "M.E.G. level file"
-	quest.2BD24CD4A1D6D0E7.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l众神秘的属性&r", "&#CCCCCC◆&r &l被遗忘的信息&r", "&#CCCCCC◆&r &l未证实的回忆&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.2BD24CD4A1D6D0E7.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l众神秘的属性&r", "&#CCCCCC◆&r &l被遗忘的信息&r", "&#CCCCCC◆&r &l未证实的回忆&r", "", "&cOnce inside the school, do not leave its grounds.&r The way out is under the lake.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.61B168E87A30C794.title: "Reach Level 494"
 	quest.65316E8BB9B817A1.title: "Level 495"
 	quest.65316E8BB9B817A1.quest_subtitle: "M.E.G. level file"
-	quest.65316E8BB9B817A1.quest_desc: ["{image:backrooms:textures/card/51f82e9b7822.png width:210 height:28 align:center}", "", "&#FFD440◆&r &lSafe&r", "&#FFD440◆&r &lSecure&r", "&#FFD440◆&r &lMinimal entity count&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.65316E8BB9B817A1.quest_desc: ["{image:backrooms:textures/card/51f82e9b7822.png width:210 height:28 align:center}", "", "&#FFD440◆&r &lSafe&r", "&#FFD440◆&r &lSecure&r", "&#FFD440◆&r &lMinimal entity count&r", "", "Grey sand, black water, one yellow lamp. The ferryman waits for your coin.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.42FDA8101FE1BF1B.title: "Reach Level 495"
 	quest.2DAEC64E86585A0E.title: "Level 496 (unrecorded)"
 	quest.2DAEC64E86585A0E.quest_subtitle: "M.E.G. level file"
@@ -2171,11 +2171,11 @@
 	task.47C4977480163C6F.title: "Reach Level 498"
 	quest.1BFC5C81CBC5F5D4.title: "Level 499"
 	quest.1BFC5C81CBC5F5D4.quest_subtitle: "M.E.G. level file"
-	quest.1BFC5C81CBC5F5D4.quest_desc: ["{image:backrooms:textures/card/51f82e9b7822.png width:210 height:28 align:center}", "", "&#FFD440◆&r &lSafe&r", "&#FFD440◆&r &lSecure&r", "&#FFD440◆&r &lMinimal entity count&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.1BFC5C81CBC5F5D4.quest_desc: ["{image:backrooms:textures/card/51f82e9b7822.png width:210 height:28 align:center}", "", "&#FFD440◆&r &lSafe&r", "&#FFD440◆&r &lSecure&r", "&#FFD440◆&r &lMinimal entity count&r", "", "A maze of forest, cave and mud-brick halls. Trees grow from the ceiling too.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.5D3697C667FB9E0F.title: "Reach Level 499"
 	quest.7A83C90630A3B2D0.title: "Level 500"
 	quest.7A83C90630A3B2D0.quest_subtitle: "M.E.G. level file"
-	quest.7A83C90630A3B2D0.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.7A83C90630A3B2D0.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "A warship's upper deck with no outside. The radios keep calling for help.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.7312BE89CEAD64F5.title: "Reach Level 500"
 	quest.146C51AFD3187C71.title: "Level 501 (unrecorded)"
 	quest.146C51AFD3187C71.quest_subtitle: "M.E.G. level file"

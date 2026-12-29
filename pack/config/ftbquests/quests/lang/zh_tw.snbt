@@ -1955,7 +1955,7 @@
 	task.52277071AFDB6165.title: "抵達 Level 444"
 	quest.5955438314C62D24.title: "Level 445「方興未艾」"
 	quest.5955438314C62D24.quest_subtitle: "M.E.G. 層級檔案"
-	quest.5955438314C62D24.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 445為一密林層級，永恆地浸沒在濃重的黑暗之中。Level 445中的樹雖與現實世界中的任一物種都並無關聯，卻大都表現著常綠與闊葉的特徵，多與生於北美的樹種類似。整個層級似乎是完全平坦的，除去綠植本身外便再無顯著的地質特點。此外，Level 445的實際規模或許相當狹小，直行大約20分鐘便可看到重複循環的某樣地標。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5955438314C62D24.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 445為一密林層級，永恆地浸沒在濃重的黑暗之中。Level 445中的樹雖與現實世界中的任一物種都並無關聯，卻大都表現著常綠與闊葉的特徵，多與生於北美的樹種類似。整個層級似乎是完全平坦的，除去綠植本身外便再無顯著的地質特點。此外，Level 445的實際規模或許相當狹小，直行大約20分鐘便可看到重複循環的某樣地標。", "", "會重複的漆黑森林。走二十分鐘會看到同一個小鎮。", "", "&a&l紀錄過的走法&r", "・一棵奇怪而發亮的樹", "・沉進那座狹小、奇異的水池", "・一棵黑得看不見的樹", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.150E8D053FF8D3C2.title: "抵達 Level 445"
 	quest.7E12EA1D7F32F1F2.title: "Level 446（尚無紀錄）"
 	quest.7E12EA1D7F32F1F2.quest_subtitle: "M.E.G. 層級檔案"
@@ -1967,7 +1967,7 @@
 	task.1A6A975BE568CECA.title: "抵達 Level 447"
 	quest.39B917199051873D.title: "Level 448「獄」"
 	quest.39B917199051873D.quest_subtitle: "M.E.G. 層級檔案"
-	quest.39B917199051873D.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 448僅由一座廣闊的島嶼，以及島嶼上一座石質監獄所組成；監獄從外觀上看，很似19世紀中期至20世紀中期的建築風格。除此之外的島嶼周圍，為枯草所蓋，鋪展到岸。本層級內天空永遠呈現深青，天中有星月，月與從地球上觀測的相似。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.39B917199051873D.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 448僅由一座廣闊的島嶼，以及島嶼上一座石質監獄所組成；監獄從外觀上看，很似19世紀中期至20世紀中期的建築風格。除此之外的島嶼周圍，為枯草所蓋，鋪展到岸。本層級內天空永遠呈現深青，天中有星月，月與從地球上觀測的相似。", "", "淺海中的石監獄，裡面比外面大。水離島越遠越淺。", "", "&a&l紀錄過的走法&r", "・泥質平原裡的洞穴", "・監獄裡少數打得開的牢門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.73D74504500E2D66.title: "抵達 Level 448"
 	quest.0E85423583D31D98.title: "Level 449（尚無紀錄）"
 	quest.0E85423583D31D98.quest_subtitle: "M.E.G. 層級檔案"
@@ -1975,11 +1975,11 @@
 	task.47C564AA460A3525.title: "抵達 Level 449"
 	quest.2695DACC4CA06F01.title: "Level 450「無常」"
 	quest.2695DACC4CA06F01.quest_subtitle: "M.E.G. 層級檔案"
-	quest.2695DACC4CA06F01.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "公寓樓盡頭的兩扇石門，後面是佈滿灰塵的藏書與仿製的器物。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2695DACC4CA06F01.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "公寓樓盡頭的兩扇石門，後面是佈滿灰塵的藏書與仿製的器物。", "", "兩扇石門後的書房，放著最早的《伊利亞德》。走了就會忘記。", "", "&a&l紀錄過的走法&r", "・那兩扇一模一樣的石門。離開以後你不會記得這裡", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.5395F1740DC0F3C9.title: "抵達 Level 450"
 	quest.7B7FAAF7302119A0.title: "Level 451"
 	quest.7B7FAAF7302119A0.quest_subtitle: "M.E.G. 層級檔案"
-	quest.7B7FAAF7302119A0.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "Level 451 是一片無窮大的平坦的原野，層級內的草地呈枯黃狀，花朵則全部凋謝。層級的天空總呈現深灰色，但沒有降水記錄。該層級具有與 Level 0 相似的特性，即在其中時將始終無法與其他流浪者相見。層級內唯一發現的人造結構是一處曾經繁榮一時的社區遺蹟，社區內建築物多損毀，物資均已腐爛。遺蹟以外唯一顯著的事物是一處巨坑，坑底有該層級唯一的出口。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7B7FAAF7302119A0.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "Level 451 是一片無窮大的平坦的原野，層級內的草地呈枯黃狀，花朵則全部凋謝。層級的天空總呈現深灰色，但沒有降水記錄。該層級具有與 Level 0 相似的特性，即在其中時將始終無法與其他流浪者相見。層級內唯一發現的人造結構是一處曾經繁榮一時的社區遺蹟，社區內建築物多損毀，物資均已腐爛。遺蹟以外唯一顯著的事物是一處巨坑，坑底有該層級唯一的出口。", "", "住過一千人的花田小鎮，現在一個人也沒有。", "", "&a&l紀錄過的走法&r", "・花田中間那個大洞的底部", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.3BCA69B0A96B4E02.title: "抵達 Level 451"
 	quest.7CE0FF803CE359DD.title: "Level 452（尚無紀錄）"
 	quest.7CE0FF803CE359DD.quest_subtitle: "M.E.G. 層級檔案"
@@ -1999,7 +1999,7 @@
 	task.01BB54AB45F7E56C.title: "抵達 Level 455"
 	quest.2585C85FF86FCE85.title: "Level 456「極夜冰河」"
 	quest.2585C85FF86FCE85.quest_subtitle: "M.E.G. 層級檔案"
-	quest.2585C85FF86FCE85.quest_desc: ["{image:backrooms:textures/card/443252e4836d.png width:210 height:28 align:center}", "", "&#CC8E71◆&r &l不安全&r", "&#CC8E71◆&r &l不穩定&r", "&#CC8E71◆&r &l重力改變&r", "", "Level 456 缺少晝夜循環，因此層級被永遠籠罩於黑暗中。平均 -68 攝氏度的低溫使任何無保護暴露皮膚者死亡。極冷的環境使暴風雪的形成並非偶然。偶爾狂風帶來由高危物質構成的冰雹，而冰雹中的物質改變著它們周圍的重力。更多的研究表明這種物質可能使某人無視該層級的重力效應，但這極其危險，因為冰雹中有液態甲烷的痕跡存在。當冰雹碰撞地面，其中的液體將四散噴出，導致湖泊的產生。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2585C85FF86FCE85.quest_desc: ["{image:backrooms:textures/card/443252e4836d.png width:210 height:28 align:center}", "", "&#CC8E71◆&r &l不安全&r", "&#CC8E71◆&r &l不穩定&r", "&#CC8E71◆&r &l重力改變&r", "", "Level 456 缺少晝夜循環，因此層級被永遠籠罩於黑暗中。平均 -68 攝氏度的低溫使任何無保護暴露皮膚者死亡。極冷的環境使暴風雪的形成並非偶然。偶爾狂風帶來由高危物質構成的冰雹，而冰雹中的物質改變著它們周圍的重力。更多的研究表明這種物質可能使某人無視該層級的重力效應，但這極其危險，因為冰雹中有液態甲烷的痕跡存在。當冰雹碰撞地面，其中的液體將四散噴出，導致湖泊的產生。", "", "&c地面零下 68 度，待不了幾分鐘。&r快找廢墟裡的梯子下去。", "", "&a&l紀錄過的走法&r", "・鍋爐房深處，凍傷室裡面的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.6E81B289FB79AC9F.title: "抵達 Level 456"
 	quest.57A9248BA3BCF605.title: "Level 457（尚無紀錄）"
 	quest.57A9248BA3BCF605.quest_subtitle: "M.E.G. 層級檔案"
@@ -2007,7 +2007,7 @@
 	task.3C0839D7184E50A8.title: "抵達 Level 457"
 	quest.54F74AEBB7420887.title: "Level 458「佩德羅帕帕披排鋪」"
 	quest.54F74AEBB7420887.quest_subtitle: "M.E.G. 層級檔案"
-	quest.54F74AEBB7420887.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "房間之間的建築風格不同，常見的風格是野性主義與藝術裝飾。層級內多數區域間有門相隔，這些隔門類型從標準的木門到玻璃的旋轉門各種各樣，後者的旋轉裝置卻常常壞掉，除非有人推動，否則它將不會移動。Level 458 存在四類房間，分別為餐廳、廚房、洗手間與儲藏室。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.54F74AEBB7420887.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "房間之間的建築風格不同，常見的風格是野性主義與藝術裝飾。層級內多數區域間有門相隔，這些隔門類型從標準的木門到玻璃的旋轉門各種各樣，後者的旋轉裝置卻常常壞掉，除非有人推動，否則它將不會移動。Level 458 存在四類房間，分別為餐廳、廚房、洗手間與儲藏室。", "", "越往裡走，牆上的油越多。看完菜單再決定要不要點餐。", "", "&a&l紀錄過的走法&r", "・天花板滴著藍色油漆的走廊盡頭", "・上了鎖、刻著「已有人」的廁所門", "・貼著廁所裡慢半秒的鏡子", "・走進完全黑暗的儲藏室深處", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.11C138D6F30AD4C9.title: "抵達 Level 458"
 	quest.1D1BB3721F896FE9.title: "Level 459（尚無紀錄）"
 	quest.1D1BB3721F896FE9.quest_subtitle: "M.E.G. 層級檔案"
@@ -2027,7 +2027,7 @@
 	task.67970F396387A042.title: "抵達 Level 462"
 	quest.41D91437E2BBA4F2.title: "Level 463「砼墟」"
 	quest.41D91437E2BBA4F2.quest_subtitle: "M.E.G. 層級檔案"
-	quest.41D91437E2BBA4F2.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l環境危害&r", "&#CC3733◆&r &l極度不宜居&r", "&#CC3733◆&r &l實體橫行&r", "", "Level 463，亦稱“砼墟”是一片目前尚未探明具體大小的乾旱戶外區域。砼墟與前廳的自然乾旱區域別無二致，有類似沙漠，苔原的地域，不同點則是該層級除了被陽光曬至褪色開裂乃至風化的混凝土外沒有發現別的礦物質， 這些混凝土構成了如山丘，峭壁等自然景觀。砼墟上的重力較為特別且輕微，約等於地球重力的40%，與火星表面的重力相近。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.41D91437E2BBA4F2.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l環境危害&r", "&#CC3733◆&r &l極度不宜居&r", "&#CC3733◆&r &l實體橫行&r", "", "Level 463，亦稱“砼墟”是一片目前尚未探明具體大小的乾旱戶外區域。砼墟與前廳的自然乾旱區域別無二致，有類似沙漠，苔原的地域，不同點則是該層級除了被陽光曬至褪色開裂乃至風化的混凝土外沒有發現別的礦物質， 這些混凝土構成了如山丘，峭壁等自然景觀。砼墟上的重力較為特別且輕微，約等於地球重力的40%，與火星表面的重力相近。", "", "重力只有四成的混凝土荒野。沙塵暴來時躲進廢墟。", "", "&a&l紀錄過的走法&r", "・廢墟裡沒有門板的門框。通往某個工業層級", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.4224B6F89161D460.title: "抵達 Level 463"
 	quest.063E2EDB50B68E39.title: "Level 464（尚無紀錄）"
 	quest.063E2EDB50B68E39.quest_subtitle: "M.E.G. 層級檔案"
@@ -2039,7 +2039,7 @@
 	task.36CD14F8C93508FD.title: "抵達 Level 465"
 	quest.644998FB6D32767C.title: "Level 466「火光渴望」"
 	quest.644998FB6D32767C.quest_subtitle: "M.E.G. 層級檔案"
-	quest.644998FB6D32767C.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "Level 466 是後室的第 467 層，Level 466 是一個（假定的）無限鄉村，該層級終為黃昏，天空被陰霾覆蓋。Level 466 平均氣溫相當於溫帶地區春季氣溫，最高溫度 7℃，最低溫度 -2℃，強降雨是 Level 466 的典型特徵，每兩週有至少一場的暴風雨在該層是極常見的。這些暴風雨的範圍似乎包括整個 Level 466。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.644998FB6D32767C.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "Level 466 是後室的第 467 層，Level 466 是一個（假定的）無限鄉村，該層級終為黃昏，天空被陰霾覆蓋。Level 466 平均氣溫相當於溫帶地區春季氣溫，最高溫度 7℃，最低溫度 -2℃，強降雨是 Level 466 的典型特徵，每兩週有至少一場的暴風雨在該層是極常見的。這些暴風雨的範圍似乎包括整個 Level 466。", "", "&c那些小光點不是螢火蟲。&r別靠近，也別追地平線上的房子。", "", "&a&l紀錄過的走法&r", "・在一棵沒有年輪的老樹旁邊睡著", "・湖灘上半埋在沙裡的混凝土立方體", "・湖底的洞穴，直到看不見光", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.0F3F15FEC31068AB.title: "抵達 Level 466"
 	quest.7D08E5683910EA4C.title: "Level 467（尚無紀錄）"
 	quest.7D08E5683910EA4C.quest_subtitle: "M.E.G. 層級檔案"
@@ -2051,15 +2051,15 @@
 	task.723471B95CACF1FB.title: "抵達 Level 468"
 	quest.7907DCCBC90E2AC7.title: "Level 469「矢車菊田」"
 	quest.7907DCCBC90E2AC7.quest_subtitle: "M.E.G. 層級檔案"
-	quest.7907DCCBC90E2AC7.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 469是一片矢車菊田，被一條道路分割成兩半。天氣一貫晴朗溫暖，但環境溫度與表觀溫度會隨風雲變幻而浮動。道路兩側的路肩鋪有礫石，一些區域表現出與機動車輪胎印吻合的凹陷。該層級表現為環狀，沿道路行進或穿過花田終將回到原點。道路兩側各有一道柵欄，通常由短木樑構成，其間用金屬絲或木橫樑串連。柵欄的一些區域存在破損或缺失，可被輕易拆下並由此進入矢車菊田。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7907DCCBC90E2AC7.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 469是一片矢車菊田，被一條道路分割成兩半。天氣一貫晴朗溫暖，但環境溫度與表觀溫度會隨風雲變幻而浮動。道路兩側的路肩鋪有礫石，一些區域表現出與機動車輪胎印吻合的凹陷。該層級表現為環狀，沿道路行進或穿過花田終將回到原點。道路兩側各有一道柵欄，通常由短木樑構成，其間用金屬絲或木橫樑串連。柵欄的一些區域存在破損或缺失，可被輕易拆下並由此進入矢車菊田。", "", "一條路、一片矢車菊、永遠的好天氣。難得能休息的地方。", "", "&a&l紀錄過的走法&r", "・低著頭一直走，走到路開始重複", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.63766E7CF97C4815.title: "抵達 Level 469"
 	quest.2774D10551E5971A.title: "Level 470「與你在一起的回憶」"
 	quest.2774D10551E5971A.quest_subtitle: "M.E.G. 層級檔案"
-	quest.2774D10551E5971A.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l舊回憶&r", "&#33CCB3◆&r &l可提供日常必需品&r", "&#33CCB3◆&r &l無實體&r", "", "Level 470 是一棟外觀因觀察者而異的房屋。流浪者將會遇見其朋友的房屋，而據報告稱出現的房屋通常歸屬於已死亡或失去聯絡的朋友。流浪者可以前往房屋區域外，但其僅可見到一片無盡的原野。遠處模糊可見山脈的暗色剪影，其上長有數種不同的草。在房屋外部不存在諸如小蟲或飛鳥等有機生命體，且也因此不存在除由流浪者製造的聲音以及某些自然聲音（比如風聲）之外的任何聲音。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2774D10551E5971A.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l舊回憶&r", "&#33CCB3◆&r &l可提供日常必需品&r", "&#33CCB3◆&r &l無實體&r", "", "Level 470 是一棟外觀因觀察者而異的房屋。流浪者將會遇見其朋友的房屋，而據報告稱出現的房屋通常歸屬於已死亡或失去聯絡的朋友。流浪者可以前往房屋區域外，但其僅可見到一片無盡的原野。遠處模糊可見山脈的暗色剪影，其上長有數種不同的草。在房屋外部不存在諸如小蟲或飛鳥等有機生命體，且也因此不存在除由流浪者製造的聲音以及某些自然聲音（比如風聲）之外的任何聲音。", "", "一個已經不在的朋友的家。想待多久都可以，但不能永遠。", "", "&a&l紀錄過的走法&r", "・屋子裡那扇寫著「是時候回去了」的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.1328110A146527C4.title: "抵達 Level 470"
 	quest.11FA84F92D556204.title: "Level 471「蛛網公路」"
 	quest.11FA84F92D556204.quest_subtitle: "M.E.G. 層級檔案"
-	quest.11FA84F92D556204.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 471的公路構成蛛網般的多層網絡，層層疊疊，無限延伸，直至漸漸淡出視野。永恆濃霧籠罩著公路，超出某一範圍後便幾乎視物不清。公路本身具有非歐幾里得特性，以不可預測的方式移動、循環，與傳統空間邏輯全然相悖。試圖建立固定參考點的嘗試均以失敗告終——地標要麼出現在錯亂的位置，要麼徹底消失。Level 471還具有與Level 0相同的孤立效應，使流浪者無法遇到其他同伴。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.11FA84F92D556204.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 471的公路構成蛛網般的多層網絡，層層疊疊，無限延伸，直至漸漸淡出視野。永恆濃霧籠罩著公路，超出某一範圍後便幾乎視物不清。公路本身具有非歐幾里得特性，以不可預測的方式移動、循環，與傳統空間邏輯全然相悖。試圖建立固定參考點的嘗試均以失敗告終——地標要麼出現在錯亂的位置，要麼徹底消失。Level 471還具有與Level 0相同的孤立效應，使流浪者無法遇到其他同伴。", "", "橘霧裡層層相疊的公路。路燈一起熄掉時，快走。", "", "&a&l紀錄過的走法&r", "・路面上的下水道井蓋", "・試著破壞鏽蝕的標牌", "・從公路上掉下去", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.0AD8B51207849C6C.title: "抵達 Level 471"
 	quest.264FFB1797D67AA7.title: "Level 472（尚無紀錄）"
 	quest.264FFB1797D67AA7.quest_subtitle: "M.E.G. 層級檔案"
@@ -2071,7 +2071,7 @@
 	task.0765183AFAA33935.title: "抵達 Level 473"
 	quest.71D96E0F841A2560.title: "Level 474「474號國家公園」"
 	quest.71D96E0F841A2560.quest_subtitle: "M.E.G. 層級檔案"
-	quest.71D96E0F841A2560.quest_desc: ["{image:backrooms:textures/card/7c8d9b6105cc.png width:210 height:28 align:center}", "", "&#E8C03A◆&r &l安全？&r", "&#E8C03A◆&r &l不穩定&r", "&#E8C03A◆&r &l缺乏實體？&r", "", "Level 474是一片被濃密的，看似無限的森林所圍繞的空地。在空地之中，可以找到一個洞穴的入口。該層級的積雪永不融化，日夜交換的規律與前廳類似，白天持續9個小時，黑夜持續15個小時。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.71D96E0F841A2560.quest_desc: ["{image:backrooms:textures/card/7c8d9b6105cc.png width:210 height:28 align:center}", "", "&#E8C03A◆&r &l安全？&r", "&#E8C03A◆&r &l不穩定&r", "&#E8C03A◆&r &l缺乏實體？&r", "", "Level 474是一片被濃密的，看似無限的森林所圍繞的空地。在空地之中，可以找到一個洞穴的入口。該層級的積雪永不融化，日夜交換的規律與前廳類似，白天持續9個小時，黑夜持續15個小時。", "", "歡迎來到 474 號國家公園。下去洞穴的四個人都沒有再回話。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.2F07C9C66D9F4AE8.title: "抵達 Level 474"
 	quest.2D2497C47FA9DC10.title: "Level 475（尚無紀錄）"
 	quest.2D2497C47FA9DC10.quest_subtitle: "M.E.G. 層級檔案"
@@ -2091,35 +2091,35 @@
 	task.00338379FB19C4A6.title: "抵達 Level 478"
 	quest.579A5A5E9DCFC9A2.title: "Level 479「做完腦葉切除的我😂😂❗❗😂❗❗❗」"
 	quest.579A5A5E9DCFC9A2.quest_subtitle: "M.E.G. 層級檔案"
-	quest.579A5A5E9DCFC9A2.quest_desc: ["{image:backrooms:textures/card/a1f8174f5f60.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不穩定&r", "&#CC3333◆&r &l實體橫行&r", "", "Level 479是對一處神秘莫測之地的稱呼，其似乎存在於後室特有的邊界之外，或是位於無法以通常手段進入的區域之中。有意進入Level 479並不會取得什麼積極成果，而遺憾的是迄今為止所有進入其中的舉動皆是出於意外。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.579A5A5E9DCFC9A2.quest_desc: ["{image:backrooms:textures/card/a1f8174f5f60.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不穩定&r", "&#CC3333◆&r &l實體橫行&r", "", "Level 479是對一處神秘莫測之地的稱呼，其似乎存在於後室特有的邊界之外，或是位於無法以通常手段進入的區域之中。有意進入Level 479並不會取得什麼積極成果，而遺憾的是迄今為止所有進入其中的舉動皆是出於意外。", "", "&c待越久，忘掉的越多。&r撐到它放你走。", "", "&a&l紀錄過的走法&r", "・撐一到兩個小時，它會自己放你走", "・有時候放你去的不是原來的地方", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.257CEFB2C4B83316.title: "抵達 Level 479"
 	quest.2AD8D32BBD017A9F.title: "Level 480「不便利店」"
 	quest.2AD8D32BBD017A9F.quest_subtitle: "M.E.G. 層級檔案"
-	quest.2AD8D32BBD017A9F.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不穩定&r", "&#F9823E◆&r &l中量實體&r", "", "Level 480為一大型房間系統，包含數間各異的店面與門廊，其形似便利店、食品店、工具店以及電器店的入口。門廊會將流浪者引至規模相差極大的商店，有些如加油站便利店般窄小，而有些則如同飛機庫般龐大。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2AD8D32BBD017A9F.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不穩定&r", "&#F9823E◆&r &l中量實體&r", "", "Level 480為一大型房間系統，包含數間各異的店面與門廊，其形似便利店、食品店、工具店以及電器店的入口。門廊會將流浪者引至規模相差極大的商店，有些如加油站便利店般窄小，而有些則如同飛機庫般龐大。", "", "架上的東西很好吃，也可能會爆炸。&c拿之前想清楚。&r", "", "&a&l紀錄過的走法&r", "・某些店面的門會回到商場", "・連接商店的走廊，走著走著變成水管通道", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.0BA71E9BEA00570E.title: "抵達 Level 480"
 	quest.06E3493831F08BE7.title: "Level 481「密碼」"
 	quest.06E3493831F08BE7.quest_subtitle: "M.E.G. 層級檔案"
-	quest.06E3493831F08BE7.quest_desc: ["{image:backrooms:textures/card/d0f621179277.png width:210 height:28 align:center}", "", "&#847FCC◆&r &l到處都一團糟&r", "&#847FCC◆&r &l特別容易迷路&r", "&#847FCC◆&r &l奇多的敵意實體>:(&r", "", "哎呀，我都不知道從何說起了。當我們第一次瞭解它時，所有人的報告長的都不一樣。一團糟啊。結果證明，所有人的報告都有那麼點正確的地方！這個層級變化的是如此頻繁，導致這裡什麼都可能出現！牆壁互相穿模而過，地板非常可怕，每個窗戶都閃著各種各樣的明亮燈光。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.06E3493831F08BE7.quest_desc: ["{image:backrooms:textures/card/d0f621179277.png width:210 height:28 align:center}", "", "&#847FCC◆&r &l到處都一團糟&r", "&#847FCC◆&r &l特別容易迷路&r", "&#847FCC◆&r &l奇多的敵意實體>:(&r", "", "哎呀，我都不知道從何說起了。當我們第一次瞭解它時，所有人的報告長的都不一樣。一團糟啊。結果證明，所有人的報告都有那麼點正確的地方！這個層級變化的是如此頻繁，導致這裡什麼都可能出現！牆壁互相穿模而過，地板非常可怕，每個窗戶都閃著各種各樣的明亮燈光。", "", "互相穿過的房間。窗裡閃什麼顏色都不要信。", "", "&a&l紀錄過的走法&r", "・這裡到處都切得出去，只是不知道切去哪", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.23EF32E59ACBEB11.title: "抵達 Level 481"
 	quest.4C83581ABE02CC8E.title: "Level 482「低語」"
 	quest.4C83581ABE02CC8E.quest_subtitle: "M.E.G. 層級檔案"
-	quest.4C83581ABE02CC8E.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "低語是後室的第482層，通常可以通過Level 445進入，儘管具體入口在各個報告中說法不一。一開始，它看起來就像一個巨大的荒野保護區，整個層級各處都瀰漫著令人刺痛的藍色光芒。這讓許多探險者感到偏頭痛和頭痛，並且讓人越來越難以直視周圍環境。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4C83581ABE02CC8E.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "低語是後室的第482層，通常可以通過Level 445進入，儘管具體入口在各個報告中說法不一。一開始，它看起來就像一個巨大的荒野保護區，整個層級各處都瀰漫著令人刺痛的藍色光芒。這讓許多探險者感到偏頭痛和頭痛，並且讓人越來越難以直視周圍環境。", "", "藍得看不清的保護區。頭開始痛，就代表你待太久了。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.2E8D2689249DD9C9.title: "抵達 Level 482"
 	quest.1F5D6B902A813B5A.title: "Level 483「此外」"
 	quest.1F5D6B902A813B5A.quest_subtitle: "M.E.G. 層級檔案"
-	quest.1F5D6B902A813B5A.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "一片陌生的大森林，空地中央有棵大樹可當地標。沒有見過實體，但人在這裡會記不起事情。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1F5D6B902A813B5A.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "一片陌生的大森林，空地中央有棵大樹可當地標。沒有見過實體，但人在這裡會記不起事情。", "", "像鉛筆畫的白森林。你記得自己是怎麼來的嗎？", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.3CE50AC303D64791.title: "抵達 Level 483"
 	quest.5A3DE4796E909660.title: "Level 484「茫白景象」"
 	quest.5A3DE4796E909660.quest_subtitle: "M.E.G. 層級檔案"
-	quest.5A3DE4796E909660.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "茫白景象是一幢碩大無朋，正經翻修的白色房子，當中所見即是散落在該層級各處的梯級、工具、白色油漆以及其它建材。縱使其中空間重複而單調，每個區域依舊有著自己的不同之處。各房間在規制、形狀及內部家裝的方面上皆有不同。儘管它們間有驚人的相似性，但看上去也從未全然相同。其形貌與走廊、浴室、起居室以及廚房相類似。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5A3DE4796E909660.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "茫白景象是一幢碩大無朋，正經翻修的白色房子，當中所見即是散落在該層級各處的梯級、工具、白色油漆以及其它建材。縱使其中空間重複而單調，每個區域依舊有著自己的不同之處。各房間在規制、形狀及內部家裝的方面上皆有不同。儘管它們間有驚人的相似性，但看上去也從未全然相同。其形貌與走廊、浴室、起居室以及廚房相類似。", "", "裝修到一半的白色大宅。家具都釘在天花板上。", "", "&a&l紀錄過的走法&r", "・比別的門更亮的那一扇", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.55F1B676359F01FF.title: "抵達 Level 484"
 	quest.1F0BAC0F385C9DA4.title: "Level 485「蒙黑天空」"
 	quest.1F0BAC0F385C9DA4.quest_subtitle: "M.E.G. 層級檔案"
-	quest.1F0BAC0F385C9DA4.quest_desc: ["{image:backrooms:textures/card/a1f8174f5f60.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不穩定&r", "&#CC3333◆&r &l實體橫行&r", "", "蒙黑天空是乳白天空的完美鏡像。該層級的外表是一個被遺棄的房子，到處都是蜘蛛網和極其脆弱的地板。該層級有一部分已被燒燬並且長滿了黴菌。與乳白天空不同，該層級遍佈著獵犬、笑魘和Frayed。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1F0BAC0F385C9DA4.quest_desc: ["{image:backrooms:textures/card/a1f8174f5f60.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不穩定&r", "&#CC3333◆&r &l實體橫行&r", "", "蒙黑天空是乳白天空的完美鏡像。該層級的外表是一個被遺棄的房子，到處都是蜘蛛網和極其脆弱的地板。該層級有一部分已被燒燬並且長滿了黴菌。與乳白天空不同，該層級遍佈著獵犬、笑魘和Frayed。", "", "燒過又發霉的大宅，窗外永遠是午夜。小心地板。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.228B97D04F668C69.title: "抵達 Level 485"
 	quest.10DDF3A8B5A84A04.title: "Level 486「殘暴集鎮」"
 	quest.10DDF3A8B5A84A04.quest_subtitle: "M.E.G. 層級檔案"
-	quest.10DDF3A8B5A84A04.quest_desc: ["{image:backrooms:textures/card/7fd6a5624cb4.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l已遭敗壞&r", "&#CCCCCC◆&r &l極其危險&r", "&#CCCCCC◆&r &l高生物量&r", "", "大型廢棄礦鎮，被嚴重汙染的森林包圍。市中心損毀的核電站仍在洩漏致命的輻射，即使短暫停留也很危險。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.10DDF3A8B5A84A04.quest_desc: ["{image:backrooms:textures/card/7fd6a5624cb4.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l已遭敗壞&r", "&#CCCCCC◆&r &l極其危險&r", "&#CCCCCC◆&r &l高生物量&r", "", "大型廢棄礦鎮，被嚴重汙染的森林包圍。市中心損毀的核電站仍在洩漏致命的輻射，即使短暫停留也很危險。", "", "&c輻射會一直累積。&r離市中心的光遠一點，往森林走。", "", "&a&l紀錄過的走法&r", "・在森林裡走得夠久，樹會變成田", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.04B5407529E4050E.title: "抵達 Level 486"
 	quest.546F4A24E319FAC6.title: "Level 487（尚無紀錄）"
 	quest.546F4A24E319FAC6.quest_subtitle: "M.E.G. 層級檔案"
@@ -2135,7 +2135,7 @@
 	task.43DDEFCFB8A50C63.title: "抵達 Level 489"
 	quest.1EC6399E2516D842.title: "Level 490「熙雍」"
 	quest.1EC6399E2516D842.quest_subtitle: "M.E.G. 層級檔案"
-	quest.1EC6399E2516D842.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "從洗禮池的水中浮起後抵達之地：瓷白的牆、明淨的玻璃、湛藍的池水。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1EC6399E2516D842.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "從洗禮池的水中浮起後抵達之地：瓷白的牆、明淨的玻璃、湛藍的池水。", "", "聚會所接著聚會所。這裡的人很友善，前提是你願意受洗。", "", "&a&l紀錄過的走法&r", "・庭院小徑盡頭的門", "・觸碰那幅受詛咒的畫", "・穿過管風琴的琴管", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.03DDDE75D95724E8.title: "抵達 Level 490"
 	quest.4B75A5D1EADFF842.title: "Level 491（尚無紀錄）"
 	quest.4B75A5D1EADFF842.quest_subtitle: "M.E.G. 層級檔案"
@@ -2151,11 +2151,11 @@
 	task.2E41349792E39D57.title: "抵達 Level 493"
 	quest.2BD24CD4A1D6D0E7.title: "Level 494「鏡湖高中」"
 	quest.2BD24CD4A1D6D0E7.quest_subtitle: "M.E.G. 層級檔案"
-	quest.2BD24CD4A1D6D0E7.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l眾神秘的屬性&r", "&#CCCCCC◆&r &l被遺忘的信息&r", "&#CCCCCC◆&r &l未證實的回憶&r", "", "Level 494 內有一片白橡林和附帶的小湖，以及位於其中心的一座被遺忘的高中。森林會繞圈繞圈繞圈，所以你向任意方位走了足夠長的時間後，總會回到家的，從相反方向那邊。環湖地區顯現出現實扭曲效應，這使得探索極具啟發性。在湖的某個範圍內，到來者會經歷極強的幻覺，以及真實。踏入學校建築那刻，流浪者通常會變為曾住於此地的學生。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2BD24CD4A1D6D0E7.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l眾神秘的屬性&r", "&#CCCCCC◆&r &l被遺忘的信息&r", "&#CCCCCC◆&r &l未證實的回憶&r", "", "Level 494 內有一片白橡林和附帶的小湖，以及位於其中心的一座被遺忘的高中。森林會繞圈繞圈繞圈，所以你向任意方位走了足夠長的時間後，總會回到家的，從相反方向那邊。環湖地區顯現出現實扭曲效應，這使得探索極具啟發性。在湖的某個範圍內，到來者會經歷極強的幻覺，以及真實。踏入學校建築那刻，流浪者通常會變為曾住於此地的學生。", "", "&c進了學校就別走出校園。&r出口在鏡湖的底部。", "", "&a&l紀錄過的走法&r", "・鏡湖之底。記住", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.61B168E87A30C794.title: "抵達 Level 494"
 	quest.65316E8BB9B817A1.title: "Level 495「身後萬象蒼灰」"
 	quest.65316E8BB9B817A1.quest_subtitle: "M.E.G. 層級檔案"
-	quest.65316E8BB9B817A1.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "沒有黎明的世界：一條灰色的河，月光散落在河面上，兩岸盡是陰魂。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.65316E8BB9B817A1.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "沒有黎明的世界：一條灰色的河，月光散落在河面上，兩岸盡是陰魂。", "", "灰沙、黑水，和一盞黃燈。擺渡人在等你的硬幣。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.42FDA8101FE1BF1B.title: "抵達 Level 495"
 	quest.2DAEC64E86585A0E.title: "Level 496（尚無紀錄）"
 	quest.2DAEC64E86585A0E.quest_subtitle: "M.E.G. 層級檔案"
@@ -2171,11 +2171,11 @@
 	task.47C4977480163C6F.title: "抵達 Level 498"
 	quest.1BFC5C81CBC5F5D4.title: "Level 499「森靈樂土」"
 	quest.1BFC5C81CBC5F5D4.quest_subtitle: "M.E.G. 層級檔案"
-	quest.1BFC5C81CBC5F5D4.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "Level 499是一個複雜的迷宮，各種環境佈景似乎已經交錯雜糅在一起。森林、洞穴、叢林和土坯結構彼此夾雜，彎曲並融合創造出一個複雜的整體。磚砌的大廳突然變成了樹林；大河從地下墓穴中穿過。層級中唯一不變的是牆上長滿了藤蔓和其他植物，填滿了石頭上的每一個裂縫。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1BFC5C81CBC5F5D4.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "Level 499是一個複雜的迷宮，各種環境佈景似乎已經交錯雜糅在一起。森林、洞穴、叢林和土坯結構彼此夾雜，彎曲並融合創造出一個複雜的整體。磚砌的大廳突然變成了樹林；大河從地下墓穴中穿過。層級中唯一不變的是牆上長滿了藤蔓和其他植物，填滿了石頭上的每一個裂縫。", "", "森林、洞穴和泥磚大廳混在一起的迷宮。樹也長在天花板上。", "", "&a&l紀錄過的走法&r", "・爬過森林天花板上的洞", "・穿過某片森林，出來時已經在另一邊", "・一條通往沙漠的隧道，回頭就不見了", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.5D3697C667FB9E0F.title: "抵達 Level 499"
 	quest.7A83C90630A3B2D0.title: "Level 500「副載波」"
 	quest.7A83C90630A3B2D0.quest_subtitle: "M.E.G. 層級檔案"
-	quest.7A83C90630A3B2D0.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 500是一系列房間和走廊，看上去與美國海軍巡洋艦的中上層甲板相似，後經對各種指示牌和設備編號確定確實如此。儘管該層級的時空尺度遠遠超過理論上這一類型的船隻尺寸，但其中的房間似乎仍保持著相對穩定、且相對彼此和走廊固定的位置。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7A83C90630A3B2D0.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 500是一系列房間和走廊，看上去與美國海軍巡洋艦的中上層甲板相似，後經對各種指示牌和設備編號確定確實如此。儘管該層級的時空尺度遠遠超過理論上這一類型的船隻尺寸，但其中的房間似乎仍保持著相對穩定、且相對彼此和走廊固定的位置。", "", "軍艦的上層甲板，但沒有外面。無線電一直在求救。", "", "&a&l紀錄過的走法&r", "・走廊牆上沒有上鎖的艙門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.7312BE89CEAD64F5.title: "抵達 Level 500"
 	quest.146C51AFD3187C71.title: "Level 501（尚無紀錄）"
 	quest.146C51AFD3187C71.quest_subtitle: "M.E.G. 層級檔案"

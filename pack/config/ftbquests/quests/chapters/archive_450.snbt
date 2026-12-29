@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "2695DACC4CA06F01"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:greek_tablet" }
 			shape: "circle"
 			x: 0.0d
 			y: 0.0d
@@ -23,7 +23,7 @@
 		}
 		{
 			id: "7B7FAAF7302119A0"
-			icon: { id: "minecraft:grass_block" }
+			icon: { id: "minecraft:poppy" }
 			shape: "circle"
 			x: 1.5d
 			y: 0.0d
@@ -78,7 +78,7 @@
 		}
 		{
 			id: "2585C85FF86FCE85"
-			icon: { id: "minecraft:black_concrete" }
+			icon: { id: "backrooms:shallow_ice" }
 			shape: "circle"
 			x: 9.0d
 			y: 0.0d
@@ -100,7 +100,7 @@
 		}
 		{
 			id: "54F74AEBB7420887"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:fresh_pizza" }
 			shape: "circle"
 			x: 12.0d
 			y: 0.0d
@@ -155,7 +155,7 @@
 		}
 		{
 			id: "41D91437E2BBA4F2"
-			icon: { id: "minecraft:sand" }
+			icon: { id: "backrooms:bleached_concrete" }
 			shape: "circle"
 			x: 4.5d
 			y: 1.75d
@@ -188,7 +188,7 @@
 		}
 		{
 			id: "644998FB6D32767C"
-			icon: { id: "minecraft:grass_block" }
+			icon: { id: "backrooms:firelight" }
 			shape: "circle"
 			x: 9.0d
 			y: 1.75d
@@ -221,7 +221,7 @@
 		}
 		{
 			id: "7907DCCBC90E2AC7"
-			icon: { id: "minecraft:grass_block" }
+			icon: { id: "backrooms:bluebonnet" }
 			shape: "circle"
 			x: 13.5d
 			y: 1.75d
@@ -232,7 +232,7 @@
 		}
 		{
 			id: "2774D10551E5971A"
-			icon: { id: "minecraft:oak_door" }
+			icon: { id: "backrooms:memory_frame" }
 			shape: "circle"
 			x: 0.0d
 			y: 3.5d
@@ -243,7 +243,7 @@
 		}
 		{
 			id: "11FA84F92D556204"
-			icon: { id: "minecraft:black_concrete" }
+			icon: { id: "backrooms:sodium_lamp" }
 			shape: "circle"
 			x: 1.5d
 			y: 3.5d
@@ -276,7 +276,7 @@
 		}
 		{
 			id: "71D96E0F841A2560"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:park_board" }
 			shape: "circle"
 			x: 6.0d
 			y: 3.5d
@@ -331,7 +331,7 @@
 		}
 		{
 			id: "579A5A5E9DCFC9A2"
-			icon: { id: "minecraft:white_bed" }
+			icon: { id: "backrooms:ward_wall" }
 			shape: "circle"
 			x: 13.5d
 			y: 3.5d
@@ -342,7 +342,7 @@
 		}
 		{
 			id: "2AD8D32BBD017A9F"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:goods_0" }
 			shape: "circle"
 			x: 0.0d
 			y: 5.25d
@@ -353,7 +353,7 @@
 		}
 		{
 			id: "06E3493831F08BE7"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:cipher_static" }
 			shape: "circle"
 			x: 1.5d
 			y: 5.25d
@@ -364,7 +364,7 @@
 		}
 		{
 			id: "4C83581ABE02CC8E"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:blue_leaves" }
 			shape: "circle"
 			x: 3.0d
 			y: 5.25d
@@ -375,7 +375,7 @@
 		}
 		{
 			id: "1F5D6B902A813B5A"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:sketch_leaves" }
 			shape: "circle"
 			x: 4.5d
 			y: 5.25d
@@ -386,7 +386,7 @@
 		}
 		{
 			id: "5A3DE4796E909660"
-			icon: { id: "minecraft:oak_door" }
+			icon: { id: "backrooms:whiteout_quartz" }
 			shape: "circle"
 			x: 6.0d
 			y: 5.25d
@@ -397,7 +397,7 @@
 		}
 		{
 			id: "1F0BAC0F385C9DA4"
-			icon: { id: "minecraft:oak_door" }
+			icon: { id: "backrooms:fake_night_window" }
 			shape: "circle"
 			x: 7.5d
 			y: 5.25d
@@ -408,7 +408,7 @@
 		}
 		{
 			id: "10DDF3A8B5A84A04"
-			icon: { id: "minecraft:stone_bricks" }
+			icon: { id: "backrooms:reactor_glow" }
 			shape: "circle"
 			x: 9.0d
 			y: 5.25d
@@ -452,7 +452,7 @@
 		}
 		{
 			id: "1EC6399E2516D842"
-			icon: { id: "minecraft:black_concrete" }
+			icon: { id: "backrooms:organ_pipes" }
 			shape: "circle"
 			x: 0.0d
 			y: 7.0d
@@ -496,7 +496,7 @@
 		}
 		{
 			id: "2BD24CD4A1D6D0E7"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:mirror_bed" }
 			shape: "circle"
 			x: 6.0d
 			y: 7.0d
@@ -507,7 +507,7 @@
 		}
 		{
 			id: "65316E8BB9B817A1"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:ferry_lamp" }
 			shape: "circle"
 			x: 7.5d
 			y: 7.0d
@@ -551,7 +551,7 @@
 		}
 		{
 			id: "1BFC5C81CBC5F5D4"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:ghost_light" }
 			shape: "circle"
 			x: 13.5d
 			y: 7.0d

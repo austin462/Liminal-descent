@@ -1,25 +1,24 @@
 {
   "dimension": "backrooms:level_466",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "door",
+      "how": "special",
       "to": "backrooms:level_47",
-      "desc": "Level 47：Level 466 内存在一些十分古老的树，这些树是进入 L…",
-      "style": "metal",
-      "weight": 3
+      "desc": "在一棵沒有年輪的老樹旁邊睡著",
+      "trigger": "kneel:ancient_bark"
     },
     {
-      "how": "door",
+      "how": "special",
       "to": "backrooms:level_107",
-      "desc": "Level 107：在湖泊生物群系的海滩上，有时可以看到一个破旧的混凝土立方体…",
-      "style": "metal",
-      "weight": 3
+      "desc": "湖灘上半埋在沙裡的混凝土立方體",
+      "trigger": "in:cube_hollow"
     },
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_302",
-      "desc": "Level 302：如果愿意的话，Level 302 可以通过一个湖泊内的罕见…"
+      "desc": "湖底的洞穴，直到看不見光",
+      "trigger": "in:lake_cave"
     }
   ]
 }

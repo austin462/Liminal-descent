@@ -25,12 +25,12 @@ final class Hazards {
     /** Level 16 的雨林重力很弱；變成冰河期的地方就恢復正常。 */
     private static void gravity(ServerPlayer p) {
         String lv = p.level().dimension().location().getPath();
-        boolean weak = lv.equals("level_78") || lv.equals("level_149") || lv.equals("level_16") && !iceAge(p);     // 78：太空站，幾乎沒有重力
+        boolean weak = lv.equals("level_78") || lv.equals("level_149") || lv.equals("level_463") || lv.equals("level_16") && !iceAge(p);     // 78：太空站，幾乎沒有重力
         var g = p.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.GRAVITY);
         var fall = p.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.SAFE_FALL_DISTANCE);
         if (g == null || fall == null || weak == g.hasModifier(WEAK)) return;
         if (weak) {
-            g.addTransientModifier(new net.minecraft.world.entity.ai.attributes.AttributeModifier(WEAK, lv.equals("level_78") ? -0.9 : -0.7, net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL));
+            g.addTransientModifier(new net.minecraft.world.entity.ai.attributes.AttributeModifier(WEAK, lv.equals("level_78") ? -0.9 : lv.equals("level_463") ? -0.6 : -0.7, net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation.ADD_MULTIPLIED_TOTAL));
             fall.addOrUpdateTransientModifier(new net.minecraft.world.entity.ai.attributes.AttributeModifier(WEAK, 9, net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation.ADD_VALUE));
         } else { g.removeModifier(WEAK); fall.removeModifier(WEAK); }
     }
@@ -169,6 +169,39 @@ final class Hazards {
                 int n = stay(p) % 480; if (n == 470) warn(p, "shift_soon"); if (n > 470) p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 80, 0, true, false));
                 if (n == 0 && stay(p, 0) > 0) { move(p, 1024); warn(p, "shift"); p.playNotifySound(SoundEvents.PISTON_CONTRACT, SoundSource.AMBIENT, 2f, 0.5f); }
             }
+            case "level_451" -> { int n = stay(p); if (n == 240) warn(p, "wither_town"); if (n > 240 && n % 20 == 0) p.addEffect(new MobEffectInstance(MobEffects.HUNGER, 400, 0, true, false)); }      // 鎮上的東西一碰就爛
+            case "level_456" -> {      // 零下 68 度、甲烷；重力忽然消失幾秒
+                if (at.getY() < 26 && !p.level().canSeeSky(at.above())) { p.getPersistentData().putInt("backrooms_ice", 0); if (near(p, "blue_ice", 3)) cold(p, false); return; }
+                int n = p.getPersistentData().getInt("backrooms_ice") + 1; p.getPersistentData().putInt("backrooms_ice", n); if (n == 8) warn(p, "deep_space"); if (n > 12) cold(p, n > 150 || p.isInWater()); if (n % 45 == 44) { warn(p, "no_gravity"); p.addEffect(new MobEffectInstance(MobEffects.LEVITATION, 50, 3, true, false)); p.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 160, 0, true, false)); }
+            }
+            case "level_463" -> { int n = stay(p) % 300; if (n == 230) warn(p, "dust_storm"); if (n >= 240 && p.level().canSeeSky(at.above())) { p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 40, 0, true, false)); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 40, 0, true, false)); p.playNotifySound(SoundEvents.ELYTRA_FLYING, SoundSource.WEATHER, 0.4f, 0.6f); if (n % 6 == 0) p.hurt(p.damageSources().generic(), 1); } }
+            case "level_466" -> { if (near(p, "firelight", 6)) { warn(p, "firelight"); p.hurt(p.damageSources().onFire(), 3); p.setRemainingFireTicks(40); p.playNotifySound(SoundEvents.BLAZE_SHOOT, SoundSource.HOSTILE, 0.6f, 1.6f); } }      // EN-466 的領土意識很強
+            case "level_470" -> {      // 跨過柵欄就會回到屋裡
+                int a = Math.floorMod(at.getX(), 640) - 320, b = Math.floorMod(at.getZ(), 640) - 320; if (Math.max(Math.abs(a), Math.abs(b)) > 39) { p.teleportTo(p.serverLevel(), at.getX() - a + 4.5, 43, at.getZ() - b + 5.5, p.getYRot(), 0); warn(p, "home_again"); }
+                if (p.tickCount % 60 < 20) p.heal(1);
+            }
+            case "level_471" -> {      // 停電：待太久才會開始
+                int n = stay(p); if (n < 240) return; n %= 240; if (n == 0) { warn(p, "blackout"); p.playNotifySound(SoundEvents.BEACON_DEACTIVATE, SoundSource.AMBIENT, 2f, 0.6f); } if (n < 45) { p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 60, 0, true, false)); if (n % 7 == 3) p.playNotifySound(n % 2 == 0 ? SoundEvents.RAVAGER_ROAR : SoundEvents.GHAST_SCREAM, SoundSource.HOSTILE, 0.8f, 0.5f); if (n > 20 && n % 5 == 0) p.hurt(p.damageSources().generic(), 3); }
+            }
+            case "level_474" -> { if (at.getY() < 70) { int n = p.getPersistentData().getInt("backrooms_ice") + 1; p.getPersistentData().putInt("backrooms_ice", n); if (n == 30) warn(p, "no_answer"); if (n > 60) p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 60, 0, true, false)); if (n % 40 == 0) p.playNotifySound(SoundEvents.NOTE_BLOCK_BIT.value(), SoundSource.AMBIENT, 0.5f, 0.6f); } else p.getPersistentData().putInt("backrooms_ice", 0); }
+            case "level_479" -> { int n = stay(p); if (n % 60 == 30) { warn(p, "forget_words_" + (1 + n / 60 % 3)); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 160, 0, true, false)); } if (n > 150 && n % 25 == 0) p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 100, 0, true, false)); if (n > 300) p.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 60, 1, true, false)); }
+            case "level_480" -> {      // 誘殺陷阱：靠在貨架上的時候，有東西會笑
+                if (p.getRandom().nextInt(14) != 0 || !near(p, "goods_", 1)) return; warn(p, "trap_laugh"); p.playNotifySound(SoundEvents.WITCH_CELEBRATE, SoundSource.HOSTILE, 0.7f, 1.9f);
+                switch (p.getRandom().nextInt(4)) { case 0 -> { p.hurt(p.damageSources().hotFloor(), 2); p.setRemainingFireTicks(30); } case 1 -> { p.playNotifySound(SoundEvents.FIREWORK_ROCKET_BLAST, SoundSource.HOSTILE, 1f, 1f); p.hurt(p.damageSources().explosion(null, null), 4); p.setDeltaMovement(p.getLookAngle().scale(-0.8).add(0, 0.4, 0)); p.hurtMarked = true; } case 2 -> p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 200, 4, true, false)); default -> p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 160, 0, true, false)); }
+            }
+            case "level_481" -> { int n = stay(p) % 150; if (n == 140) warn(p, "desync"); if (n >= 140) p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 80, 0, true, false)); if (n == 0 && stay(p, 0) > 0) { move(p, p.getRandom().nextBoolean() ? 48 : -48); p.playNotifySound(SoundEvents.ENDERMAN_TELEPORT, SoundSource.AMBIENT, 1f, 0.4f); } }
+            case "level_482" -> { int n = stay(p); if (n == 120 || n > 120 && n % 180 == 0) warn(p, "whisper"); if (n > 120 && n % 60 == 0) p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 140, 0, true, false)); if (n > 300 && n % 20 == 0) { p.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 440, 0, true, false)); p.causeFoodExhaustion(2); } if (n > 480 && n % 30 == 0) p.hurt(p.damageSources().magic(), 1); }
+            case "level_483" -> { int n = stay(p); if (n == 5) { warn(p, "why_here"); p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 60, 0, true, false)); } if (n % 140 == 100) { warn(p, "giggle"); p.playNotifySound(SoundEvents.WITCH_AMBIENT, SoundSource.HOSTILE, 0.35f, 1.8f); } }
+            case "level_486" -> {      // 輻射會累積；越靠近反應爐越快
+                double d = Math.hypot(Math.floorMod(at.getX(), 860) - 432, Math.floorMod(at.getZ(), 860) - 430); int n = stay(p, d < 60 ? 8 : d < 200 ? 2 : 1); if (d < 60) warn(p, "reactor"); else if (n % 120 < 2) warn(p, "geiger"); if (p.getRandom().nextInt(d < 60 ? 1 : 4) == 0) p.playNotifySound(SoundEvents.NOTE_BLOCK_HAT.value(), SoundSource.AMBIENT, 0.4f, 2f); if (n > 240 && p.tickCount % 200 < 20) { p.hurt(p.damageSources().magic(), n > 900 ? 3 : 1); p.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 240, 0, true, false)); }
+            }
+            case "level_494" -> {      // 湖邊的幻覺；進過學校的人，走出校園就會死
+                int a = Math.floorMod(at.getX(), 900) - 450, b = Math.floorMod(at.getZ(), 900) - 450; var data = p.getPersistentData(); boolean ground = Math.abs(a) < 80 && Math.abs(b) < 72, inside = ground && !p.level().canSeeSky(at.above()) && Math.max(Math.abs(a) - 42, Math.abs(b) - 40) > 0; if (stay(p) <= 1) data.putBoolean("backrooms_pupil", false);
+                if (inside && !data.getBoolean("backrooms_pupil")) { data.putBoolean("backrooms_pupil", true); warn(p, "pupil"); } if (!ground && data.getBoolean("backrooms_pupil")) { warn(p, "truant"); p.hurt(p.damageSources().magic(), 4); } if (Math.hypot(a, b) < 40 && p.tickCount % 400 < 20) { warn(p, "remember"); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 160, 0, true, false)); }
+            }
+            case "level_495" -> { if (p.isInWater()) { warn(p, "acheron"); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 60, 2, true, false)); if (p.tickCount % 60 < 20) p.hurt(p.damageSources().magic(), 2); } else if (stay(p) % 200 == 60) warn(p, "ferryman"); }
+            case "level_499" -> { if (on(p).equals("black_concrete") || on(p).equals("crying_obsidian")) p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 60, 0, true, false)); }      // 迷宮裡的虛空地帶
+            case "level_500" -> { int n = stay(p) % 40; if (n < 9) p.playNotifySound(SoundEvents.NOTE_BLOCK_BIT.value(), SoundSource.AMBIENT, 0.18f, n > 2 && n < 6 ? 0.9f : 1.5f); if (stay(p, 0) == 20) warn(p, "sos"); }      // 一直在發的 S.O.S.
             default -> { }
         }
     }
@@ -182,6 +215,11 @@ final class Hazards {
 
     /** 腳下的方塊名稱。 */
     private static String on(ServerPlayer p) { return BuiltInRegistries.BLOCK.getKey(p.level().getBlockState(p.getBlockPosBelowThatAffectsMyMovement()).getBlock()).getPath(); }
+
+    /** 旁邊 r 格內有沒有名字以 name 開頭的方塊。 */
+    private static boolean near(ServerPlayer p, String name, int r) {
+        for (BlockPos q : BlockPos.betweenClosed(p.blockPosition().offset(-r, -1, -r), p.blockPosition().offset(r, 2, r))) if (BuiltInRegistries.BLOCK.getKey(p.level().getBlockState(q).getBlock()).getPath().startsWith(name)) return true; return false;
+    }
 
     /** 同一層裡往東移 dx 格，落在那邊能站的地方。 */
     private static void move(ServerPlayer p, int dx) {

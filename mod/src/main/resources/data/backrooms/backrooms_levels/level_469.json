@@ -1,5 +1,30 @@
 {
   "dimension": "backrooms:level_469",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:level_10",
+      "desc": "低著頭一直走，走到路開始重複",
+      "trigger": "far:450"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_125",
+      "desc": "低著頭一直走，走到路開始重複",
+      "trigger": "far:450"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_237",
+      "desc": "低著頭一直走，走到路開始重複",
+      "trigger": "far:450"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_369",
+      "desc": "低著頭一直走，走到路開始重複",
+      "trigger": "far:450"
+    }
+  ]
 }

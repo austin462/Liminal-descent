@@ -1,5 +1,24 @@
 {
   "dimension": "backrooms:level_490",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_415",
+      "desc": "庭院小徑盡頭的門",
+      "style": "wooden"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_186",
+      "desc": "觸碰那幅受詛咒的畫",
+      "trigger": "touch:cursed_painting"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_176",
+      "desc": "穿過管風琴的琴管",
+      "trigger": "touch:organ_pipes"
+    }
+  ]
 }
