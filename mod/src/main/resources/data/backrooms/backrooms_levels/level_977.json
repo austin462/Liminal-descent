@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_977",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "大教堂正中央的木活板門",
+      "trigger": "on:drop_hatch"
+    }
+  ]
 }

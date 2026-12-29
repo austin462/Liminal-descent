@@ -6,15 +6,13 @@
       "how": "special",
       "to": "backrooms:level_73",
       "desc": "屋頂塌掉的地方長出來的草地",
-      "trigger": "on:grass_window",
-      "weight": 4
+      "trigger": "on:grass_window"
     },
     {
       "how": "special",
       "to": "backrooms:level_92",
       "desc": "燒焦的樓梯，走到最上面",
-      "trigger": "on:charred_step",
-      "weight": 4
+      "trigger": "on:charred_step"
     },
     {
       "how": "special",

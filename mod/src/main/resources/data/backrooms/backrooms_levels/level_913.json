@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_913",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "在兩根立柱之間閉上眼睛（蹲著不動），相信自己還在往前走",
+      "trigger": "kneel:lone_pillar"
+    }
+  ]
 }

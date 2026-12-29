@@ -69,7 +69,8 @@
       "how": "special",
       "to": "backrooms:level_995",
       "desc": "看得到郊區的窗",
-      "trigger": "touch:suburb_window"
+      "trigger": "touch:suburb_window",
+      "weight": 4
     },
     {
       "how": "special",

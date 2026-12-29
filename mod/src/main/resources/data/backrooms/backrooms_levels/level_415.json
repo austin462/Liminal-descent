@@ -6,29 +6,25 @@
       "how": "special",
       "to": "backrooms:level_39",
       "desc": "岔路走到底，地上有別人留下的腳印",
-      "trigger": "on:safe_fork",
-      "weight": 4
+      "trigger": "on:safe_fork"
     },
     {
       "how": "special",
       "to": "backrooms:level_60",
       "desc": "岔路走到底，地上有別人留下的腳印",
-      "trigger": "on:safe_fork",
-      "weight": 4
+      "trigger": "on:safe_fork"
     },
     {
       "how": "special",
       "to": "backrooms:level_77",
       "desc": "岔路走到底，地上有別人留下的腳印",
-      "trigger": "on:safe_fork",
-      "weight": 4
+      "trigger": "on:safe_fork"
     },
     {
       "how": "special",
       "to": "backrooms:level_469",
       "desc": "岔路走到底，地上有別人留下的腳印",
-      "trigger": "on:safe_fork",
-      "weight": 4
+      "trigger": "on:safe_fork"
     },
     {
       "how": "special",

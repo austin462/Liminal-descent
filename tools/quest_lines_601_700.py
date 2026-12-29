@@ -40,4 +40,5 @@ LINES = {
     698: ("backrooms:far_star_pink", "星辰排斥你在這裡的存在。你為何還在此處？", "The stars reject your presence. Why are you still here?"),
     699: ("backrooms:soviet_panel", "走了幾百公里，還是同一座城。&c先找地方避雪。", "Hundreds of kilometres later, the same city. &cGet out of the snow first."),
     700: ("backrooms:bridge_steel", "風景很好。先坐一下，然後轉身往回走。", "The view is lovely. Sit for a while, then turn around and walk back."),
+    604: ("backrooms:anodyne_lily", "開滿白百合的柳樹沼澤。&c不要被紅眼睛的短吻鱷咬到。&r拿著一朵鎮痛百合，牠們就不會靠近。", "A willow swamp full of white lilies. &cDo not let the red-eyed alligators bite you.&r Hold an Anodyne Lily and they keep away."),
 }

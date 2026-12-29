@@ -408,7 +408,7 @@
 		}
 		{
 			id: "6549547BD8F578A5"
-			icon: { id: "minecraft:oak_door" }
+			icon: { id: "backrooms:puzzle_cube" }
 			shape: "circle"
 			x: 9.0d
 			y: 5.25d

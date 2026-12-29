@@ -6,15 +6,13 @@
       "how": "special",
       "to": "backrooms:level_8",
       "desc": "爬進山壁隧道旁的岩洞",
-      "trigger": "touch:cave_mouth",
-      "weight": 4
+      "trigger": "touch:cave_mouth"
     },
     {
       "how": "special",
       "to": "backrooms:level_93",
       "desc": "登上山頂，發現自己站在另一座山頂",
-      "trigger": "on:minecraft.snow_block",
-      "weight": 4
+      "trigger": "on:minecraft.snow_block"
     },
     {
       "how": "door",

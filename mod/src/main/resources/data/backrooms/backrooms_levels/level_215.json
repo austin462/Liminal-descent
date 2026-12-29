@@ -6,43 +6,37 @@
       "how": "door",
       "to": "backrooms:level_9",
       "desc": "離開「多快好省」雜貨店",
-      "style": "white",
-      "weight": 4
+      "style": "white"
     },
     {
       "how": "door",
       "to": "backrooms:level_11",
       "desc": "離開「多快好省」雜貨店",
-      "style": "white",
-      "weight": 4
+      "style": "white"
     },
     {
       "how": "door",
       "to": "backrooms:level_1",
       "desc": "沒有名字的房子",
-      "style": "wooden",
-      "weight": 4
+      "style": "wooden"
     },
     {
       "how": "door",
       "to": "backrooms:level_52",
       "desc": "沒有名字的房子",
-      "style": "wooden",
-      "weight": 4
+      "style": "wooden"
     },
     {
       "how": "door",
       "to": "backrooms:level_109",
       "desc": "沒有名字的房子",
-      "style": "dark_wood",
-      "weight": 4
+      "style": "dark_wood"
     },
     {
       "how": "door",
       "to": "backrooms:level_167",
       "desc": "港畔球場的大門",
-      "style": "metal",
-      "weight": 4
+      "style": "metal"
     },
     {
       "how": "door",
@@ -54,15 +48,13 @@
       "how": "door",
       "to": "backrooms:level_13",
       "desc": "港畔酒店的房間",
-      "style": "stairwell",
-      "weight": 4
+      "style": "stairwell"
     },
     {
       "how": "special",
       "to": "backrooms:level_100",
       "desc": "（傳言）跳進港口的水裡",
-      "trigger": "swim:0-60",
-      "weight": 4
+      "trigger": "swim:0-60"
     }
   ]
 }

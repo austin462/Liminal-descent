@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_939",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:level_0",
+      "desc": "黃壁紙正在吞掉這些磚牆。靠著壁紙最厚的地方，就會回到閾界（Level 0）",
+      "trigger": "touch:threshold_growth"
+    }
+  ]
 }

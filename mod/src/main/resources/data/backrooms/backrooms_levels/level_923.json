@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_923",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "觸碰迷宮中心那座黑色方尖碑",
+      "trigger": "touch:obelisk_black"
+    }
+  ]
 }

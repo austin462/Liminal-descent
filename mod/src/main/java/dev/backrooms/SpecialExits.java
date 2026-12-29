@@ -137,7 +137,7 @@ public final class SpecialExits {
                 }
                 case "leap" -> { need = 1; ok = p.getXRot() < -45 && !p.onGround() && !p.isInWater() && !p.getAbilities().flying && p.level().canSeeSky(p.blockPosition().above()); }   // 抬頭看著天空往上跳
                 case "sky" -> {
-                    ok = p.getXRot() < -50 && p.level().canSeeSky(p.blockPosition().above()) && Hazards.iceAge(p) && p.getRandom().nextInt(6) != 0;
+                    ok = p.getXRot() < -50 && p.level().canSeeSky(p.blockPosition().above()) && (Hazards.iceAge(p) || !p.level().dimension().location().getPath().equals("level_16")) && p.getRandom().nextInt(6) != 0;
                     need = 5;
                 }
                 case "storm" -> { if (storm(p)) return; }

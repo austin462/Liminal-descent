@@ -1,12 +1,12 @@
 name = "Liminal Descent"
 author = "Backrooms Modpack"
-version = "0.2.0-beta.2"
+version = "0.2.0-beta.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7c4bb0944d935eaf74ed22802840843e2264d5b4d3deb9bb8d4869a9bd2d5424"
+hash = "f177f5ff285d8ba8bb6995a6bfedc875b615a70b10c7b5fc50230596ce9a1c5a"
 
 [versions]
 minecraft = "1.21.1"

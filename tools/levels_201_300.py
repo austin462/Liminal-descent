@@ -152,4 +152,9 @@ def build(E, S):
     L[298] = dict(kind="SNOW", dtype="outdoor_night", fog=0x4A2810, far=170, sky=0x5A300E, drain=0.15, exits=[S("far:170", "back", "跑回家去。祈願壁爐仍舊溫暖", "Run home. Pray the hearth is still warm")])
     L[299] = dict(kind="CITY", dtype="outdoor_night", fog=0x14120E, far=230, sky=0x080808, drain=0.12, exits=[S("on:tower_hatch", "anywhere", "鐘樓底部的活板門；大約兩百扇已經打開", "The trapdoor at the foot of a clock tower; about two hundred are open")])
     L[300] = dict(kind="FOREST", dtype="cycle", fog=0xA8C8A4, far=256, sky=0x8ACAD4, grass=0x3EA02E, water=0x2A7A6A, drain=-0.1, exits=[S("in:thick_bush", "anywhere", "踏進茂密的灌木叢，從另一個層級的灌木叢走出來", "Step into a dense thicket and out of another in some other level")])
+    # 只有英文頁
+    L[236] = dict(kind="LIMINAL", dtype="lit", fog=0xE8D8C0, far=120, sky=0xE8D8C0, drain=-0.2, exits=[
+        E("door", "anywhere", "等候室入口的門：想著哪一層，它就通往哪一層", "The entrance door of the Waiting Room leads to whichever level you have in mind", style="white", weight=3), E("door", "back", "什麼都沒想，就會回到原來那一層", "If you think of nothing, it takes you back where you came from", style="white", weight=1)])
+    L[254] = dict(kind="DARK", dtype="starfield", fog=0x0A0614, far=256, sky=0x000000, drain=-0.2, exits=[
+        S("sky", "back", "對著星星許願：抬頭看著天空，不要動", "Wish upon a star: look up at the sky and keep still"), S("time:1200-120", "level_11", "待太久的話，Blanche 的護身符會自己把你送回 Level 11", "Stay too long and Blanche's amulet sends you back to Level 11 on its own")])
     return L

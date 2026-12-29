@@ -44,7 +44,8 @@
       "how": "door",
       "to": "backrooms:level_998",
       "desc": "像電梯一樣的雙開鐵門",
-      "style": "elevator"
+      "style": "elevator",
+      "weight": 4
     },
     {
       "how": "door",

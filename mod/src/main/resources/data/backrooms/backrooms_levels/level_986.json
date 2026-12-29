@@ -1,60 +1,48 @@
 {
   "dimension": "backrooms:level_986",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
-      "to": "backrooms:level_4",
-      "desc": "现在，我在Level 4待着，很明显，我是在关键时刻……切入了这里？",
-      "weight": 3
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "沿著陶土小路走到盡頭",
+      "trigger": "far:1100"
     },
     {
-      "how": "noclip",
-      "to": "backrooms:level_18",
-      "desc": "如果在Level 18发现一个树懒玩偶，尝试捡起，那么可切入Level 986",
-      "weight": 3
-    },
-    {
-      "how": "noclip",
-      "to": "backrooms:level_343",
-      "desc": "如果在Level 343找到一幅画有一片森林的画，并跃过这幅画，那么可切入本层级",
-      "weight": 3
-    },
-    {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_14",
-      "desc": "Level 14",
-      "weight": 3
+      "desc": "跑向那棵看起來怪怪的樹：Level 14",
+      "trigger": "touch:cloth_bark"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_32",
-      "desc": "Level 32",
-      "weight": 3
+      "desc": "跑向那棵看起來怪怪的樹：Level 32",
+      "trigger": "touch:cloth_bark"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_129",
-      "desc": "Level 129",
-      "weight": 3
+      "desc": "跑向那棵看起來怪怪的樹：Level 129",
+      "trigger": "touch:cloth_bark"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_166",
-      "desc": "Level 166",
-      "weight": 3
+      "desc": "跑向那棵看起來怪怪的樹：Level 166",
+      "trigger": "touch:cloth_bark"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_266",
-      "desc": "Level 266",
-      "weight": 3
+      "desc": "跑向那棵看起來怪怪的樹：Level 266",
+      "trigger": "touch:cloth_bark"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_345",
-      "desc": "Level 345",
-      "weight": 3
+      "desc": "跑向那棵看起來怪怪的樹：Level 345",
+      "trigger": "touch:cloth_bark"
     }
   ]
 }

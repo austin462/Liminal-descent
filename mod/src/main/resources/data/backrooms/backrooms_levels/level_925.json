@@ -1,20 +1,24 @@
 {
   "dimension": "backrooms:level_925",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
       "how": "door",
       "to": "backrooms:level_63",
-      "desc": "他们会制造一个带有三个按钮的电梯，分别写着Level 63，Level 998…",
-      "style": "elevator",
-      "weight": 3
+      "desc": "雲之天使做的電梯，按下第一個按鈕：Level 63",
+      "style": "elevator"
     },
     {
       "how": "door",
       "to": "backrooms:level_998",
-      "desc": "他们会制造一个带有三个按钮的电梯，分别写着Level 63，Level 998…",
-      "style": "elevator",
-      "weight": 3
+      "desc": "第二個按鈕：Level 998",
+      "style": "elevator"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "第三個按鈕：你來的地方",
+      "style": "elevator"
     }
   ]
 }

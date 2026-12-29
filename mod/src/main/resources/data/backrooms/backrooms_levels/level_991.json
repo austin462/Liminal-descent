@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_991",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "樹林邊緣很容易找到的出口。沒有理由往聖殿裡面走",
+      "style": "wooden"
+    }
+  ]
 }

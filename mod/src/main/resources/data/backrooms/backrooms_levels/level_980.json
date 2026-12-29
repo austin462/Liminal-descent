@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_980",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "活板門底下那條走廊裡的木門。你不記得自己是怎麼來的，但它記得",
+      "style": "wooden"
+    }
+  ]
 }

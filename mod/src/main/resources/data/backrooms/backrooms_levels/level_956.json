@@ -1,12 +1,24 @@
 {
   "dimension": "backrooms:level_956",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
+      "to": "backrooms:level_0",
+      "desc": "神祕迷宮裡有幾面會起漣漪的鏡子",
+      "trigger": "touch:rippling_mirror"
+    },
+    {
+      "how": "special",
       "to": "backrooms:level_906",
-      "desc": "倘若流浪者向神秘莫测的Glaknar极力恳求，便能抵达Level 906",
-      "weight": 3
+      "desc": "站在神祕莫測的 Glaknar 面前苦苦哀求",
+      "trigger": "near:glaknar:15"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "穿過 Marble 王國，最後那扇寫著「出口」的門",
+      "style": "dark_wood"
     }
   ]
 }

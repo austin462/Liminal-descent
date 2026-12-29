@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_943",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_9",
+      "desc": "前門：會到 Level 9 的隔離區",
+      "style": "rusty"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_276",
+      "desc": "側門：Level 276",
+      "style": "wooden"
+    }
+  ]
 }

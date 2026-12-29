@@ -6,15 +6,13 @@
       "how": "door",
       "to": "backrooms:level_11",
       "desc": "走出五十英里，進到「紐約」的建築廢墟裡",
-      "style": "metal",
-      "weight": 4
+      "style": "metal"
     },
     {
       "how": "door",
       "to": "backrooms:level_9",
       "desc": "一棟在夜裡還保持完好的房子",
-      "style": "wooden",
-      "weight": 4
+      "style": "wooden"
     },
     {
       "how": "door",

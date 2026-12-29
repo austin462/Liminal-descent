@@ -6,22 +6,19 @@
       "how": "special",
       "to": "backrooms:level_34",
       "desc": "走進開著的車門",
-      "trigger": "in:train_open_door",
-      "weight": 4
+      "trigger": "in:train_open_door"
     },
     {
       "how": "door",
       "to": "backrooms:level_141",
       "desc": "藍色的維修門",
-      "style": "blue",
-      "weight": 4
+      "style": "blue"
     },
     {
       "how": "door",
       "to": "backrooms:level_5",
       "desc": "紅鏽色的維修門",
-      "style": "rusty",
-      "weight": 4
+      "style": "rusty"
     },
     {
       "how": "special",
@@ -33,14 +30,12 @@
       "how": "special",
       "to": "backrooms:level_414",
       "desc": "長滿發光藤蔓的洞",
-      "trigger": "in:glow_vine_hole",
-      "weight": 4
+      "trigger": "in:glow_vine_hole"
     },
     {
       "how": "noclip",
       "to": "backrooms:level_182",
-      "desc": "切出地板",
-      "weight": 4
+      "desc": "切出地板"
     }
   ]
 }

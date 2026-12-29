@@ -56,7 +56,7 @@
 		}
 		{
 			id: "25CA20B9A78B78BA"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:nebula_ember" }
 			shape: "circle"
 			x: 6.0d
 			y: 0.0d

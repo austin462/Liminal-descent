@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_926",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "潛到最深的地方。這裡一生只來得了一次",
+      "trigger": "swim:0-22"
+    }
+  ]
 }

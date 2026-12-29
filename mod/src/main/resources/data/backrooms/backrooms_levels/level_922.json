@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_922",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "沒有獎勵，也沒有懲罰。爬得夠久之後，你會回到起點",
+      "trigger": "time:600-300"
+    }
+  ]
 }

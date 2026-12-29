@@ -1,12 +1,12 @@
 {
   "dimension": "backrooms:level_996",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
-      "to": "backrooms:level_11",
-      "desc": "我怕她已经被这个地方的偏僻隔绝影响了……我感觉我们离开Level 11已经有好…",
-      "weight": 3
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "最可靠的方法：從原來的入口回去",
+      "style": "rusty"
     }
   ]
 }

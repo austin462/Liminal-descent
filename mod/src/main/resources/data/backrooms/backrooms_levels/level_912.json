@@ -1,12 +1,17 @@
 {
   "dimension": "backrooms:level_912",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_611",
-      "desc": "从任何一只蟑螂切出可来到Level 611",
-      "weight": 3
+      "desc": "隔著壁紙，從底下的蟑螂切出去",
+      "trigger": "touch:bulging_wallpaper"
+    },
+    {
+      "how": "noclip",
+      "to": "backrooms:level_114",
+      "desc": "切入牆壁"
     }
   ]
 }

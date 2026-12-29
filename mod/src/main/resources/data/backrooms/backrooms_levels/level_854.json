@@ -12,7 +12,8 @@
       "how": "special",
       "to": "backrooms:level_902",
       "desc": "在壁爐前蹲下，切進去",
-      "trigger": "kneel:clay_red_brick"
+      "trigger": "kneel:clay_red_brick",
+      "weight": 4
     },
     {
       "how": "special",

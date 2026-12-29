@@ -6,8 +6,7 @@
       "how": "door",
       "to": "backrooms:level_5",
       "desc": "嵌在柱子之間的金屬門",
-      "style": "metal",
-      "weight": 4
+      "style": "metal"
     },
     {
       "how": "door",
@@ -19,8 +18,7 @@
       "how": "door",
       "to": "backrooms:level_95",
       "desc": "嵌在柱子之間的金屬門",
-      "style": "metal",
-      "weight": 4
+      "style": "metal"
     }
   ]
 }

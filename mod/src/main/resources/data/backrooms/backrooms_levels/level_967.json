@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_967",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "踩穿出錯的地面（購物中心的停車場最多），掉進藍色通道",
+      "trigger": "on:glitch_turf"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "學校和醫院裡，偶爾有一扇門接到別的地方",
+      "style": "white"
+    }
+  ]
 }

@@ -6,56 +6,56 @@
       "how": "special",
       "to": "backrooms:level_48",
       "desc": "在黃色的床上睡著（蹲下）：可能到 Level 48",
-      "weight": 12,
+      "weight": 3,
       "trigger": "kneel:beach_sheet_yellow"
     },
     {
       "how": "special",
       "to": "backrooms:level_72",
       "desc": "在黃色的床上睡著（蹲下）：可能到 Level 72",
-      "weight": 12,
+      "weight": 3,
       "trigger": "kneel:beach_sheet_yellow"
     },
     {
       "how": "special",
       "to": "backrooms:level_100",
       "desc": "在黃色的床上睡著（蹲下）：可能到 Level 100",
-      "weight": 12,
+      "weight": 3,
       "trigger": "kneel:beach_sheet_yellow"
     },
     {
       "how": "special",
       "to": "backrooms:level_134",
       "desc": "在黃色的床上睡著（蹲下）：可能到 Level 134",
-      "weight": 12,
+      "weight": 3,
       "trigger": "kneel:beach_sheet_yellow"
     },
     {
       "how": "special",
       "to": "backrooms:level_149",
       "desc": "在黃色的床上睡著（蹲下）：可能到 Level 149",
-      "weight": 12,
+      "weight": 3,
       "trigger": "kneel:beach_sheet_yellow"
     },
     {
       "how": "special",
       "to": "backrooms:level_201",
       "desc": "在黃色的床上睡著（蹲下）：可能到 Level 201",
-      "weight": 12,
+      "weight": 3,
       "trigger": "kneel:beach_sheet_yellow"
     },
     {
       "how": "special",
       "to": "backrooms:level_303",
       "desc": "在黃色的床上睡著（蹲下）：可能到 Level 303",
-      "weight": 12,
+      "weight": 3,
       "trigger": "kneel:beach_sheet_yellow"
     },
     {
       "how": "special",
       "to": "backrooms:level_436",
       "desc": "在黃色的床上睡著（蹲下）：可能到 Level 436",
-      "weight": 12,
+      "weight": 3,
       "trigger": "kneel:beach_sheet_yellow"
     },
     {
@@ -69,42 +69,42 @@
       "how": "special",
       "to": "backrooms:level_127",
       "desc": "在紅色的床上睡著（蹲下）：可能到 Level 127，都比較危險",
-      "weight": 8,
+      "weight": 2,
       "trigger": "kneel:beach_sheet_red"
     },
     {
       "how": "special",
       "to": "backrooms:level_141",
       "desc": "在紅色的床上睡著（蹲下）：可能到 Level 141，都比較危險",
-      "weight": 8,
+      "weight": 2,
       "trigger": "kneel:beach_sheet_red"
     },
     {
       "how": "special",
       "to": "backrooms:level_187",
       "desc": "在紅色的床上睡著（蹲下）：可能到 Level 187，都比較危險",
-      "weight": 8,
+      "weight": 2,
       "trigger": "kneel:beach_sheet_red"
     },
     {
       "how": "special",
       "to": "backrooms:level_368",
       "desc": "在紅色的床上睡著（蹲下）：可能到 Level 368，都比較危險",
-      "weight": 8,
+      "weight": 2,
       "trigger": "kneel:beach_sheet_red"
     },
     {
       "how": "special",
       "to": "backrooms:level_440",
       "desc": "在紅色的床上睡著（蹲下）：可能到 Level 440，都比較危險",
-      "weight": 8,
+      "weight": 2,
       "trigger": "kneel:beach_sheet_red"
     },
     {
       "how": "special",
       "to": "backrooms:level_854",
       "desc": "在紅色的床上睡著（蹲下）：可能到 Level 854，都比較危險",
-      "weight": 8,
+      "weight": 2,
       "trigger": "kneel:beach_sheet_red"
     },
     {

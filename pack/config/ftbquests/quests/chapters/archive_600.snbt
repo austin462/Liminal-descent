@@ -56,7 +56,7 @@
 		}
 		{
 			id: "2D1B1D3ED7C1D9F8"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:anodyne_lily" }
 			shape: "circle"
 			x: 6.0d
 			y: 0.0d

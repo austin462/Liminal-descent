@@ -14,7 +14,7 @@ Minecraft 1.21.1 NeoForge 模組包。核心是自製模組 **Backrooms Core**�
 
 這個包的方向是**盡量還原後室 Wiki**，而不是「急著通關」：任務書是一本手冊加一本自己慢慢填滿的層級檔案。想要目標的人有一條**可以完全不理**的主線（見下）。
 
-**Level 0–999 全部都是可以去的維度**。Level 0–400 都有照 Wiki 原文與圖片寫的專屬巨構地形、出口、實體與理智設定（143、169、236、238、254、271、272、274、286、292、293、297 這十二層，以及 301–400 之中的 306、315、316、318、319、324、328、329、331、332、334、336、338、339、341、342、344、346–349、351、354、355、358、359、361、362、364、366、367、376–379、382–385、390–394、396、397、399 這四十七層，Wiki 上沒有頁面，先保留「尚無紀錄」；176 只有英文頁，照英文頁做）；Level 401–999 是**佔位層**：名稱、出口與機率由 `tools/parse_wiki.py` 從 Wiki 中文分部（沒有中文頁時用英文 Wiki）自動整理，地形依 Wiki 描述的關鍵字挑一種風格（辦公室、商場、醫院、倉庫、泳池、森林、海洋、城市……），之後再一層層換成專屬巨構；每 48 格一定有一扇綠色的門，回到上一個做好的層。Wiki 上還沒有頁面的層會顯示「尚無紀錄」。每個層級都是一個獨立的維度（自己的維度類型、生態域、地形生成器），所以可以各自有不同的光線、天空、霧、環境音、理智消耗。
+**Level 0–999 全部都是可以去的維度**。Wiki 上有頁面的 **572 層全部做完**：每一層都有照原文與圖片寫的專屬巨構地形、出口、危險事件、理智設定和任務書介紹（以中文分部為準；176、236、254、604 只有英文頁，照英文頁做）。其餘 428 個編號 Wiki 上還沒有頁面，先保留成「尚無紀錄」的佔位層，那裡每 48 格有一扇綠色的門，可以回到上一個做好的層。Wiki 寫了新頁面之後再補。每個層級都是一個獨立的維度（自己的維度類型、生態域、地形生成器），所以可以各自有不同的光線、天空、霧、環境音、理智消耗。
 
 Level 0 以外的層會偶爾發生只有你自己看得到的怪事（遠處的聲響、你停下後還在走的腳步、身後的燈一盞盞熄掉再亮、遠方站著的東西），一到數分鐘一次，理智越低越頻繁。測試用：`/backrooms dread <sound|steps|lights|watcher|knock|breath|run>`。
 
@@ -86,7 +86,7 @@ Level 0 以外的層會偶爾發生只有你自己看得到的怪事（遠處的
 | Level 37「泳池房」 | 96 格見方的白磁磚泳池廳：34 格高柱廳、52 格高圓頂、環狀隧道、深 24 格的深池 | 沒有已開放的出口（Wiki：130 / 43 / 233） |
 
 Level 21–50 的設定集中在 `tools/levels_21_50.py`（出口、天空、霧、理智），地形在 `mod/.../gen/Twenties.java`、`Thirties.java`、`Forties.java`。
-Level 51–100 在 `tools/levels_51_100.py`、`tools/blocks3.py`（方塊），地形在 `Fifties.java`～`Nineties.java`。Level 101–200 在 `tools/levels_101_200.py`，地形在 `Hundreds1.java`～`Hundreds8.java`，任務書介紹在 `tools/quest_lines_101_200.py`。`/backrooms census <level> <radius>` 會數出每種出口，並檢查室內層有沒有漏蓋屋頂。 Level 201 起在 `tools/levels_201_300.py`、`TwoHundreds*.java`、`tools/quest_lines_201_300.py`；Level 301 起在 `tools/levels_301_400.py`、`tools/blocks_300.py`、`ThreeHundreds*.java`、`tools/quest_lines_301_400.py`；`tools/regen.sh` 會重新產生全部資料並做檢查。
+Level 51–100 在 `tools/levels_51_100.py`、`tools/blocks3.py`（方塊），地形在 `Fifties.java`～`Nineties.java`。Level 101–200 在 `tools/levels_101_200.py`，地形在 `Hundreds1.java`～`Hundreds8.java`，任務書介紹在 `tools/quest_lines_101_200.py`。`/backrooms census <level> <radius>` 會數出每種出口，並檢查室內層有沒有漏蓋屋頂。 Level 201 起在 `tools/levels_201_300.py`、`TwoHundreds*.java`、`tools/quest_lines_201_300.py`；Level 301 起在 `tools/levels_301_400.py`、`tools/blocks_300.py`、`ThreeHundreds*.java`、`tools/quest_lines_301_400.py`，之後每一百層照同樣的檔名規則；`tools/regen.sh` 會重新產生全部資料並做檢查。
 
 **特殊走法**（連結圖裡的 `special`）：有些出口不是門，而是照 Wiki 寫的方法——游到水底、掉進焦油、玩亮著的街機、走進號碼對的門、坐上車、被閃電劈中、走得夠遠……。
 
@@ -164,7 +164,7 @@ Level 51–100 在 `tools/levels_51_100.py`、`tools/blocks3.py`（方塊），�
 
 任務書（FTB Quests，繁中／簡中／英文，由 `tools/gen_quests.py` 產生）——不是通關清單，沒有前置條件也沒有獎勵（物資只能照原版方式拿）：
 
-- **主線**：先留空（一格佔位），內容還沒決定。
+- **主線**：撿到第一張撕下來的紙之後才會展開，跟著兩條線走（見上面的「主線（beta）」）。
 - **M.E.G. 流浪者手冊**：講解機制，讀完按勾勾。這裡是後室、怎麼進來、理智、杏仁水、M.E.G. 紀錄（出口說明）、三種出口、C.L.I.P.P. 協議、補給、每一層都不一樣、死路。
 - **層級檔案卡**：FTB 任務書的「層級檔案」有 Level 0–999 每層一張卡（生存難度、三個特徵、介紹），照 Wiki 頁首的樣子做，每 50 層一頁；去過的層才會出現。資料：`tools/parse_cards.py` → `tools/level_cards.json`，手寫補充在 `tools/card_fixes.py`，排版在 `tools/cards.py`。
 
@@ -209,8 +209,8 @@ Sodium 固定在 0.8.13，因為 Iris 只支援這版；Sodium Extra 與 Reese's
 - `mod/`：模組原始碼（Java，NeoForge 21.1）
 - `pack/`：模組包（packwiz 格式）
 - `tools/`：貼圖、音效、JSON 產生器（全部程式生成，沒有外部素材）
-- `Liminal-Descent-0.2.0-beta.2.zip`：匯出的模組包（CurseForge 格式），可直接匯入 CurseForge App / Prism / HMCL / PCL2
-- `Liminal-Descent-0.2.0-beta.2.mrpack`：同一個模組包的 Modrinth 格式，可匯入 Modrinth App / Prism
+- `Liminal-Descent-0.2.0-beta.3.zip`：匯出的模組包（CurseForge 格式），可直接匯入 CurseForge App / Prism / HMCL / PCL2
+- `Liminal-Descent-0.2.0-beta.3.mrpack`：同一個模組包的 Modrinth 格式，可匯入 Modrinth App / Prism
 
 ## 建置
 

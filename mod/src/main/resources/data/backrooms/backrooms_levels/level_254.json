@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_254",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "對著星星許願：抬頭看著天空，不要動",
+      "trigger": "sky"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_11",
+      "desc": "待太久的話，Blanche 的護身符會自己把你送回 Level 11",
+      "trigger": "time:1200-120"
+    }
+  ]
 }

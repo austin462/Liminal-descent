@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_920",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:level_11",
+      "desc": "進來時的那條小巷，前提是它還在",
+      "trigger": "in:fog_wall"
+    }
+  ]
 }

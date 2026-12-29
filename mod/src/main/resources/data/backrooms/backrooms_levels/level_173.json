@@ -6,36 +6,31 @@
       "how": "special",
       "to": "backrooms:level_66",
       "desc": "穿過瀑布",
-      "trigger": "touch:falls_bright",
-      "weight": 4
+      "trigger": "touch:falls_bright"
     },
     {
       "how": "special",
       "to": "backrooms:level_76",
       "desc": "穿過瀑布",
-      "trigger": "touch:falls_bright",
-      "weight": 4
+      "trigger": "touch:falls_bright"
     },
     {
       "how": "special",
       "to": "backrooms:level_140",
       "desc": "穿過瀑布",
-      "trigger": "touch:falls_bright",
-      "weight": 4
+      "trigger": "touch:falls_bright"
     },
     {
       "how": "special",
       "to": "backrooms:level_2",
       "desc": "穿過瀑布",
-      "trigger": "touch:falls_bright",
-      "weight": 4
+      "trigger": "touch:falls_bright"
     },
     {
       "how": "special",
       "to": "backrooms:level_6",
       "desc": "穿過瀑布",
-      "trigger": "touch:falls_bright",
-      "weight": 4
+      "trigger": "touch:falls_bright"
     },
     {
       "how": "special",
@@ -53,36 +48,31 @@
       "how": "special",
       "to": "backrooms:level_666",
       "desc": "瀑布後面的深坑",
-      "trigger": "touch:falls_deep",
-      "weight": 4
+      "trigger": "touch:falls_deep"
     },
     {
       "how": "special",
       "to": "backrooms:level_899",
       "desc": "瀑布後面的深坑",
-      "trigger": "touch:falls_deep",
-      "weight": 4
+      "trigger": "touch:falls_deep"
     },
     {
       "how": "special",
       "to": "backrooms:level_532",
       "desc": "瀑布後面的深坑",
-      "trigger": "touch:falls_deep",
-      "weight": 4
+      "trigger": "touch:falls_deep"
     },
     {
       "how": "special",
       "to": "backrooms:level_6",
       "desc": "瀑布後面的深坑",
-      "trigger": "touch:falls_deep",
-      "weight": 4
+      "trigger": "touch:falls_deep"
     },
     {
       "how": "special",
       "to": "backrooms:level_174",
       "desc": "洞窟的終點",
-      "trigger": "touch:cave_end",
-      "weight": 4
+      "trigger": "touch:cave_end"
     }
   ]
 }

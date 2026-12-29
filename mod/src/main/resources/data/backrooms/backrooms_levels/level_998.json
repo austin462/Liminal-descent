@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_998",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "穿過黑雲和風暴一直走。沒有人知道後面有什麼；有些人選擇相信",
+      "trigger": "far:1500"
+    }
+  ]
 }

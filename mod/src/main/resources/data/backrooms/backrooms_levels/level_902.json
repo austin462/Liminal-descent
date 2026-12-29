@@ -1,24 +1,33 @@
 {
   "dimension": "backrooms:level_902",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_230",
-      "desc": "为离开Level 902，流浪者可切入一个板条箱并来到Level 230的码头…",
-      "weight": 3
+      "desc": "把自己擠進一個板條箱：Level 230 的碼頭",
+      "weight": 6,
+      "trigger": "touch:supply_crate"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_1",
-      "desc": "为离开Level 902，流浪者可切入一个板条箱并来到Level 230的码头…",
-      "weight": 3
+      "desc": "把自己擠進一個板條箱：也可能掉到 Level 1",
+      "weight": 2,
+      "trigger": "touch:supply_crate"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_3",
-      "desc": "为离开Level 902，流浪者可切入一个板条箱并来到Level 230的码头…",
-      "weight": 3
+      "desc": "把自己擠進一個板條箱：也可能掉到 Level 3",
+      "weight": 2,
+      "trigger": "touch:supply_crate"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "跟著箱子從管線的盡頭掉進虛空：會到一個補給很多的層級",
+      "trigger": "low:12"
     }
   ]
 }

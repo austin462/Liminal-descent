@@ -1,5 +1,32 @@
 {
   "dimension": "backrooms:level_997",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "氣閘室 01：直接通往虛空",
+      "trigger": "low:12"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_217",
+      "desc": "氣閘室 02：Level 217",
+      "weight": 3,
+      "trigger": "in:fog_wall"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_78",
+      "desc": "氣閘室 02：也可能是 Level 78",
+      "weight": 2,
+      "trigger": "in:fog_wall"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "氣閘室 03：聲音大得不可思議，吸力比虛空還強",
+      "trigger": "in:aurora_violet"
+    }
+  ]
 }

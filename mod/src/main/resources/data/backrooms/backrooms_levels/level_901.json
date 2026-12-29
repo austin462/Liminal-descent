@@ -1,12 +1,12 @@
 {
   "dimension": "backrooms:level_901",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_11",
-      "desc": "这种洞穴可以轻松地进入 Level 11，任何由此进入的流浪者，连同任何资源或…",
-      "weight": 3
+      "desc": "森林「生命之奧秘」正中央的寬闊山洞，一路往下走",
+      "trigger": "low:18"
     }
   ]
 }

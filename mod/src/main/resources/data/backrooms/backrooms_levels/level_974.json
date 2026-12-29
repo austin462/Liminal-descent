@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_974",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "送 Kitty 一樣「可愛」的東西（對牠按右鍵）。牠高興了，就會送你去安全的地方",
+      "trigger": "use:kitty_shadow"
+    }
+  ]
 }

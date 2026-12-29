@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_989",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "「逃離絕無可能……幾乎。」等他終於受夠了你，用一道雷把你趕出去",
+      "trigger": "storm"
+    }
+  ]
 }

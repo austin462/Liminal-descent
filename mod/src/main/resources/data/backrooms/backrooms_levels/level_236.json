@@ -1,5 +1,19 @@
 {
   "dimension": "backrooms:level_236",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "等候室入口的門：想著哪一層，它就通往哪一層",
+      "style": "white",
+      "weight": 3
+    },
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "什麼都沒想，就會回到原來那一層",
+      "style": "white"
+    }
+  ]
 }

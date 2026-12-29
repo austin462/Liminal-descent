@@ -6,14 +6,12 @@
       "how": "special",
       "to": "backrooms:level_103",
       "desc": "爬上那艘航空母艦的甲板",
-      "trigger": "on:carrier_deck",
-      "weight": 4
+      "trigger": "on:carrier_deck"
     },
     {
       "how": "noclip",
       "to": "backrooms:level_149",
-      "desc": "切進固化的海水",
-      "weight": 4
+      "desc": "切進固化的海水"
     },
     {
       "how": "noclip",
@@ -24,8 +22,7 @@
       "how": "special",
       "to": "backrooms:level_353",
       "desc": "坐上綠洲裡的救生員座椅",
-      "trigger": "sit:lifeguard_chair:4",
-      "weight": 4
+      "trigger": "sit:lifeguard_chair:4"
     }
   ]
 }

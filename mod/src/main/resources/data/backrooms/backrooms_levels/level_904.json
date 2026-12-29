@@ -1,18 +1,19 @@
 {
   "dimension": "backrooms:level_904",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_0",
-      "desc": "他带着轻度烧伤和多处伤口出现在Level 0",
-      "weight": 3
+      "desc": "沿著鐵軌走進火車隧道，一直走到底",
+      "weight": 5,
+      "trigger": "walk:track_ballast:20"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_3",
-      "desc": "此外，Galena曾不可思议地被发现以精神错乱的状态出现在Level 3，详见…",
-      "weight": 3
+      "desc": "隧道偶爾通往 Level 3，走出來的人都精神錯亂",
+      "trigger": "walk:track_ballast:20"
     }
   ]
 }

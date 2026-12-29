@@ -6,22 +6,19 @@
       "how": "special",
       "to": "backrooms:level_482",
       "desc": "一棵奇怪而發亮的樹",
-      "trigger": "touch:shining_tree",
-      "weight": 4
+      "trigger": "touch:shining_tree"
     },
     {
       "how": "special",
       "to": "backrooms:level_544",
       "desc": "沉進那座狹小、奇異的水池",
-      "trigger": "in:odd_pool",
-      "weight": 4
+      "trigger": "in:odd_pool"
     },
     {
       "how": "special",
       "to": "backrooms:level_864",
       "desc": "一棵黑得看不見的樹",
-      "trigger": "touch:jet_black_tree",
-      "weight": 4
+      "trigger": "touch:jet_black_tree"
     },
     {
       "how": "special",

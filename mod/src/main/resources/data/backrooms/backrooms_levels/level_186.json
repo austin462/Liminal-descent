@@ -6,8 +6,7 @@
       "how": "special",
       "to": "backrooms:level_60",
       "desc": "在火車站搭「山谷快車」",
-      "trigger": "near:valley_express:12",
-      "weight": 4
+      "trigger": "near:valley_express:12"
     },
     {
       "how": "special",

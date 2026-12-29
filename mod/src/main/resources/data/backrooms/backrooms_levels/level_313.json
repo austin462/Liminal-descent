@@ -6,8 +6,7 @@
       "how": "special",
       "to": "backrooms:level_474",
       "desc": "待到昏倒為止",
-      "trigger": "time:300-200",
-      "weight": 4
+      "trigger": "time:300-200"
     },
     {
       "how": "special",

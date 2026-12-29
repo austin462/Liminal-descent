@@ -1,30 +1,30 @@
 {
   "dimension": "backrooms:level_993",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "door",
       "to": "backrooms:level_8",
-      "desc": "返回洞穴内部将回到Level 8",
-      "weight": 3
+      "desc": "走回來時的那座洞穴",
+      "style": "metal"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_1",
-      "desc": "在Level 993中冻僵，将在达到致命临界点之前自动将人传送至Level 1",
-      "weight": 3
+      "desc": "在荊棘之地凍到失去知覺（在冰上站得夠久）",
+      "trigger": "late:minecraft.packed_ice:240"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_260",
-      "desc": "切入树木或大型岩石，会分别将你送至Level 260或Level 557",
-      "weight": 3
+      "desc": "切入樹木",
+      "trigger": "touch:minecraft.spruce_log"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_557",
-      "desc": "切入树木或大型岩石，会分别将你送至Level 260或Level 557",
-      "weight": 3
+      "desc": "切入大型岩石",
+      "trigger": "touch:cave_frost"
     }
   ]
 }

@@ -6,42 +6,42 @@
       "how": "special",
       "to": "backrooms:level_369",
       "desc": "西邊未開發區的藤蔓隧道，走到最裡面",
-      "weight": 12,
+      "weight": 3,
       "trigger": "in:glow_vine_hole"
     },
     {
       "how": "special",
       "to": "backrooms:level_414",
       "desc": "西邊未開發區的藤蔓隧道，走到最裡面",
-      "weight": 8,
+      "weight": 2,
       "trigger": "in:glow_vine_hole"
     },
     {
       "how": "special",
       "to": "backrooms:level_688",
       "desc": "東邊廢墟區瓦礫底下的下水道人孔",
-      "weight": 12,
+      "weight": 3,
       "trigger": "on:rust_hatch"
     },
     {
       "how": "special",
       "to": "backrooms:level_854",
       "desc": "在重建好的大樓附近多待一會",
-      "weight": 8,
+      "weight": 2,
       "trigger": "walk:brt_panel:20"
     },
     {
       "how": "special",
       "to": "backrooms:level_605",
       "desc": "在城區裡一直走",
-      "weight": 8,
+      "weight": 2,
       "trigger": "walk:sidewalk:240"
     },
     {
       "how": "special",
       "to": "backrooms:level_22",
       "desc": "在城區裡一直走",
-      "weight": 8,
+      "weight": 2,
       "trigger": "walk:sidewalk:240"
     },
     {

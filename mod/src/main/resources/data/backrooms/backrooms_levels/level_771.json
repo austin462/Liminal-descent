@@ -13,35 +13,35 @@
       "how": "special",
       "to": "backrooms:level_770",
       "desc": "古城廢墟中央的淺藍色寶珠",
-      "weight": 8,
+      "weight": 2,
       "trigger": "touch:orb_azure"
     },
     {
       "how": "special",
       "to": "backrooms:level_414",
       "desc": "城堡花園迷宮正中間的綠色寶珠",
-      "weight": 8,
+      "weight": 2,
       "trigger": "touch:orb_green"
     },
     {
       "how": "special",
       "to": "backrooms:level_303",
       "desc": "南邊海底的大洞，潛到最深",
-      "weight": 8,
+      "weight": 2,
       "trigger": "swim:4-9"
     },
     {
       "how": "special",
       "to": "backrooms:level_37",
       "desc": "海面下用白磁磚砌成的通道",
-      "weight": 8,
+      "weight": 2,
       "trigger": "walk:kitchen_tile:14"
     },
     {
       "how": "special",
       "to": "backrooms:level_772",
       "desc": "古廟聖間裡的彩虹色寶珠",
-      "weight": 8,
+      "weight": 2,
       "trigger": "touch:orb_rainbow"
     }
   ]

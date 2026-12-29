@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_940",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "你一開始那間車庫裡的門。別走太遠，每間車庫都長得一樣",
+      "style": "white"
+    }
+  ]
 }

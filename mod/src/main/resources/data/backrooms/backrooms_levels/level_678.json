@@ -6,15 +6,13 @@
       "how": "door",
       "to": "backrooms:level_165",
       "desc": "鐵絲網圍籬的主門",
-      "style": "metal",
-      "weight": 4
+      "style": "metal"
     },
     {
       "how": "door",
       "to": "backrooms:level_105",
       "desc": "進出教堂的時候，極小的機率",
-      "style": "wooden",
-      "weight": 4
+      "style": "wooden"
     },
     {
       "how": "special",

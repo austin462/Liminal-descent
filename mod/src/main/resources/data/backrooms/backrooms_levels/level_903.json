@@ -1,5 +1,24 @@
 {
   "dimension": "backrooms:level_903",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "車停下來的時候開的那扇門，沒有人知道外面是哪一站",
+      "style": "metal"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "有一扇窗換成了廣告看板，切得進去",
+      "trigger": "touch:metro_ad"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_904",
+      "desc": "車廂的燈全部熄掉，等燈再亮起來，窗外已經是別的地方",
+      "trigger": "time:240-12"
+    }
+  ]
 }

@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_999",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "島中央的「腐敗倉廩」，地門藏在桌椅底下。另一扇在迴響囚廊的深處",
+      "trigger": "on:last_hatch"
+    }
+  ]
 }

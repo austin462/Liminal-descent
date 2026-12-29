@@ -90,4 +90,6 @@ LINES = {
     298: ('backrooms:snow_angel', '冬日遊樂場：橘色的夜、空的鞦韆、雪天使。雪球仗輸了的人都還躺在這裡。', 'Orange night, empty swings, snow angels. Whoever lost the snowball fight is still lying here.'),
     299: ('backrooms:clock_dial', '威斯敏斯特巷：四萬三千座鐘樓排在路的兩邊，每一座都比隔壁快一秒。', '43,201 clock towers along one road, each one second off its neighbour.'),
     300: ('backrooms:life_bark', '生命之樹：樹幹比一座城市還寬。後室每一片葉子，都是從這裡長出去的。', 'A trunk wider than a city. Every leaf in the Backrooms grew from here.'),
+    236: ("backrooms:puzzle_cube", "謎題盒：謎題製作者的家。溜滑梯、球池、免費披薩，還有每天換新的謎題房間。這裡很安全。", "The Puzzle Maker's home: slides, a ball pit, free pizza, and puzzle rooms that change every day. It is safe here."),
+    254: ("backrooms:nebula_ember", "繁星之夜：在星星之間飛行。很美。但別為了它丟下家人。", "Starry Nights: fly among the stars. It is beautiful, but do not leave your family for it."),
 }

@@ -131,3 +131,5 @@ from blocks_700 import BLOCKS_700  # noqa: E402
 BLOCKS_300 += BLOCKS_700
 from blocks_800 import BLOCKS_800  # noqa: E402
 BLOCKS_300 += BLOCKS_800
+from blocks_900 import BLOCKS_900  # noqa: E402
+BLOCKS_300 += BLOCKS_900

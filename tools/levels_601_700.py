@@ -62,4 +62,6 @@ def build(E, S):
         S("touch:plastic_saturn", "level_24", "捏住飄過來的塑膠小土星", "Pinch the little plastic Saturn that drifts past"), E("door", "level_1", "固定在一堵「牆」上的金屬門", "The metal door fixed to a \"wall\"", style="metal"), E("door", "level_78", "太空站，氣閘永遠朝著你", "The space station whose airlock always faces you", style="white"), E("door", "level_45", "虛空裡的消防逃生門", "A fire escape door in the void", style="rusty")])
     L[699] = dict(kind="SNOW", dtype="overcast", fog=0xCCD2D8, far=70, sky=0xCCD2D8, drain=0.3, exits=[E("door", "level_420", "門口亮著紅燈的那一棟，420 號城市", "The marked building with red lamps, in city no. 420", style="metal")])
     L[700] = dict(kind="LIMINAL", dtype="outdoor_day", fog=0xA8E4EC, far=256, sky=0x7ADCEC, grass=0x7A9A5A, drain=0.24, exits=[S("far:220", "anywhere", "轉身，離開崖邊，一直走", "Turn around, walk away from the edge, and keep walking")])
+    # 只有英文頁
+    L[604] = dict(kind="FOREST", dtype="dawn", fog=0xB8C49A, far=110, sky=0xE8B4A4, grass=0x6A9A3C, water=0x4A6A3A, drain=0.2, exits=[E("door", "anywhere", "一棟半倒的房子，門後面是花和陽光", "A ruined house. Behind its door there are flowers and sunshine", style="wooden")])
     return L
