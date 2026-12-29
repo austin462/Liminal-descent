@@ -221,9 +221,8 @@ public final class ObjectUse {
             case "object_99" -> { return hermes(p, s, other(p, hand)); }
             case "object_45" -> strings(p);
             case "object_96" -> {   // Blanche 的書：手指由左至右劃過簽名
-                say(p, "blanche.sign");
-                Noclip.travel(p, level("level_906"), Noclip.Mode.DOOR);
-                cd(p, s, 100);
+                dev.backrooms.entity.Blanche.sign(p, other(p, hand));
+                cd(p, s, 60);
             }
             case "object_39" -> {   // 無限之書：書不見了，人在書裡
                 s.shrink(1);
@@ -415,6 +414,7 @@ public final class ObjectUse {
                 bar(p, "perfume");
                 cd(p, s, 60 * SEC);
             }
+            case "blanche_letter" -> net.neoforged.neoforge.network.PacketDistributor.sendToPlayer(p, new dev.backrooms.net.PagePayload(906, Component.translatable("backrooms.blanche.letter." + tag(s).getInt("n"))));
             case "blanche_doll" -> { sanity(p, 8); bar(p, "doll"); cd(p, s, 60 * SEC); }
             case "blanche_blanket" -> { fx(p, MobEffects.DAMAGE_RESISTANCE, 60, 0); p.setTicksFrozen(0); sanity(p, 6); bar(p, "blanket"); cd(p, s, 90 * SEC); }
             default -> { return false; }
@@ -547,6 +547,7 @@ public final class ObjectUse {
             case "salt_cocktail" -> { fx(p, MobEffects.FIRE_RESISTANCE, 180, 0); fx(p, MobEffects.CONFUSION, 12, 0); sanity(p, 18); }
             case "milk_icecream" -> sanity(p, 22);
             case "fried_spider" -> sanity(p, 4);
+            case "blanche_tea" -> dev.backrooms.entity.Blanche.drank(p, tag(s).getInt("n"));
             case "blanche_bento" -> { p.heal(10); sanity(p, 40); say(p, "bento"); }
             default -> { }
         }

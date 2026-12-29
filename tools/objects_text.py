@@ -497,9 +497,6 @@ os.chat.5|BackDoor｜hound_dad：獵犬吃了星形糖居然會搖尾巴|BackDoo
 apotheosis.look|懷錶的背面在倒數：%s 分 %s 秒。你感到末日將至。|The back of the watch counts down: %s min %s s. You feel the end coming.
 apotheosis.near|懷錶的滴答聲越來越大。|The ticking grows louder.
 apotheosis.zero|歸零。你記得的事情，跟剛才不一樣了。|Zero. What you remember is not what you remembered a moment ago.
-blanche.sign|你的手指由左到右劃過簽名。|You run a finger across the signature, left to right.
-blanche.gift|「旅途愉快。」Blanche 送給你：%s|"Safe travels." Blanche gives you: %s
-blanche.later|Blanche 對你微笑：「明天再來，好嗎？」|Blanche smiles. "Come back tomorrow, won't you?"
 perfume|星光的味道。所有人都安靜了下來。|It smells of starlight. Everyone grows calm.
 doll|小 Blanche 看著你。你好像沒那麼怕了。|Little Blanche looks at you. You feel a bit less afraid.
 blanket|毯子很暖。|The blanket is warm.

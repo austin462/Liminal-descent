@@ -53,6 +53,15 @@
       }
     ]
   },
+  "ambient.level_906": {
+    "sounds": [
+      {
+        "name": "backrooms:ambient/level_906",
+        "stream": true,
+        "volume": 0.3
+      }
+    ]
+  },
   "entity.breath": {
     "sounds": [
       {

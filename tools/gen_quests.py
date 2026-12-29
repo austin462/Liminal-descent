@@ -435,6 +435,8 @@ from quest_lines_201_300 import LINES as _TWO  # noqa: E402
 MORE_LEVELS.update(_TWO)
 from quest_lines_301_400 import LINES as _THREE  # noqa: E402
 MORE_LEVELS.update(_THREE)
+from quest_lines_901_999 import LINES as _NINE  # noqa: E402
+MORE_LEVELS.update(_NINE)
 
 
 def more_levels():
@@ -520,7 +522,7 @@ SOURCE = {
     "stealer_skin": ("竊皮者（Entity 10）。", "Skin-Stealers (Entity 10)."),
     "deer_blood": ("藍環鹿（Entity 201），在 Level 33。", "The blue-ringed deer (Entity 201) on Level 33."),
     "seer_husk": ("盲知（Entity 365）。", "The Blind Seer (Entity 365)."),
-    **{k: ("Blanche 每天送你一份禮物。", "One of Blanche's daily gifts.") for k in M if k.startswith("blanche_")},
+    **{k: ("Blanche 送的。跟她聊聊，她會知道你需要什麼。", "From Blanche. Talk to her; she knows what you need.") for k in M if k.startswith("blanche_")},
 }
 
 

@@ -173,6 +173,9 @@ def write(w, supply_pool):
     return lang()
 
 
+import blanche_text  # noqa: E402
+
+
 def lang():
     langs = [{}, {}, {}]
 
@@ -181,7 +184,8 @@ def lang():
 
     for d in ITEMS.values():
         base = f"item.{NS}.{d['id']}"
-        add(base, f"Object {d['n']}: \"{d['en']}\"" if d["n"] else d["en"], f"Object {d['n']}「{d['tw']}」" if d["n"] else d["tw"])
+        num = d["n"] and not d.get("plain")      # Blanche 的書只叫自己的名字
+        add(base, f"Object {d['n']}: \"{d['en']}\"" if num else d["en"], f"Object {d['n']}「{d['tw']}」" if num else d["tw"])
         en, tw = wrap_en(d["short_en"]), wrap_cjk(d["short"])
         for i in range(5):   # 每種語言都寫滿（空字串不顯示），避免缺的行退回英文
             add(f"{base}.desc.{i}", en[i] if i < len(en) else "", tw[i] if i < len(tw) else "")
@@ -196,6 +200,8 @@ def lang():
     add(f"block.{NS}.warpberry_bush", "Warp Berry Bush", "遷躍漿果叢")
     for k, (en, tw) in table().items():
         add(f"{NS}.o.{k}", en, tw)
+    for k, (en, tw) in blanche_text.lang().items():
+        add(f"{NS}.{k}", en, tw)
     for k, (tw, en, _, _) in SHOPS.items():
         add(f"{NS}.shop.{k}", en, tw)
     for i, (tw, en) in enumerate(BOOK):

@@ -301,6 +301,7 @@ public final class ObjectLife {
         RandomSource r = p.getRandom();
         ServerLevel l = p.serverLevel();
         int n = t.getInt("n");
+        if (k.startsWith("blanche_")) { dev.backrooms.entity.Blanche.due(p, k, t); return; }
         switch (k) {
             case "gum1" -> { say(p, "gum.burn"); p.hurt(p.damageSources().magic(), 2); fx(p, MobEffects.WEAKNESS, 40, 1); later(p, 12 * SEC, "gum2"); }
             case "gum2" -> { say(p, "gum.limp"); fx(p, MobEffects.MOVEMENT_SLOWDOWN, 40, 5); fx(p, MobEffects.DIG_SLOWDOWN, 40, 3); later(p, 10 * SEC, "gum3"); }
@@ -453,17 +454,7 @@ public final class ObjectLife {
             say(p, "musician.gift");
             return true;
         }
-        if (n == 140) {   // Blanche：禮物只有她會送，一天一件
-            if (cooling(p, "blanche") > 0) { say(p, "blanche.later"); return true; }
-            cool(p, "blanche", DAY);
-            String[] g = {"object_96", "blanche_pendant", "blanche_perfume", "blanche_doll", "blanche_blanket", "blanche_bento"};
-            List<String> left = new ArrayList<>();
-            for (String x : g) if (count(p, x) == 0) left.add(x);
-            String x = left.isEmpty() ? "blanche_bento" : left.get(p.getRandom().nextInt(left.size()));
-            give(p, stack(x, 1));
-            say(p, "blanche.gift", stack(x, 1).getHoverName());
-            return true;
-        }
+        if (n == dev.backrooms.entity.Blanche.N) return dev.backrooms.entity.Blanche.talk(p, e);
         if (n == 230) { return Shops.open(p, "black_market"); }
         if (n == 124) { return Shops.open(p, "memory_merchant"); }
         return false;

@@ -650,13 +650,13 @@ o(95, "時之神格", "Apotheosis of Time", "watch", 0xE0C060, 0x3A3020, "e",
   "Locked away at Base Beta. Rumoured on Levels 512 and 87.")
 put("item:object_95", "table", 0.002, [512, 87])
 
-o(96, "Blanche 的禮物", "Blanche's Gifts", "book", 0xF0F0F0, 0x2A6AD0, "e",
-  "一本簽了名的書。手指由左到右劃過簽名。", "A signed book. Run your finger across the signature, left to right.",
-  ["右鍵劃過簽名：前往 Level 906，Blanche 的圖書館。", "見到 Blanche（Entity 140）時右鍵：她每天會送你一件禮物——月光吊墜、星光香水、小 Blanche、毯子或便當。"],
-  [],
-  ["書：散落在各層級的書架附近、Level 5 的桌上。", "其他禮物只有 Blanche 本人會送。"],
-  "Use it to go to Level 906, Blanche's library. Meet Blanche (Entity 140) and she gives you one gift a day: a moonlight pendant, starlight perfume, a doll, a blanket or a bento.",
-  "On tables on Level 5 and in library levels. The other gifts come only from Blanche herself.")
+o(96, "Blanche 的書", "Blanche's Book", "blanchebook", 0x5A2A1C, 0xD0A92C, "e",
+  "華麗的舊皮革封面，從來不積灰塵。第一頁有她的簽名。", "Ornate old leather that never gathers dust. She signed the first page.",
+  ["右鍵：手指由左到右劃過簽名。四周慢慢變白，兩秒後你會在 &bLevel 906&r，Blanche 的辦公室。站得夠近的人會一起過去。", "蹲下＋右鍵，另一隻手拿紙或書：把信夾進書頁，信會送到她的桌上。過一會兒會有回信。", "這些書本來就是她遺失的。見到她的時候可以還給她。"],
+  ["影印本和照片沒有用，只有真正的簽名可以。", "在圖書館裡失禮三次會被送走，簽名也會有一整天沒有反應。"],
+  ["散落在各層級的書架附近、Level 5 的桌上。", "Level 153 的書店裡也有一本。", "客氣的客人離開時，她會借一本給你。"],
+  "Use it to trace the signature from left to right. The world fades to white and you wake in Blanche's office on Level 906. Anyone close to you comes along. Sneak and use it with paper or a book in the other hand to send her a letter. These are books she lost, and you can give them back to her.",
+  "Near bookshelves on many levels and on tables on Level 5. There is one in the bookshop on Level 153. Polite guests are lent one when they leave.", plain=True)
 put("item:object_96", "table", 0.004, [5], ["LIBRARY"])
 
 o(98, "致那些空洞的人", "To the Hollow Ones", "usb", 0x3060D0, 0xE0E0E0, "r",
@@ -847,6 +847,8 @@ m("royal_shake", "皇家口糧奶昔", "Royal Shake", "milk", 0xE8C070, 0x7A2030
 m("salt_cocktail", "火鹽雞尾酒", "Fire Salt Cocktail", "cup", 0xFF7040, 0xFFD080, "暫時不怕火。有點醉。", "Fire will not bother you for a while. Slightly drunk.", "u", stack=4, drink=True, nut=2, sat=0.2)
 m("milk_icecream", "幸運豆奶冰淇淋", "Lucky Milk Ice Cream", "cup", 0xFFF4E0, 0xE8A0B8, "冰冰涼涼，讓人心情好。", "Cold and cheering.", stack=8, eat=True, nut=5, sat=0.6)
 m("fried_spider", "炸蜘蛛", "Fried Spider", "scarab", 0x8A5A2A, 0xC08040, "酥脆。像洋芋片。", "Crisp. Tastes like potato chips.", stack=32, eat=True, nut=5, sat=0.6)
+m("blanche_tea", "Blanche 泡的茶", "Tea Poured by Blanche", "teacup", 0xF4F6FA, 0xB8702C, "瓷杯上畫著一隻小天鵝。", "A tiny swan is painted on the cup.", "r", drink=True)
+m("blanche_letter", "Blanche 的回信", "A Letter from Blanche", "envelope", 0xF4ECD8, 0x2A5AC0, "藍色的封蠟，有薰衣草的味道。右鍵打開。", "Blue sealing wax and a scent of lavender. Use to open.", "r", stack=4)
 m("blanche_perfume", "星光香水", "Starlight Perfume", "spray", 0xC0D0FF, 0xF8F0C0, "Blanche 送的。人和實體聞了都會平靜。用不完。", "From Blanche. It calms people and entities alike, and never runs out.", "r")
 m("blanche_doll", "小 Blanche", "Little Blanche", "mannequin", 0xF0F0F8, 0x5A80D0, "Blanche 親手縫的娃娃。看著它就沒那麼怕了。", "A doll Blanche sewed herself. You feel less afraid.", "r")
 m("blanche_blanket", "Blanche 的毯子", "Blanche's Blanket", "pocket", 0xD0D8F0, 0x7090C8, "很暖。", "Warm.", "r")

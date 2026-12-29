@@ -102,6 +102,12 @@ public final class ClientEvents {
         if (mc.level == null || ClientSanity.gaze == 0) return;
         int w = g.guiWidth(), h = g.guiHeight();
         long t = net.minecraft.Util.getMillis() - ClientSanity.gazeAt;
+        if (ClientSanity.gaze >= 9) {                                     // 簽名：慢慢變白，到了那邊再慢慢退掉
+            float f = ClientSanity.gaze == 9 ? t / 1900f : 1 - (t - 500) / 2600f;
+            if (ClientSanity.gaze == 10 && f <= 0 || t > 9000) { ClientSanity.gaze = 0; return; }
+            g.fill(0, 0, w, h, (int) (255 * Mth.clamp(f, 0, 1)) << 24 | 0xFFFDF6);
+            return;
+        }
         float beat = 0.6f + 0.4f * Mth.sin(t * 0.0125f), in = Math.min(1, t / 500f);
         if (ClientSanity.gaze == 3 && t > 700 || t > 20000) { ClientSanity.gaze = 0; return; }
         if (ClientSanity.gaze == 3) { g.fill(0, 0, w, h, (int) (150 * (1 - t / 700f)) << 24 | 0x700000); return; }
@@ -109,6 +115,12 @@ public final class ClientEvents {
         g.fillGradient(0, 0, w, band, a << 24 | rgb, rgb);
         g.fillGradient(0, h - band, w, h, rgb, a << 24 | rgb);
         for (int i = 0; i < 12; i++) { int c = a * (12 - i) / 16 << 24 | rgb, s = w / 60 + 1; g.fill(i * s, 0, i * s + s, h, c); g.fill(w - i * s - s, 0, w - i * s, h, c); }
+    }
+
+    /** 換維度的載入畫面也是白的，中間不會閃一下別的背景。 */
+    @SubscribeEvent
+    public static void onLoading(net.neoforged.neoforge.client.event.ScreenEvent.Render.Post e) {
+        if (ClientSanity.gaze >= 9 && e.getScreen() instanceof net.minecraft.client.gui.screens.ReceivingLevelScreen) { ClientSanity.gazeAt = net.minecraft.Util.getMillis(); ClientSanity.gaze = 10; e.getGuiGraphics().fill(0, 0, e.getScreen().width, e.getScreen().height, 0xFFFFFDF6); }
     }
 
     private static void drawVignette(GuiGraphics g) {

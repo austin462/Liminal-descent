@@ -3799,7 +3799,7 @@
 	task.7FD4BEDB2B37BA83.title: "抵达 Level 905"
 	quest.27D5DB8C1653874F.title: "Level 906「天鹅座档案馆」"
 	quest.27D5DB8C1653874F.quest_subtitle: "M.E.G. 层级档案"
-	quest.27D5DB8C1653874F.quest_desc: ["{image:backrooms:textures/card/539e45446143.png width:210 height:28 align:center}", "", "&#3877E0◆&r &l安全又可靠&r", "&#3877E0◆&r &l与危险绝缘&r", "&#3877E0◆&r &l很高兴见到你&r", "", "Level 906 是后室的第 907 层。它被 M.E.G. 干员 Dawn Marchesa 以及她的小队从一本书中穿过后发现。 Log 906-1 记录了发现过程。不过，关于这一层级的记录最早可追溯到 2/1/#∆¥π。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.27D5DB8C1653874F.quest_desc: ["{image:backrooms:textures/card/539e45446143.png width:210 height:28 align:center}", "", "&#3877E0◆&r &l安全又可靠&r", "&#3877E0◆&r &l与危险绝缘&r", "&#3877E0◆&r &l很高兴见到你&r", "", "Level 906 是后室的第 907 层。它被 M.E.G. 干员 Dawn Marchesa 以及她的小队从一本书中穿过后发现。 Log 906-1 记录了发现过程。不过，关于这一层级的记录最早可追溯到 2/1/#∆¥π。", "", "天鹅座档案馆：Blanche 的无限图书馆。&b只有她的签名能带你来。&r喝茶、聊天、讲你的故事——要有礼貌。", "", "&a&l纪录过的走法&r", "・客气地请 Blanche 送你离开。她会为你开一扇门，地方由你选——只要那里是安全的", "・对她无礼：先是警告，再是责备，最后被看不见的力量按住，送回你来的地方", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.045DAA2915FAA2A6.title: "抵达 Level 906"
 	quest.51624B5D17280753.title: "Level 907（尚无记录）"
 	quest.51624B5D17280753.quest_subtitle: "M.E.G. 层级档案"
@@ -4456,9 +4456,9 @@
 	quest.585B5B9A207493EF.title: "Object 95「时之神格」"
 	quest.585B5B9A207493EF.quest_desc: ["&6&l功能&r", "・右键查看背面的倒数。", "・归零时：你记得的事情会变得不一样（物品、位置、理智可能被改写）。", "", "&c&l副作用与限制&r", "・看著它会恐惧、感到末日将至。越接近归零越严重。", "", "&a&l获取方式&r", "・由 M.E.G. Beta 基地严密保管；传闻在 Level 512、87 有人见过。"]
 	quest.585B5B9A207493EF.quest_subtitle: "怀表的背面正在倒数。归零时，所有人的记忆都会改变。"
-	quest.0263B1CE4F5983CD.title: "Object 96「Blanche 的礼物」"
-	quest.0263B1CE4F5983CD.quest_desc: ["&6&l功能&r", "・右键划过签名：前往 Level 906，Blanche 的图书馆。", "・见到 Blanche（Entity 140）时右键：她每天会送你一件礼物——月光吊坠、星光香水、小 Blanche、毯子或便当。", "", "&a&l获取方式&r", "・书：散落在各层级的书架附近、Level 5 的桌上。", "・其他礼物只有 Blanche 本人会送。"]
-	quest.0263B1CE4F5983CD.quest_subtitle: "一本签了名的书。手指由左到右划过签名。"
+	quest.0263B1CE4F5983CD.title: "Object 96「Blanche 的书」"
+	quest.0263B1CE4F5983CD.quest_desc: ["&6&l功能&r", "・右键：手指由左到右划过签名。四周慢慢变白，两秒后你会在 &bLevel 906&r，Blanche 的办公室。站得够近的人会一起过去。", "・蹲下＋右键，另一只手拿纸或书：把信夹进书页，信会送到她的桌上。过一会儿会有回信。", "・这些书本来就是她遗失的。见到她的时候可以还给她。", "", "&c&l副作用与限制&r", "・影印本和照片没有用，只有真正的签名可以。", "・在图书馆里失礼三次会被送走，签名也会有一整天没有反应。", "", "&a&l获取方式&r", "・散落在各层级的书架附近、Level 5 的桌上。", "・Level 153 的书店里也有一本。", "・客气的客人离开时，她会借一本给你。"]
+	quest.0263B1CE4F5983CD.quest_subtitle: "华丽的旧皮革封面，从来不积灰尘。第一页有她的签名。"
 	quest.4BE82D9A87EC78C9.title: "Object 97「万物机器」"
 	quest.4BE82D9A87EC78C9.quest_desc: ["&6&l功能&r", "・拿著物品右键：把它变成性质相近的另一种东西（金属变金属、宝石变宝石、食物变食物……）。", "", "&c&l副作用与限制&r", "・一天用六次就会耗尽，之后休眠一周。", "", "&a&l获取方式&r", "・由 M.E.G. 掌控，不能带走。Level 522。"]
 	quest.4BE82D9A87EC78C9.quest_subtitle: "不能带走的设施。"
@@ -4535,16 +4535,20 @@
 	quest.5CD01BBDAE980E79.quest_desc: ["冰冰凉凉，让人心情好。", "", "&a&l获取方式&r", "・工作台合成（JEI 看配方）。"]
 	quest.2FEC4318C224EE52.title: "炸蜘蛛"
 	quest.2FEC4318C224EE52.quest_desc: ["酥脆。像洋芋片。", "", "&a&l获取方式&r", "・工作台合成（JEI 看配方）。", "・用熔炉或营火加热。"]
+	quest.2FBB2C241AF0FCD5.title: "Blanche 泡的茶"
+	quest.2FBB2C241AF0FCD5.quest_desc: ["瓷杯上画著一只小天鹅。", "", "&a&l获取方式&r", "・Blanche 送的。跟她聊聊，她会知道你需要什么。"]
+	quest.539F27E75B07AD46.title: "Blanche 的回信"
+	quest.539F27E75B07AD46.quest_desc: ["蓝色的封蜡，有薰衣草的味道。右键打开。", "", "&a&l获取方式&r", "・Blanche 送的。跟她聊聊，她会知道你需要什么。"]
 	quest.58B9A2EB37984899.title: "星光香水"
-	quest.58B9A2EB37984899.quest_desc: ["Blanche 送的。人和实体闻了都会平静。用不完。", "", "&a&l获取方式&r", "・Blanche 每天送你一份礼物。"]
+	quest.58B9A2EB37984899.quest_desc: ["Blanche 送的。人和实体闻了都会平静。用不完。", "", "&a&l获取方式&r", "・Blanche 送的。跟她聊聊，她会知道你需要什么。"]
 	quest.1DCC5F50D76F2DF0.title: "小 Blanche"
-	quest.1DCC5F50D76F2DF0.quest_desc: ["Blanche 亲手缝的娃娃。看著它就没那么怕了。", "", "&a&l获取方式&r", "・Blanche 每天送你一份礼物。"]
+	quest.1DCC5F50D76F2DF0.quest_desc: ["Blanche 亲手缝的娃娃。看著它就没那么怕了。", "", "&a&l获取方式&r", "・Blanche 送的。跟她聊聊，她会知道你需要什么。"]
 	quest.2DB095815DCE048C.title: "Blanche 的毯子"
-	quest.2DB095815DCE048C.quest_desc: ["很暖。", "", "&a&l获取方式&r", "・Blanche 每天送你一份礼物。"]
+	quest.2DB095815DCE048C.quest_desc: ["很暖。", "", "&a&l获取方式&r", "・Blanche 送的。跟她聊聊，她会知道你需要什么。"]
 	quest.1BD3C36B5C5D3B78.title: "Blanche 的便当"
-	quest.1BD3C36B5C5D3B78.quest_desc: ["还是温的。里面有一张纸条。", "", "&a&l获取方式&r", "・Blanche 每天送你一份礼物。"]
+	quest.1BD3C36B5C5D3B78.quest_desc: ["还是温的。里面有一张纸条。", "", "&a&l获取方式&r", "・Blanche 送的。跟她聊聊，她会知道你需要什么。"]
 	quest.1CBA14DA3F234127.title: "月光吊坠"
-	quest.1CBA14DA3F234127.quest_desc: ["在黑暗里发出柔和的光。", "", "&a&l获取方式&r", "・Blanche 每天送你一份礼物。"]
+	quest.1CBA14DA3F234127.quest_desc: ["在黑暗里发出柔和的光。", "", "&a&l获取方式&r", "・Blanche 送的。跟她聊聊，她会知道你需要什么。"]
 	quest.7FA0FFB45CC84D4A.title: "TCG 卡片"
 	quest.7FA0FFB45CC84D4A.quest_desc: ["后室 TCG 的单张卡片。", "", "&a&l获取方式&r", "・打开后室 TCG 卡包。"]
 	quest.0359B7633B5EAA0F.title: "迁跃浆果籽"

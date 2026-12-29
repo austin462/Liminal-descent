@@ -420,6 +420,7 @@ public class BackroomsEntity extends Monster {
 
     @Override
     protected void playStepSound(BlockPos pos, net.minecraft.world.level.block.state.BlockState state) {
+        if (def().n() == Blanche.N) return;      // Blanche 走路沒有聲音
         if (!def().fly() && !def().still()) super.playStepSound(pos, state);
     }
 

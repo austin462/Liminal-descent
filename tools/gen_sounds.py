@@ -263,12 +263,39 @@ def dread():
     write_ogg(hall(x, 2, 0.12, 0.8), "dread/switch", 0.6)
 
 
+def level906_harpsichord():
+    """遠處的大鍵琴：撥弦合成＋大廳殘響，自己寫的 a 小調小步舞曲。"""
+    beat, bars = 0.5, 24
+    chords = [(45, 60, 64, 69), (43, 59, 62, 67), (41, 57, 60, 65), (40, 56, 59, 64), (38, 57, 62, 65), (45, 60, 64, 69), (40, 56, 59, 62), (45, 57, 60, 64)]
+    tune = [76, 74, 72, 71, 72, 74, 72, 71, 69, 71, 68, 71, 74, 72, 71, 72, 76, 81, 80, 78, 80, 81, 76, 72]
+    x = np.zeros(int(SR * (beat * 3 * bars + 6)))
+
+    def pluck(m, at, amp, dur=2.2):
+        f = 440 * 2 ** ((m - 69) / 12); tt = t(dur); y = np.zeros_like(tt)
+        for k in range(1, 14):
+            if f * k < 9000: y += np.sin(np.pi * k * 0.13) / k ** 0.75 * np.sin(2 * np.pi * f * k * (1 + 0.00012 * k * k) * tt) * np.exp(-tt * (1.3 + 0.55 * k))
+        i = int((at + rng.uniform(0, 0.012)) * SR); y = y[:len(x) - i]; x[i:i + len(y)] += y * amp
+    for b in range(bars):
+        c, s = chords[b % 8], b * beat * 3
+        pluck(c[0], s, 0.9); pluck(c[1], s + beat, 0.45); pluck(c[2], s + beat * 1.5, 0.4); pluck(c[3], s + beat * 2, 0.45)
+        if b % 6 != 5:
+            n = tune[b % 24]; pluck(n, s, 0.8); pluck(n - 2 if b % 2 else n + 2, s + beat * 1.5, 0.5); pluck(tune[(b + 1) % 24], s + beat * 2.5, 0.4)
+    wet = np.zeros(len(x))                                              # 很大的木頭房間
+    for d, g in [(0.031, .5), (0.047, .45), (0.073, .4), (0.113, .36), (0.171, .3), (0.257, .25), (0.389, .2), (0.571, .15), (0.83, .1)]:
+        i = int(d * SR); wet[i:] += x[:-i] * g
+    write_ogg(lowpass(loopable(x * 0.35 + wet, 3), 0.28), "ambient/level_906", 0.7)
+
+
 if __name__ == "__main__":
     import sys
     os.makedirs(os.path.join(OUT, "entity"), exist_ok=True)
+    if "906" in sys.argv:
+        level906_harpsichord()
+        sys.exit()
     dread()
     if "dread" in sys.argv:
         sys.exit()
+    level906_harpsichord()
     level5_jazz()
     level20_wind()
     entity_breath()

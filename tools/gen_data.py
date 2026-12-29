@@ -468,9 +468,9 @@ for lvl, parent, icon in [("level_12", "level_11", "minecraft:verdant_froglight"
 
 # ---------- 音效 ----------
 # 環境音一律當背景，不能蓋過腳步聲。Level 0 的實際音量由 LobbyHum.java 控制。
-VOL = {"level_0": 0.3, "level_1": 0.08, "level_2": 0.1, "level_5": 0.1, "level_20": 0.12, "level_37": 0.2}
+VOL = {"level_0": 0.3, "level_1": 0.08, "level_2": 0.1, "level_5": 0.1, "level_20": 0.12, "level_906": 0.3, "level_37": 0.2}
 sounds = {f"ambient.{l}": {"sounds": [{"name": f"{NS}:ambient/{l}", "stream": True, "volume": VOL.get(l, 0.14)}]}
-          for l in ("level_0", "level_1", "level_2", "level_5", "level_20", "level_37")}
+          for l in ("level_0", "level_1", "level_2", "level_5", "level_20", "level_37", "level_906")}
 sounds["entity.breath"] = {"sounds": [{"name": f"{NS}:entity/breath", "volume": 0.4}], "subtitle": f"subtitles.{NS}.entity.breath"}
 sounds["noclip"] = {"sounds": [f"{NS}:noclip"], "subtitle": f"subtitles.{NS}.noclip"}
 sounds["light_buzz"] = {"sounds": [f"{NS}:light_buzz"], "subtitle": f"subtitles.{NS}.light_buzz"}
@@ -747,6 +747,7 @@ for k, d in {"moon": dim(False, 0.55, 18000, INDOOR_SKY),        # 24：黑色�
              "dusk": dim(True, 0.08, 13150, REAL_SKY),           # 39：永恆的黃昏
              "sunset": dim(True, 0.05, 12300, REAL_SKY),         # 48：晴朗的日落
              "moonsea": dim(True, 0.22, 18000, REAL_SKY),        # 59、73：永恆的滿月
+             "archive": dim_type(0.13),      # 906：燭光照不到的地方也還看得見輪廓
              "crescent": dim(True, 0.18, 90000, REAL_SKY),      # 97：永恆的彎月
              "cycle": dim(True, 0.0, None, REAL_SKY),            # 46：白天、夜晚、黎明
              "cycle_fog": dim(True, 0.0, None, REAL_SKY)}.items():
@@ -757,7 +758,8 @@ import levels_51_100  # noqa: E402
 import levels_101_200  # noqa: E402
 import levels_201_300  # noqa: E402
 import levels_301_400  # noqa: E402
-OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S)
+import levels_901_999  # noqa: E402
+OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_901_999.build(E, S)
 
 for lid, r in WIKI.items():
     n = r["n"]
@@ -783,7 +785,8 @@ for lid, r in WIKI.items():
         "has_precipitation": False, "temperature": 0.8, "downfall": 0.0,
         "effects": {"fog_color": fog, "sky_color": own.get("sky", fog) if own else 0x9CB8D8 if outdoor and not r["night"] else fog,
                     "water_color": (own or {}).get("water", 0x3F5A4A), "water_fog_color": 0x1A2A22, "grass_color": (own or {}).get("grass", 0x8AA860),
-                    "mood_sound": {"sound": "minecraft:ambient.cave", "tick_delay": 6000, "block_search_extent": 8, "offset": 2.0}},
+                    "mood_sound": {"sound": "minecraft:ambient.cave", "tick_delay": 6000, "block_search_extent": 8, "offset": 2.0},
+                    **({"ambient_sound": f"{NS}:ambient.{own['ambient']}"} if own and own.get("ambient") else {})},
         "spawners": {}, "spawn_costs": {}, "carvers": {}, "features": [],
     })
     exits = []
@@ -814,15 +817,21 @@ for lid, r in WIKI.items():
     else:
         PH_NAMES[lid] = (f"Level {n}", f"Level {n} —「{S2T(name)}」" if name else f"Level {n}", f"Level {n} —「{name}」" if name else f"Level {n}")
 
+_cards = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "level_cards.json"), encoding="utf-8"))
+with open(os.path.join(RES, "backrooms_safe.json"), "w", encoding="utf-8") as f:   # Blanche 只送客人到安全、而且做好的地方
+    json.dump({"safe": [f"level_{n}" for n in range(1, 1000) if (n <= 100 or n in OWN) and n not in (906, 6, 14) and _cards.get(str(n), {}).get("key") in ("0", "1", "habitable")],
+               "cold": [f"level_{n}" for n in OWN if OWN[n]["kind"] == "SNOW"]}, f)
+
 # 還沒做的層（401 以後）權重降到四分之一：前面的路大多通往做好的層，偶爾才會走進沒有人記錄過的地方
 for _f in os.listdir(os.path.join(RES, f"data/{NS}/backrooms_levels")):
     _p = f"data/{NS}/backrooms_levels/{_f}"
     _o = json.load(open(os.path.join(RES, _p), encoding="utf-8"))
     _num = lambda t: int(t.rsplit("_", 1)[1]) if t.rsplit("_", 1)[-1].isdigit() else 0
-    if _num(_f[:-5]) > 400 or not any(_num(e["to"]) > 400 for e in _o["exits"]) or all(_num(e["to"]) > 400 for e in _o["exits"]):
+    _done = lambda n: n <= 400 or n in OWN  # noqa: E731
+    if not _done(_num(_f[:-5])) or all(_done(_num(e["to"])) for e in _o["exits"]) or not any(_done(_num(e["to"])) for e in _o["exits"]):
         continue
     for e in _o["exits"]:
-        if _num(e["to"]) <= 400:
+        if _done(_num(e["to"])):
             e["weight"] = e.get("weight", 1) * 4
     w(_p, _o)
 

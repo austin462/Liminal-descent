@@ -3,8 +3,8 @@
   "temperature": 0.8,
   "downfall": 0.0,
   "effects": {
-    "fog_color": 4606030,
-    "sky_color": 4606030,
+    "fog_color": 2760212,
+    "sky_color": 2760212,
     "water_color": 4151882,
     "water_fog_color": 1714722,
     "grass_color": 9087072,
@@ -13,7 +13,8 @@
       "tick_delay": 6000,
       "block_search_extent": 8,
       "offset": 2.0
-    }
+    },
+    "ambient_sound": "backrooms:ambient.level_906"
   },
   "spawners": {},
   "spawn_costs": {},

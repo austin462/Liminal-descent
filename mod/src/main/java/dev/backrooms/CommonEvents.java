@@ -253,6 +253,9 @@ public final class CommonEvents {
                     (payload, ctx) -> dev.backrooms.client.LogScreen.show(payload));
             reg.playToClient(dev.backrooms.net.PagePayload.TYPE, dev.backrooms.net.PagePayload.STREAM_CODEC, (payload, ctx) -> dev.backrooms.client.PageScreen.show(payload));
             reg.playToClient(dev.backrooms.net.DeskPayload.TYPE, dev.backrooms.net.DeskPayload.STREAM_CODEC, (payload, ctx) -> dev.backrooms.client.DeskScreen.show(payload));
+            reg.playToClient(dev.backrooms.net.TalkPayload.TYPE, dev.backrooms.net.TalkPayload.STREAM_CODEC, (payload, ctx) -> dev.backrooms.client.TalkScreen.show(payload));
+            reg.playToServer(dev.backrooms.net.TalkPayload.Reply.TYPE, dev.backrooms.net.TalkPayload.Reply.STREAM_CODEC,
+                    (payload, ctx) -> ctx.enqueueWork(() -> { if (ctx.player() instanceof ServerPlayer sp) dev.backrooms.entity.Blanche.reply(sp, payload.option()); }));
             reg.playToClient(dev.backrooms.net.GazePayload.TYPE, dev.backrooms.net.GazePayload.STREAM_CODEC, (payload, ctx) -> ClientSanity.gaze(payload.state()));
             reg.playToServer(dev.backrooms.net.BuildPayload.TYPE, dev.backrooms.net.BuildPayload.STREAM_CODEC,
                     (payload, ctx) -> ctx.enqueueWork(() -> { if (ctx.player() instanceof ServerPlayer sp) dev.backrooms.story.Story.build(sp, payload.device()); }));

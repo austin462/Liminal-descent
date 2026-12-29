@@ -14,6 +14,7 @@ public final class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> AMBIENT_LEVEL_37 = reg("ambient.level_37");
     public static final DeferredHolder<SoundEvent, SoundEvent> AMBIENT_LEVEL_5 = reg("ambient.level_5");
     public static final DeferredHolder<SoundEvent, SoundEvent> AMBIENT_LEVEL_20 = reg("ambient.level_20");
+    public static final DeferredHolder<SoundEvent, SoundEvent> AMBIENT_LEVEL_906 = reg("ambient.level_906");
     public static final DeferredHolder<SoundEvent, SoundEvent> BREATH = reg("entity.breath");
     public static final DeferredHolder<SoundEvent, SoundEvent> NOCLIP = reg("noclip");
     public static final DeferredHolder<SoundEvent, SoundEvent> LIGHT_BUZZ = reg("light_buzz");

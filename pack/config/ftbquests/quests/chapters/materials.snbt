@@ -274,10 +274,32 @@
 			rewards: [ ]
 		}
 		{
+			id: "2FBB2C241AF0FCD5"
+			icon: { id: "backrooms:blanche_tea" }
+			shape: "circle"
+			x: 4.5d
+			y: 4.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4132A094414CDDB8", type: "item", item: { count: 1, id: "backrooms:blanche_tea" } }]
+			rewards: [ ]
+		}
+		{
+			id: "539F27E75B07AD46"
+			icon: { id: "backrooms:blanche_letter" }
+			shape: "circle"
+			x: 6.0d
+			y: 4.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "49E088BEA23F049A", type: "item", item: { count: 1, id: "backrooms:blanche_letter" } }]
+			rewards: [ ]
+		}
+		{
 			id: "58B9A2EB37984899"
 			icon: { id: "backrooms:blanche_perfume" }
 			shape: "circle"
-			x: 4.5d
+			x: 7.5d
 			y: 4.5d
 			invisible: true
 			disable_toast: true
@@ -288,7 +310,7 @@
 			id: "1DCC5F50D76F2DF0"
 			icon: { id: "backrooms:blanche_doll" }
 			shape: "circle"
-			x: 6.0d
+			x: 9.0d
 			y: 4.5d
 			invisible: true
 			disable_toast: true
@@ -299,8 +321,8 @@
 			id: "2DB095815DCE048C"
 			icon: { id: "backrooms:blanche_blanket" }
 			shape: "circle"
-			x: 7.5d
-			y: 4.5d
+			x: 0.0d
+			y: 6.0d
 			invisible: true
 			disable_toast: true
 			tasks: [{ id: "432BD9074870DC47", type: "item", item: { count: 1, id: "backrooms:blanche_blanket" } }]
@@ -310,8 +332,8 @@
 			id: "1BD3C36B5C5D3B78"
 			icon: { id: "backrooms:blanche_bento" }
 			shape: "circle"
-			x: 9.0d
-			y: 4.5d
+			x: 1.5d
+			y: 6.0d
 			invisible: true
 			disable_toast: true
 			tasks: [{ id: "2192D1BF56C58E9B", type: "item", item: { count: 1, id: "backrooms:blanche_bento" } }]
@@ -321,7 +343,7 @@
 			id: "1CBA14DA3F234127"
 			icon: { id: "backrooms:blanche_pendant" }
 			shape: "circle"
-			x: 0.0d
+			x: 3.0d
 			y: 6.0d
 			invisible: true
 			disable_toast: true
@@ -332,7 +354,7 @@
 			id: "7FA0FFB45CC84D4A"
 			icon: { id: "backrooms:tcg_card" }
 			shape: "circle"
-			x: 1.5d
+			x: 4.5d
 			y: 6.0d
 			invisible: true
 			disable_toast: true
@@ -343,7 +365,7 @@
 			id: "0359B7633B5EAA0F"
 			icon: { id: "backrooms:warpberry_seeds" }
 			shape: "circle"
-			x: 3.0d
+			x: 6.0d
 			y: 6.0d
 			invisible: true
 			disable_toast: true
@@ -354,7 +376,7 @@
 			id: "7A778CDEAFACDB37"
 			icon: { id: "backrooms:crimson_bark" }
 			shape: "circle"
-			x: 4.5d
+			x: 7.5d
 			y: 6.0d
 			invisible: true
 			disable_toast: true
@@ -365,7 +387,7 @@
 			id: "6EFCCC6BBC59CAA6"
 			icon: { id: "backrooms:boiled_bark" }
 			shape: "circle"
-			x: 6.0d
+			x: 9.0d
 			y: 6.0d
 			invisible: true
 			disable_toast: true
@@ -376,8 +398,8 @@
 			id: "2A8C0F9302E7593C"
 			icon: { id: "backrooms:dried_bark" }
 			shape: "circle"
-			x: 7.5d
-			y: 6.0d
+			x: 0.0d
+			y: 7.5d
 			invisible: true
 			disable_toast: true
 			tasks: [{ id: "16A9D40E28F2F419", type: "item", item: { count: 1, id: "backrooms:dried_bark" } }]
@@ -387,8 +409,8 @@
 			id: "4C8A3C8D222A72D7"
 			icon: { id: "backrooms:blue_slurry" }
 			shape: "circle"
-			x: 9.0d
-			y: 6.0d
+			x: 1.5d
+			y: 7.5d
 			invisible: true
 			disable_toast: true
 			tasks: [{ id: "4FD46FFE9A52153C", type: "item", item: { count: 1, id: "backrooms:blue_slurry" } }]
@@ -398,7 +420,7 @@
 			id: "588A27A8BC2B7CE8"
 			icon: { id: "backrooms:wretch_sludge" }
 			shape: "circle"
-			x: 0.0d
+			x: 3.0d
 			y: 7.5d
 			invisible: true
 			disable_toast: true
@@ -409,7 +431,7 @@
 			id: "2F9487CABFD4F7EC"
 			icon: { id: "backrooms:stealer_skin" }
 			shape: "circle"
-			x: 1.5d
+			x: 4.5d
 			y: 7.5d
 			invisible: true
 			disable_toast: true
@@ -420,7 +442,7 @@
 			id: "3917E4FD1A0F83C7"
 			icon: { id: "backrooms:deer_blood" }
 			shape: "circle"
-			x: 3.0d
+			x: 6.0d
 			y: 7.5d
 			invisible: true
 			disable_toast: true
@@ -431,7 +453,7 @@
 			id: "0703282E12BC737F"
 			icon: { id: "backrooms:seer_husk" }
 			shape: "circle"
-			x: 4.5d
+			x: 7.5d
 			y: 7.5d
 			invisible: true
 			disable_toast: true
@@ -442,7 +464,7 @@
 			id: "7A8906FF100E27DB"
 			icon: { id: "backrooms:power_outlet" }
 			shape: "circle"
-			x: 6.0d
+			x: 9.0d
 			y: 7.5d
 			invisible: true
 			disable_toast: true
@@ -453,8 +475,8 @@
 			id: "398D7617A4F3136E"
 			icon: { id: "backrooms:cartridge" }
 			shape: "circle"
-			x: 7.5d
-			y: 7.5d
+			x: 0.0d
+			y: 9.0d
 			invisible: true
 			disable_toast: true
 			tasks: [{ id: "20F8033091C22373", type: "item", item: { count: 1, id: "backrooms:cartridge" } }]
@@ -464,8 +486,8 @@
 			id: "58972EE824708784"
 			icon: { id: "backrooms:silent_boots" }
 			shape: "circle"
-			x: 9.0d
-			y: 7.5d
+			x: 1.5d
+			y: 9.0d
 			invisible: true
 			disable_toast: true
 			tasks: [{ id: "60EAAFBC17BE38C9", type: "item", item: { count: 1, id: "backrooms:silent_boots" } }]

@@ -856,8 +856,14 @@ b = human(0xC89868, 0x1C2A54, 0x1C2A54, 0x0E0E12, eyes="none", mouth="none", hat
 reg(135, b.paint(lambda P_: [P_.px("head", 0, "front", x, y, 0x2A1408) for x, y in ((1, 3), (2, 3), (4, 3), (5, 3), (2, 6), (3, 6), (4, 6), (3, 4), (3, 5))]).paint(stripe("leg_r", 0, ("west",), 0xE0B030, 3)).paint(stripe("leg_l", 0, ("east",), 0xE0B030, 3)))
 b = human(0xE0D0C0, 0x24242C, 0x24242C, 0x0A0A0C, eyes="closed", mouth="smile", hat="top", coat="long", collar=0xF0ECE4, tie=0xA02030, leg=15, torso=13, arm=14, hair="short", hairc=0x1A1614, holdl=[(-2.5, -5, -5, 2, 6, 5, 0x8A4A1C, "wood"), (-2.5, -4, -1, 2, 4, 5, 0x8A4A1C, "wood"), (-2, -3, 3, 1, 1, 9, 0x1A1210, "wood")], hold=[(-0.5, -1, -13, 1, 1, 15, 0xC8A068, "wood")])   # 137 音樂家：細條紋西裝、高帽、小提琴
 reg(137, b.paint(stripe("body", 0, S4, 0x5A5A68, 2)).paint(stripe("leg_r", 0, S4, 0x5A5A68, 2)).paint(stripe("leg_l", 0, S4, 0x5A5A68, 2)))
-b = human(0xF0E4DC, 0xF4F0EA, 0xF0E4DC, 0xF4F0EA, hair="long", hairc=0xE8D080, eyec=0x4878A8, mouth="smile", mc=0xC87878, coat="dress", coatc=0xF4F0EA, thin=True, belt=0xE0D8C8)   # 140 Blanche：金長髮、白裙、藍寶石墜子
-b.add("body", (-0.5, -10.5, -2.2, 1, 2, 1, 0x2050E0, "glow"))
+b = human(0xF6E2D6, 0xC8DCE8, 0xF6E2D6, 0xF4F0EA, hair="long", hairc=0xF0D890, eyec=0x3A8ACC, mouth="none", coat="dress", coatc=0xC8DCE8, thin=True, width=7, belt=0xF6F6FA, leg=11, torso=10, arm=10, tilt=0.03)   # 140 Blanche：照她辦公室的肖像。淡藍禮服、白荷葉邊、藍花髮飾、藍寶石墜子
+b.add("body", (-4.4, -10.3, -2.1, 8.8, 2, 4.2, 0xF6F6FA, "cloth"), (-0.5, -8.6, -2.5, 1, 1.6, 1, 0x1E50E0, "glow"), (-1.5, -9.4, -2.3, 3, 0.8, 1, 0xD8DCE8, "metal"))      # 露肩的白領口、銀鍊、藍寶石
+b.add("skirt", (-5.6, 7.4, -3.7, 11.2, 1.2, 7.4, 0xF6F6FA, "cloth"), (-4.9, 4.4, -3.0, 9.8, 0.8, 6.0, 0xF6F6FA, "cloth"))                     # 裙襬兩層白邊
+b.add("head", (2.6, -7.6, -4.4, 2.2, 2.2, 1.2, 0x5AA8E0, "cloth"), (3.3, -8.2, -4.2, 1, 3.4, 0.8, 0x8AC8F0, "cloth"), (2.0, -7.0, -4.2, 3.4, 1, 0.8, 0x8AC8F0, "cloth"), (3.2, -7.0, -4.9, 1, 1, 0.8, 0xF0D860, "smooth"))   # 藍花
+b.a("lock_r", (-3.6, -2.4, -2.2), [(-0.9, 0, -0.9, 1.8, 7, 1.8, 0xF0D890, "hair"), (-0.6, 7, -0.6, 1.2, 2, 1.2, 0xE0C878, "hair")], "hair", (-0.12, 0, 0.10), parent="head", i=1).a("lock_l", (3.6, -2.4, -2.2), [(-0.9, 0, -0.9, 1.8, 7, 1.8, 0xF0D890, "hair"), (-0.6, 7, -0.6, 1.2, 2, 1.2, 0xE0C878, "hair")], "hair", (-0.12, 0, -0.10), parent="head", i=2)      # 垂在胸前的兩縷
+b.a("mane", (0, -1, 3.2), [(-4, 0, -0.5, 8, 9, 1.6, 0xF0D890, "hair"), (-3.4, 9, -0.3, 6.8, 4, 1.2, 0xE0C878, "hair"), (-2.4, 13, -0.1, 4.8, 2, 0.8, 0xD4B868, "hair")], "hair", (0.10, 0, 0), parent="head", i=0)      # 及腰的長髮
+b.paint(px("head", 0, "front", [(3, 6)], 0xC87A78)).paint(px("head", 0, "front", [(1, 5), (5, 5)], 0xEFC0B4))      # 小小的嘴、淡淡的腮紅
+b.add("fore_r", (-1.6, 3.2, -1.7, 3.2, 1.4, 3.4, 0xF6F6FA, "cloth")); b.add("fore_l", (-1.6, 3.2, -1.7, 3.2, 1.4, 3.4, 0xF6F6FA, "cloth"))
 reg(140, b)
 b = human(0xD02020, 0x2860C8, 0x3A4A6A, 0x2A2A20, eyes="none", mouth="none", coat="long", coatc=0x2860C8, hat="hood", hatc=0x2860C8, button=0xF0D040, glove=0x1A1A1A)   # 144 偽皈依者：藍雨衣配紅面具是最兇的
 reg(144, b.paint(lambda P_: [P_.px("head", 0, "front", x, y, 0x100404) for x, y in ((1, 3), (2, 3), (4, 3), (5, 3), (1, 6), (2, 5), (3, 5), (4, 5), (5, 6))]).paint(px("fore_r", 1, "front", [(0, 1), (1, 2), (2, 0)], 0xFF3030, True)))

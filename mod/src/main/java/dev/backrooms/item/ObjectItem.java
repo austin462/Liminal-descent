@@ -62,13 +62,14 @@ public class ObjectItem extends Item implements Equipable {
             case "object_71" -> lines.add(Component.translatable("backrooms.o.rounds", t.contains("rounds") ? t.getInt("rounds") : 10).withStyle(ChatFormatting.AQUA));
             case "tcg_card" -> { if (t.contains("name")) lines.add(Component.translatable(t.getString("name")).append(" · ").append(Component.translatable("backrooms.o.tcg.rarity." + t.getInt("r")))
                     .withStyle(new ChatFormatting[]{ChatFormatting.WHITE, ChatFormatting.AQUA, ChatFormatting.LIGHT_PURPLE, ChatFormatting.GOLD}[Math.clamp(t.getInt("r"), 0, 3)])); }
+            case "object_96" -> { if (t.getBoolean("lent")) lines.add(Component.translatable("backrooms.o.blanche.lent").withStyle(ChatFormatting.BLUE)); }
             default -> { }
         }
         if (t.getBoolean("hot")) lines.add(Component.translatable("backrooms.o.hot").withStyle(ChatFormatting.RED));
         if (t.getBoolean("frozen")) lines.add(Component.translatable("backrooms.o.frozen").withStyle(ChatFormatting.AQUA));
         if (def.id().equals("object_30") && !t.getBoolean("melted")) lines.add(Component.translatable("backrooms.o.marsh.how").withStyle(ChatFormatting.YELLOW));
         if (t.getBoolean("melted")) lines.add(Component.translatable("backrooms.o.melted").withStyle(ChatFormatting.GOLD));
-        if (def.n() > 0) lines.add(Component.translatable("backrooms.o.see_book").withStyle(ChatFormatting.DARK_GRAY));
+        if (def.n() > 0 && def.n() != 96) lines.add(Component.translatable("backrooms.o.see_book").withStyle(ChatFormatting.DARK_GRAY));
     }
 
     // ---------- 穿戴 ----------

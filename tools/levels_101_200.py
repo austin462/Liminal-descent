@@ -158,7 +158,7 @@ def build(E, S):
     L[152] = dict(kind="DARK", fog=0x000002, far=22, drain=0.18, exits=[
         unknown, S("sit:minecraft.black_concrete:240", "anywhere", "（Wiki 沒寫）在終端機前坐著等一封回信", "(Not on the wiki) Sit at the terminal and wait for an answer")])
     L[153] = dict(kind="LIBRARY", dtype="cycle", fog=0xD8CCB4, far=130, sky=0x9CB8CC, drain=0, exits=[
-        S("near:blanche_book:4", "anywhere", "找到布蘭奇簽名的那本書，用食指從左到右劃過簽名", "Find the book Blanche signed and trace the signature from left to right")])
+        S("near:blanche_book:4", "level_906", "找到布蘭奇簽名的那本書，用食指從左到右劃過簽名", "Find the book Blanche signed and trace the signature from left to right")])
     L[154] = dict(kind="LIMINAL", dtype="lit", fog=0x060408, far=75, drain=0.12, exits=[
         S("touch:hung_flag", "level_1", "走過光束房間，碰到並取下正中央的掛旗", "Cross the laser room and take down the flag in the middle")])
     L[155] = dict(kind="LIMINAL", dtype="blank", fog=0xF2F4F6, far=250, drain=0, exits=[

@@ -119,3 +119,6 @@ BLOCKS_300 = [
     ("pyramid_stone", "cube", 0, "Pyramid Panel", "金字塔板", "金字塔板", Q("grid8", (34, 36, 44), (22, 24, 30))), ("pyramid_edge", "cube", 7, "Pyramid Edge", "金字塔稜線", "金字塔棱线", Q("core", (60, 70, 110), (150, 190, 255))), ("light_beam", "wade", 15, "Light Beam", "光柱", "光柱", P(220, 236, 255, k=2)),
     ("brain_terminal", "cube", 9, "Terminal with Your File", "有你檔案的電腦", "有你档案的电脑", None), ("grass_window", "cube", 0, "Grass Through the Ashes", "灰燼裡的草地", "灰烬里的草地", Q("speck", (84, 150, 58), (116, 182, 78))),
 ]
+
+from blocks_400 import BLOCKS_400  # noqa: E402
+BLOCKS_300 += BLOCKS_400

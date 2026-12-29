@@ -811,6 +811,7 @@ public final class Traits {
     static float hurt(BackroomsEntity e, DamageSource src, float amount) {
         Entity by = src.getEntity();
         if (src.is(net.minecraft.tags.DamageTypeTags.BYPASSES_INVULNERABILITY)) return amount;
+        if (e.def().n() == Blanche.N) return Blanche.hurt(e, src) > 0 ? amount : -1;
         if (e.getLook().equals("under")) return -1;
         if (e.has("armor")) amount *= (float) e.num("armor", 0.3);
         if (amount <= 0) { if (by instanceof Player p) bar(p, "armor"); return -1; }

@@ -3799,7 +3799,7 @@
 	task.7FD4BEDB2B37BA83.title: "Reach Level 905"
 	quest.27D5DB8C1653874F.title: "Level 906"
 	quest.27D5DB8C1653874F.quest_subtitle: "M.E.G. level file"
-	quest.27D5DB8C1653874F.quest_desc: ["{image:backrooms:textures/card/dbb6593afd08.png width:210 height:28 align:center}", "", "&#3877E0◆&r &l安全又可靠&r", "&#3877E0◆&r &l与危险绝缘&r", "&#3877E0◆&r &l很高兴见到你&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.27D5DB8C1653874F.quest_desc: ["{image:backrooms:textures/card/dbb6593afd08.png width:210 height:28 align:center}", "", "&#3877E0◆&r &l安全又可靠&r", "&#3877E0◆&r &l与危险绝缘&r", "&#3877E0◆&r &l很高兴见到你&r", "", "The Cygnus Archive, Blanche's endless library. &bOnly her signature brings you here.&r Have tea, talk, tell your story, and mind your manners.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.045DAA2915FAA2A6.title: "Reach Level 906"
 	quest.51624B5D17280753.title: "Level 907 (unrecorded)"
 	quest.51624B5D17280753.quest_subtitle: "M.E.G. level file"
@@ -4456,9 +4456,9 @@
 	quest.585B5B9A207493EF.title: "Object 95: Apotheosis of Time"
 	quest.585B5B9A207493EF.quest_desc: ["&6&lWhat it does&r", "Use it to read the countdown. At zero, what you remember is rewritten. Looking at it fills you with dread.", "", "&a&lWhere it comes from&r", "Locked away at Base Beta. Rumoured on Levels 512 and 87."]
 	quest.585B5B9A207493EF.quest_subtitle: "The back of the pocket watch is counting down. At zero, everyone's memory changes."
-	quest.0263B1CE4F5983CD.title: "Object 96: Blanche's Gifts"
-	quest.0263B1CE4F5983CD.quest_desc: ["&6&lWhat it does&r", "Use it to go to Level 906, Blanche's library. Meet Blanche (Entity 140) and she gives you one gift a day: a moonlight pendant, starlight perfume, a doll, a blanket or a bento.", "", "&a&lWhere it comes from&r", "On tables on Level 5 and in library levels. The other gifts come only from Blanche herself."]
-	quest.0263B1CE4F5983CD.quest_subtitle: "A signed book. Run your finger across the signature, left to right."
+	quest.0263B1CE4F5983CD.title: "Object 96: Blanche's Book"
+	quest.0263B1CE4F5983CD.quest_desc: ["&6&lWhat it does&r", "Use it to trace the signature from left to right. The world fades to white and you wake in Blanche's office on Level 906. Anyone close to you comes along. Sneak and use it with paper or a book in the other hand to send her a letter. These are books she lost, and you can give them back to her.", "", "&a&lWhere it comes from&r", "Near bookshelves on many levels and on tables on Level 5. There is one in the bookshop on Level 153. Polite guests are lent one when they leave."]
+	quest.0263B1CE4F5983CD.quest_subtitle: "Ornate old leather that never gathers dust. She signed the first page."
 	quest.4BE82D9A87EC78C9.title: "Object 97: The Everything Machine"
 	quest.4BE82D9A87EC78C9.quest_desc: ["&6&lWhat it does&r", "Turns an item into something of a similar nature: metal to metal, gem to gem, food to food. After six uses in a day it sleeps for a week.", "", "&a&lWhere it comes from&r", "Level 522, under M.E.G. control."]
 	quest.4BE82D9A87EC78C9.quest_subtitle: "A fixture; it cannot be taken."
@@ -4535,16 +4535,20 @@
 	quest.5CD01BBDAE980E79.quest_desc: ["Cold and cheering.", "", "&a&lWhere it comes from&r", "- Crafted; see JEI."]
 	quest.2FEC4318C224EE52.title: "Fried Spider"
 	quest.2FEC4318C224EE52.quest_desc: ["Crisp. Tastes like potato chips.", "", "&a&lWhere it comes from&r", "- Crafted; see JEI.", "- Heated in a furnace or on a campfire."]
+	quest.2FBB2C241AF0FCD5.title: "Tea Poured by Blanche"
+	quest.2FBB2C241AF0FCD5.quest_desc: ["A tiny swan is painted on the cup.", "", "&a&lWhere it comes from&r", "- From Blanche. Talk to her; she knows what you need."]
+	quest.539F27E75B07AD46.title: "A Letter from Blanche"
+	quest.539F27E75B07AD46.quest_desc: ["Blue sealing wax and a scent of lavender. Use to open.", "", "&a&lWhere it comes from&r", "- From Blanche. Talk to her; she knows what you need."]
 	quest.58B9A2EB37984899.title: "Starlight Perfume"
-	quest.58B9A2EB37984899.quest_desc: ["From Blanche. It calms people and entities alike, and never runs out.", "", "&a&lWhere it comes from&r", "- One of Blanche's daily gifts."]
+	quest.58B9A2EB37984899.quest_desc: ["From Blanche. It calms people and entities alike, and never runs out.", "", "&a&lWhere it comes from&r", "- From Blanche. Talk to her; she knows what you need."]
 	quest.1DCC5F50D76F2DF0.title: "Little Blanche"
-	quest.1DCC5F50D76F2DF0.quest_desc: ["A doll Blanche sewed herself. You feel less afraid.", "", "&a&lWhere it comes from&r", "- One of Blanche's daily gifts."]
+	quest.1DCC5F50D76F2DF0.quest_desc: ["A doll Blanche sewed herself. You feel less afraid.", "", "&a&lWhere it comes from&r", "- From Blanche. Talk to her; she knows what you need."]
 	quest.2DB095815DCE048C.title: "Blanche's Blanket"
-	quest.2DB095815DCE048C.quest_desc: ["Warm.", "", "&a&lWhere it comes from&r", "- One of Blanche's daily gifts."]
+	quest.2DB095815DCE048C.quest_desc: ["Warm.", "", "&a&lWhere it comes from&r", "- From Blanche. Talk to her; she knows what you need."]
 	quest.1BD3C36B5C5D3B78.title: "Blanche's Bento"
-	quest.1BD3C36B5C5D3B78.quest_desc: ["Still warm. There is a note inside.", "", "&a&lWhere it comes from&r", "- One of Blanche's daily gifts."]
+	quest.1BD3C36B5C5D3B78.quest_desc: ["Still warm. There is a note inside.", "", "&a&lWhere it comes from&r", "- From Blanche. Talk to her; she knows what you need."]
 	quest.1CBA14DA3F234127.title: "Moonlight Pendant"
-	quest.1CBA14DA3F234127.quest_desc: ["It glows softly in the dark.", "", "&a&lWhere it comes from&r", "- One of Blanche's daily gifts."]
+	quest.1CBA14DA3F234127.quest_desc: ["It glows softly in the dark.", "", "&a&lWhere it comes from&r", "- From Blanche. Talk to her; she knows what you need."]
 	quest.7FA0FFB45CC84D4A.title: "TCG Card"
 	quest.7FA0FFB45CC84D4A.quest_desc: ["A single Backrooms trading card.", "", "&a&lWhere it comes from&r", "- Open a Backrooms TCG pack."]
 	quest.0359B7633B5EAA0F.title: "Warp Berry Seeds"

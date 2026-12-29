@@ -4,7 +4,7 @@
   "exits": [
     {
       "how": "special",
-      "to": "backrooms:anywhere",
+      "to": "backrooms:level_906",
       "desc": "找到布蘭奇簽名的那本書，用食指從左到右劃過簽名",
       "trigger": "near:blanche_book:4"
     }

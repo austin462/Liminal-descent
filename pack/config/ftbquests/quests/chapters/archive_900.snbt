@@ -78,7 +78,7 @@
 		}
 		{
 			id: "27D5DB8C1653874F"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:archive_shelf_0" }
 			shape: "circle"
 			x: 9.0d
 			y: 0.0d

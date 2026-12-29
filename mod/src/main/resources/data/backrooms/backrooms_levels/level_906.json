@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_906",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "客氣地請 Blanche 送你離開。她會為你開一扇門，地方由你選——只要那裡是安全的",
+      "trigger": "ask:e_140"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "對她無禮：先是警告，再是責備，最後被看不見的力量按住，送回你來的地方",
+      "trigger": "rude:e_140"
+    }
+  ]
 }

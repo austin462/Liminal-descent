@@ -185,3 +185,5 @@ def draw(T, base, rng, block_dir):
     a = base((60, 62, 68), 3, 3390); a[2:11, 2:14] = (8, 20, 14)
     for y in range(3, 10, 2): a[y, 3:3 + int(r.integers(4, 10))] = (90, 255, 150)
     a[13, 3:13] = (30, 30, 34); T("brain_terminal", a)
+    import textures_400
+    textures_400.draw(T, base, rng)
