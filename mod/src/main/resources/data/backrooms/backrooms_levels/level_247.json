@@ -33,7 +33,8 @@
       "how": "special",
       "to": "backrooms:level_797",
       "desc": "鑽進樹洞",
-      "trigger": "touch:tree_hollow"
+      "trigger": "touch:tree_hollow",
+      "weight": 4
     }
   ]
 }

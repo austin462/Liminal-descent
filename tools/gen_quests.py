@@ -438,7 +438,8 @@ MORE_LEVELS.update(_THREE)
 from quest_lines_401_500 import LINES as _FOUR  # noqa: E402
 from quest_lines_501_600 import LINES as _FIVE  # noqa: E402
 from quest_lines_601_700 import LINES as _SIX  # noqa: E402
-MORE_LEVELS.update(_FOUR); MORE_LEVELS.update(_FIVE); MORE_LEVELS.update(_SIX)
+from quest_lines_701_800 import LINES as _SEVEN  # noqa: E402
+MORE_LEVELS.update(_FOUR); MORE_LEVELS.update(_FIVE); MORE_LEVELS.update(_SIX); MORE_LEVELS.update(_SEVEN)
 from quest_lines_901_999 import LINES as _NINE  # noqa: E402
 MORE_LEVELS.update(_NINE)
 

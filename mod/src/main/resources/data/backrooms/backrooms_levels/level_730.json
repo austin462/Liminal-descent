@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_730",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "走到心裡的傷好了為止",
+      "trigger": "time:540-300"
+    }
+  ]
 }

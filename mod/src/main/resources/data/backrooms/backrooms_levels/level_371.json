@@ -6,22 +6,19 @@
       "how": "special",
       "to": "backrooms:level_96",
       "desc": "牆腳的通風口",
-      "trigger": "touch:skirting_vent",
-      "weight": 4
+      "trigger": "touch:skirting_vent"
     },
     {
       "how": "special",
       "to": "backrooms:level_280",
       "desc": "往上一層的樓梯",
-      "trigger": "on:upper_step",
-      "weight": 4
+      "trigger": "on:upper_step"
     },
     {
       "how": "special",
       "to": "backrooms:level_149",
       "desc": "走過鐵橋，踏上大洞中央的草島",
-      "trigger": "on:sky_grass",
-      "weight": 4
+      "trigger": "on:sky_grass"
     },
     {
       "how": "special",
@@ -33,8 +30,7 @@
       "how": "special",
       "to": "backrooms:level_371",
       "desc": "掉進地板的洞：穿過天空，又掉回來",
-      "trigger": "fall",
-      "weight": 4
+      "trigger": "fall"
     }
   ]
 }

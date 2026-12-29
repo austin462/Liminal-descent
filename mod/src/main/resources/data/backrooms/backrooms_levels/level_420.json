@@ -6,8 +6,7 @@
       "how": "door",
       "to": "backrooms:level_9",
       "desc": "紅木小屋的門",
-      "style": "dark_wood",
-      "weight": 4
+      "style": "dark_wood"
     },
     {
       "how": "special",
@@ -20,15 +19,13 @@
       "how": "special",
       "to": "backrooms:level_75",
       "desc": "山裡冰洞深處，金屬會流動的地方",
-      "trigger": "in:gallium_cave",
-      "weight": 4
+      "trigger": "in:gallium_cave"
     },
     {
       "how": "special",
       "to": "backrooms:level_515",
       "desc": "從山頂跳下去",
-      "trigger": "leap",
-      "weight": 4
+      "trigger": "leap"
     }
   ]
 }

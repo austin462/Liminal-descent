@@ -191,3 +191,5 @@ def draw(T, base, rng, block_dir):
     textures_500.draw(T, base, rng)
     import textures_600
     textures_600.draw(T, base, rng)
+    import textures_700
+    textures_700.draw(T, base, rng)

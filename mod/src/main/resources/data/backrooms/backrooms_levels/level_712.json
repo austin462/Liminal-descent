@@ -1,5 +1,25 @@
 {
   "dimension": "backrooms:level_712",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "山頂向日葵田裡的那扇門",
+      "style": "wooden",
+      "weight": 4
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_9",
+      "desc": "一直靠在枯樹旁邊",
+      "trigger": "near:minecraft.oak_log:90"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "向鸚鵡大聲讚美 Jerry",
+      "trigger": "say:讚美Jerry|讚美jerry|赞美Jerry|praise jerry|Praise Jerry"
+    }
+  ]
 }

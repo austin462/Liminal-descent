@@ -1,18 +1,20 @@
 {
   "dimension": "backrooms:level_735",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_8",
-      "desc": "在不稳定区域内的某些岛屿下方存在一个开口，进入此类开口通常能够抵达Level …",
-      "weight": 6
+      "desc": "有些島的水面下有開口，游進去，走到碎石洞的最底",
+      "weight": 6,
+      "trigger": "in:cave_mouth"
     },
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_60",
-      "desc": "在不稳定区域内的某些岛屿下方存在一个开口，进入此类开口通常能够抵达Level …",
-      "weight": 6
+      "desc": "有些島的水面下有開口",
+      "weight": 3,
+      "trigger": "in:cave_mouth"
     }
   ]
 }

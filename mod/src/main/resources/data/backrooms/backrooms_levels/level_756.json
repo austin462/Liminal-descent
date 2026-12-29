@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_756",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "躺在草地上睡一覺",
+      "trigger": "late:minecraft.grass_block:240"
+    }
+  ]
 }

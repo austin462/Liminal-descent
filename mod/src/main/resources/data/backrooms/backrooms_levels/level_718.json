@@ -1,18 +1,40 @@
 {
   "dimension": "backrooms:level_718",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_719",
-      "desc": "Level 718有三个已知的出口，一是进入离 Entity 440 约 1k…",
-      "weight": 3
+      "desc": "一直靠近發光的歷史學家",
+      "weight": 3,
+      "trigger": "near:historian_light:12"
     },
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_717",
-      "desc": "二是穿过进入层级的白雾回到 Level 717",
-      "weight": 3
+      "desc": "平原上那團白霧",
+      "weight": 3,
+      "trigger": "in:fog_wall"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_717",
+      "desc": "待太久，藍天會把你換到別的地方",
+      "trigger": "time:900-300"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_4",
+      "desc": "待太久",
+      "trigger": "time:900-300",
+      "weight": 4
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_0",
+      "desc": "待太久",
+      "trigger": "time:900-300",
+      "weight": 4
     }
   ]
 }

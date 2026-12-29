@@ -1,5 +1,34 @@
 {
   "dimension": "backrooms:level_770",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:level_771",
+      "desc": "錫拉山頂的水晶：碰它，選一座天堂",
+      "weight": 6,
+      "trigger": "touch:scylla_crystal"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_414",
+      "desc": "錫拉山頂的水晶",
+      "weight": 2,
+      "trigger": "touch:scylla_crystal"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_369",
+      "desc": "錫拉山頂的水晶",
+      "weight": 2,
+      "trigger": "touch:scylla_crystal"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_303",
+      "desc": "錫拉山頂的水晶",
+      "weight": 2,
+      "trigger": "touch:scylla_crystal"
+    }
+  ]
 }

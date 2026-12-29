@@ -6,29 +6,25 @@
       "how": "door",
       "to": "backrooms:level_11",
       "desc": "雙魚站的樓梯",
-      "style": "stairwell",
-      "weight": 4
+      "style": "stairwell"
     },
     {
       "how": "special",
       "to": "backrooms:level_2",
       "desc": "走進地鐵隧道的深處",
-      "trigger": "walk:minecraft.sculk:1",
-      "weight": 4
+      "trigger": "walk:minecraft.sculk:1"
     },
     {
       "how": "special",
       "to": "backrooms:level_59",
       "desc": "走進地鐵隧道的深處",
-      "trigger": "walk:minecraft.sculk:1",
-      "weight": 4
+      "trigger": "walk:minecraft.sculk:1"
     },
     {
       "how": "special",
       "to": "backrooms:level_317",
       "desc": "在洗手間的鏡子上畫一個鑽石",
-      "trigger": "touch:washroom_mirror",
-      "weight": 4
+      "trigger": "touch:washroom_mirror"
     },
     {
       "how": "special",

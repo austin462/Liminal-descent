@@ -1,12 +1,20 @@
 {
   "dimension": "backrooms:level_707",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "等到音樂停下來",
+      "weight": 3,
+      "trigger": "time:420-240"
+    },
+    {
+      "how": "special",
       "to": "backrooms:level_11",
-      "desc": "在本层级中陷入睡眠、昏迷或因失温等死亡（自杀除外）——如在衣物不足的情况下切入…",
-      "weight": 3
+      "desc": "在屋簷下睡著",
+      "weight": 2,
+      "trigger": "near:reading_shelf:60"
     }
   ]
 }

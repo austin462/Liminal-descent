@@ -19,7 +19,7 @@
       "how": "special",
       "to": "backrooms:anywhere",
       "desc": "在沙灘上睡著",
-      "weight": 2.0,
+      "weight": 0.5,
       "trigger": "late:periwinkle_sand:300"
     }
   ]

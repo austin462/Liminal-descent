@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_755",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "一扇你自己想像出來、慢慢變成實體的門",
+      "style": "white"
+    }
+  ]
 }

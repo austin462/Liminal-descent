@@ -34,7 +34,8 @@
       "how": "door",
       "to": "backrooms:level_729",
       "desc": "白色的門",
-      "style": "white"
+      "style": "white",
+      "weight": 4
     },
     {
       "how": "door",

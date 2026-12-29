@@ -1,5 +1,20 @@
 {
   "dimension": "backrooms:level_710",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "環戒看夠了你的選擇，就會放你走",
+      "weight": 3,
+      "trigger": "time:480-300"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "朝聖者之路石門上的雕刻，用手碰它",
+      "weight": 2,
+      "trigger": "touch:pilgrim_carving"
+    }
+  ]
 }

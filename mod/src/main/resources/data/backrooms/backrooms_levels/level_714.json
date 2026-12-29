@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_714",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "長廊盡頭「直播中」燈牌底下的門",
+      "style": "metal"
+    }
+  ]
 }

@@ -6,8 +6,7 @@
       "how": "door",
       "to": "backrooms:level_566",
       "desc": "圓形車庫裡，沒有停車、發著白光的車位",
-      "style": "white",
-      "weight": 4
+      "style": "white"
     },
     {
       "how": "door",
@@ -19,36 +18,31 @@
       "how": "door",
       "to": "backrooms:level_153",
       "desc": "走廊上掛著 QR 碼的藍門",
-      "style": "blue",
-      "weight": 4
+      "style": "blue"
     },
     {
       "how": "door",
       "to": "backrooms:level_284",
       "desc": "走廊上掛著 QR 碼的藍門",
-      "style": "blue",
-      "weight": 4
+      "style": "blue"
     },
     {
       "how": "door",
       "to": "backrooms:level_699",
       "desc": "走廊上掛著 QR 碼的藍門",
-      "style": "blue",
-      "weight": 4
+      "style": "blue"
     },
     {
       "how": "door",
       "to": "backrooms:level_374",
       "desc": "走廊上掛著 QR 碼的普通木門",
-      "style": "wooden",
-      "weight": 4
+      "style": "wooden"
     },
     {
       "how": "door",
       "to": "backrooms:level_402",
       "desc": "走廊上掛著 QR 碼的普通木門",
-      "style": "wooden",
-      "weight": 4
+      "style": "wooden"
     }
   ]
 }

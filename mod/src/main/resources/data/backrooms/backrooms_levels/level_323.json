@@ -6,15 +6,13 @@
       "how": "special",
       "to": "backrooms:level_48",
       "desc": "往外海一直航行",
-      "trigger": "far:480",
-      "weight": 4
+      "trigger": "far:480"
     },
     {
       "how": "special",
       "to": "backrooms:level_422",
       "desc": "往外海一直航行",
-      "trigger": "far:480",
-      "weight": 4
+      "trigger": "far:480"
     },
     {
       "how": "special",

@@ -125,7 +125,8 @@
       "how": "special",
       "to": "backrooms:level_790",
       "desc": "還亮著的街機（右鍵玩）",
-      "trigger": "use:arcade_red,arcade_blue,arcade_yellow"
+      "trigger": "use:arcade_red,arcade_blue,arcade_yellow",
+      "weight": 4
     },
     {
       "how": "special",

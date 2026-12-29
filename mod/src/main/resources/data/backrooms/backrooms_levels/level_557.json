@@ -6,14 +6,14 @@
       "how": "special",
       "to": "backrooms:level_195",
       "desc": "摸到世界的邊緣：一面會反光的玻璃",
-      "weight": 8,
+      "weight": 2,
       "trigger": "touch:globe_glass"
     },
     {
       "how": "special",
       "to": "backrooms:level_365",
       "desc": "摸到世界的邊緣",
-      "weight": 8,
+      "weight": 2,
       "trigger": "touch:globe_glass"
     },
     {

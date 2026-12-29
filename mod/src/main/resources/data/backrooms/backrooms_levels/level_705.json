@@ -1,59 +1,61 @@
 {
   "dimension": "backrooms:level_705",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
-      "to": "backrooms:level_605",
-      "desc": "它通向Level 605",
-      "weight": 3
-    },
-    {
-      "how": "noclip",
-      "to": "backrooms:level_901",
-      "desc": "切入大桥会抵达Level 901",
-      "weight": 3
-    },
-    {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_369",
-      "desc": "其中不时出现的藤蔓隧道通往Level 369或Level 414",
-      "weight": 3
+      "desc": "西邊未開發區的藤蔓隧道，走到最裡面",
+      "weight": 12,
+      "trigger": "in:glow_vine_hole"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_414",
-      "desc": "其中不时出现的藤蔓隧道通往Level 369或Level 414",
-      "weight": 3
+      "desc": "西邊未開發區的藤蔓隧道，走到最裡面",
+      "weight": 8,
+      "trigger": "in:glow_vine_hole"
     },
     {
-      "how": "noclip",
-      "to": "backrooms:level_22",
-      "desc": "1名流浪者声称其在Level 22切出后来到了此区域",
-      "weight": 3
-    },
-    {
-      "how": "noclip",
-      "to": "backrooms:level_990",
-      "desc": "流浪者可以在Level 990的”洪水“事件中切出从而进入此区域",
-      "weight": 3
-    },
-    {
-      "how": "other",
-      "to": "backrooms:level_395",
-      "desc": "流浪者可以在Level 395中发现一个放置有各种建筑工具的房间",
-      "weight": 3
-    },
-    {
-      "how": "noclip",
-      "to": "backrooms:level_854",
-      "desc": "在一座形状相对正常的建筑周围切出可以进入Level 854",
-      "weight": 3
-    },
-    {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_688",
-      "desc": "流浪者有极小概率于瓦砾碎片下发现一个下水道入口，它通往Level 688"
+      "desc": "東邊廢墟區瓦礫底下的下水道人孔",
+      "weight": 12,
+      "trigger": "on:rust_hatch"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_854",
+      "desc": "在重建好的大樓附近多待一會",
+      "weight": 2,
+      "trigger": "walk:brt_panel:20"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_605",
+      "desc": "在城區裡一直走",
+      "weight": 8,
+      "trigger": "walk:sidewalk:240"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_22",
+      "desc": "在城區裡一直走",
+      "weight": 8,
+      "trigger": "walk:sidewalk:240"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_990",
+      "desc": "在城區裡一直走",
+      "trigger": "walk:sidewalk:240"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_901",
+      "desc": "在大橋上走得夠久，橋會變成另一座橋",
+      "weight": 2,
+      "trigger": "walk:asphalt:300"
     }
   ]
 }

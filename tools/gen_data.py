@@ -764,8 +764,9 @@ import levels_301_400  # noqa: E402
 import levels_401_500  # noqa: E402
 import levels_501_600  # noqa: E402
 import levels_601_700  # noqa: E402
+import levels_701_800  # noqa: E402
 import levels_901_999  # noqa: E402
-OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_501_600.build(E, S) | levels_601_700.build(E, S) | levels_901_999.build(E, S)
+OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_501_600.build(E, S) | levels_601_700.build(E, S) | levels_701_800.build(E, S) | levels_901_999.build(E, S)
 
 for lid, r in WIKI.items():
     n = r["n"]
@@ -1070,6 +1071,35 @@ MSG = {
     "hazard.stars_reject": ("The stars have formed a shape. It is turning towards you.", "星辰排成了一個形狀。它正在轉向你。", "星辰排成了一个形状。它正在转向你。"),
     "hazard.blizzard": ("A blizzard is coming. Find a building.", "暴風雪要來了。快找一棟樓躲進去。", "暴风雪要来了。快找一栋楼躲进去。"),
     "hazard.thin_ledge": ("The ground here is as thin as paper. Step back.", "這裡的地薄得像紙。往後退。", "这里的地薄得像纸。往后退。"),
+    "hazard.dials": ("Every clock around you just changed its mind.", "你周圍的每一座鐘，剛剛都改了主意。", "你周围的每一座钟，刚刚都改了主意。"),
+    "hazard.recut": ("You were standing somewhere else a moment ago. The edit was sloppy.", "你剛才站的不是這裡。剪得很粗糙。", "你刚才站的不是这里。剪得很粗糙。"),
+    "hazard.thin_river": ("The water is hot and will not hold you up.", "河水燙人，而且浮不起你。", "河水烫人，而且浮不起你。"),
+    "hazard.soaked": ("The rain has soaked you through. Get under a roof.", "雨把你淋透了，去屋簷下躲一下。", "雨把你淋透了，去屋檐下躲一下。"),
+    "hazard.ring_asks": ("The Ring would like to know what you would leave behind.", "環戒想知道，你願意留下什麼。", "环戒想知道，你愿意留下什么。"),
+    "hazard.wreck": ("Something in the wreck shifted its weight.", "殘骸裡有東西動了一下。", "残骸里有东西动了一下。"),
+    "hazard.parrots": ("A parrot says a name. It is yours.", "一隻鸚鵡叫了一個名字，是你的。", "一只鹦鹉叫了一个名字，是你的。"),
+    "hazard.healing": ("It does not hurt as much as it used to.", "好像沒有以前那麼痛了。", "好像没有以前那么痛了。"),
+    "hazard.bluesky": ("How long have you been looking at the sky?", "你看著天空多久了？", "你看着天空多久了？"),
+    "hazard.sin": ("This room was made for you. Leave it.", "這個房間是為你準備的。快離開。", "这个房间是为你准备的。快离开。"),
+    "hazard.reflection": ("Your reflection did not move when you did.", "你動了，倒影沒有。", "你动了，倒影没有。"),
+    "hazard.heard": ("The walls heard that.", "牆壁聽到了。", "墙壁听到了。"),
+    "hazard.guide": ("Someone in a wide hat is standing far down the trail. The lantern goes on ahead.", "小徑遠處站著一個戴寬帽的人。燈籠往前走了。", "小径远处站着一个戴宽帽的人。灯笼往前走了。"),
+    "hazard.alarm731": ("\"All hands, remain at your stations.\" The voice is a recording.", "「全體人員留在崗位。」那是錄音。", "「全体人员留在岗位。」那是录音。"),
+    "hazard.sea_storm": ("The horizon has gone black. The storm is coming.", "海平線黑了。暴風雨要來了。", "海平线黑了。暴风雨要来了。"),
+    "hazard.midas": ("737 degrees. Find shade before you turn to gold.", "七百三十七度。在變成金子之前找到陰影。", "七百三十七度。在变成金子之前找到阴影。"),
+    "hazard.bass": ("You feel the bass in your ribs. You could stay for one more song.", "低音敲著你的肋骨。再待一首歌也沒關係吧。", "低音敲着你的肋骨。再待一首歌也没关系吧。"),
+    "hazard.applause": ("The audience claps. There is nobody in the seats.", "觀眾在鼓掌。座位上沒有人。", "观众在鼓掌。座位上没有人。"),
+    "hazard.red_fog": ("The red fog takes something from you with every breath.", "每吸一口紅霧，就少掉一點什麼。", "每吸一口红雾，就少掉一点什么。"),
+    "hazard.lonely": ("There is someone under the next lamp. There was.", "下一盞燈底下有人。剛才有。", "下一盏灯底下有人。刚才有。"),
+    "hazard.house": ("You have been playing for a while. The house has noticed.", "你玩很久了。莊家注意到你了。", "你玩很久了。庄家注意到你了。"),
+    "hazard.mis": ("The hall forgot how many dimensions it has.", "這個展廳忘了自己有幾個維度。", "这个展厅忘了自己有几个维度。"),
+    "hazard.accident": ("Look up.", "抬頭。", "抬头。"),
+    "hazard.accident2": ("That was close. It will try again.", "差一點。它會再試一次。", "差一点。它会再试一次。"),
+    "hazard.selene": ("One of the computers has turned itself on. It is typing hello.", "有一台電腦自己開機了，正在打「你好」。", "有一台电脑自己开机了，正在打「你好」。"),
+    "book.771.title": ("The Golden Book", "金色的書", "金色的书"),
+    "book.771.0": ("This system of paradises is a wonder. It is as if God had granted every wish I ever had...", "這個天堂系統真的很迷人。彷彿神滿足了我所有的願望……", "这个天堂系统真的很迷人。仿佛神满足了我所有的愿望……"),
+    "book.771.1": ("There are trials below. Pass all of them, then open the door of the temple.\n\nDo not try to noclip out. You cannot.", "底下有五場考驗。全部走完，才能打開神廟的門。\n\n不要試著切出去，在那裡是切不出去的。", "底下有五场考验。全部走完，才能打开神庙的门。\n\n不要试着切出去，在那里是切不出去的。"),
+    "book.771.2": ("I thought months had passed. Outside, it had been one second.\n\nWas I ever really there?", "我以為過了好幾個月。外面只過了一秒。\n\n我真的去過那裡嗎？", "我以为过了好几个月。外面只过了一秒。\n\n我真的去过那里吗？"),
     "hazard.room_sign": ("The sign says you are on floor -01.1.", "牌子上寫著：你在 -01.1 樓。", "牌子上写着：你在 -01.1 楼。"),
     "flight.wait": ("Flight to Level %s is not boarding yet. Please wait %s s.", "前往 Level %s 的航班尚未開始登機，請再等候 %s 秒。"),
     "matrix.sit": ("You sit down. It is very quiet.", "你坐了下來。非常安靜。"),

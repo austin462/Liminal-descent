@@ -2979,7 +2979,7 @@
 	task.12DEEEE774723356.title: "Reach Level 700"
 	quest.2897215AACA90A00.title: "Level 701"
 	quest.2897215AACA90A00.quest_subtitle: "M.E.G. level file"
-	quest.2897215AACA90A00.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.2897215AACA90A00.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "The sunlight touches you but does not warm you. No two clocks agree.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.58E434359AB9B3D1.title: "Reach Level 701"
 	quest.4084BCCD63088714.title: "Level 702 (unrecorded)"
 	quest.4084BCCD63088714.quest_subtitle: "M.E.G. level file"
@@ -2987,7 +2987,7 @@
 	task.3121525B146AECEB.title: "Reach Level 702"
 	quest.6393AF52B9EF9AD7.title: "Level 703"
 	quest.6393AF52B9EF9AD7.quest_subtitle: "M.E.G. level file"
-	quest.6393AF52B9EF9AD7.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.6393AF52B9EF9AD7.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "One office, one desk, one chair. Do not ask about &kthe rest&r.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.566461FE3B2EE974.title: "Reach Level 703"
 	quest.27CE4778EE8C927D.title: "Level 704 (unrecorded)"
 	quest.27CE4778EE8C927D.quest_subtitle: "M.E.G. level file"
@@ -2995,7 +2995,7 @@
 	task.1E5B5FF219F38162.title: "Reach Level 704"
 	quest.6DA7EBC0AFCE5D18.title: "Level 705"
 	quest.6DA7EBC0AFCE5D18.quest_subtitle: "M.E.G. level file"
-	quest.6DA7EBC0AFCE5D18.quest_desc: ["{image:backrooms:textures/card/907cd9e2d4c8.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l已开发&r", "&#F9823E◆&r &l地形险峻&r", "&#F9823E◆&r &l实体数目变动&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.6DA7EBC0AFCE5D18.quest_desc: ["{image:backrooms:textures/card/907cd9e2d4c8.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l已开发&r", "&#F9823E◆&r &l地形险峻&r", "&#F9823E◆&r &l实体数目变动&r", "", "Two islands and a bridge that takes hours. &cThe river will not hold you up.&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.074A3DFFE724F3EA.title: "Reach Level 705"
 	quest.3FC4768A14518FF3.title: "Level 706 (unrecorded)"
 	quest.3FC4768A14518FF3.quest_subtitle: "M.E.G. level file"
@@ -3003,11 +3003,11 @@
 	task.73A4E8B9CD3653C2.title: "Reach Level 706"
 	quest.79386AA83823906C.title: "Level 707"
 	quest.79386AA83823906C.quest_subtitle: "M.E.G. level file"
-	quest.79386AA83823906C.quest_desc: ["{image:backrooms:textures/card/51f82e9b7822.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l空间不稳定&r", "&#FFD440◆&r &l实体无交互&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.79386AA83823906C.quest_desc: ["{image:backrooms:textures/card/51f82e9b7822.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l空间不稳定&r", "&#FFD440◆&r &l实体无交互&r", "", "The rain keeps falling. Hear the song out first.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.45623F7011A52222.title: "Reach Level 707"
 	quest.07A03A259E8CB09F.title: "Level 708"
 	quest.07A03A259E8CB09F.quest_subtitle: "M.E.G. level file"
-	quest.07A03A259E8CB09F.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.07A03A259E8CB09F.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "It never gets light, nor quite dark. The street lamps are as tall as towers.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.00B785AAAE3E804A.title: "Reach Level 708"
 	quest.03D1E71A8BF7C284.title: "Level 709 (unrecorded)"
 	quest.03D1E71A8BF7C284.quest_subtitle: "M.E.G. level file"
@@ -3015,27 +3015,27 @@
 	task.653E7C0E32C1A084.title: "Reach Level 709"
 	quest.3B11DA8589307A2D.title: "Level 710"
 	quest.3B11DA8589307A2D.quest_subtitle: "M.E.G. level file"
-	quest.3B11DA8589307A2D.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.3B11DA8589307A2D.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "A silver ring above the ruins. It wants to know what you will leave behind.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.54D0CA0FDB9095BB.title: "Reach Level 710"
 	quest.6FBB2C6BE6A70034.title: "Level 711"
 	quest.6FBB2C6BE6A70034.quest_subtitle: "M.E.G. level file"
-	quest.6FBB2C6BE6A70034.quest_desc: ["{image:backrooms:textures/card/f8196235dc18.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l可能出现实体&r", "&#FE5040◆&r &l反常天气活动&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.6FBB2C6BE6A70034.quest_desc: ["{image:backrooms:textures/card/f8196235dc18.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l可能出现实体&r", "&#FE5040◆&r &l反常天气活动&r", "", "Fifteen thousand islands, each with a ship or plane that never left.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.5BEA876F032D41AE.title: "Reach Level 711"
 	quest.6A61C3339EF9D352.title: "Level 712"
 	quest.6A61C3339EF9D352.quest_subtitle: "M.E.G. level file"
-	quest.6A61C3339EF9D352.quest_desc: ["{image:backrooms:textures/card/fc4137979654.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l非蓝鸟鹉主&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.6A61C3339EF9D352.quest_desc: ["{image:backrooms:textures/card/fc4137979654.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l非蓝鸟鹉主&r", "", "Walk uphill. Stray too far from the top and you return from the other side.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.6C211284DF372110.title: "Reach Level 712"
 	quest.391764B7D1CF5085.title: "Level 713"
 	quest.391764B7D1CF5085.quest_subtitle: "M.E.G. level file"
-	quest.391764B7D1CF5085.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l可能不存在实体&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.391764B7D1CF5085.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l可能不存在实体&r", "", "Trees grow out of the asphalt. Nobody uses any of these roads now.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.6444826EC8DEF556.title: "Reach Level 713"
 	quest.1745070E60000DD4.title: "Level 714"
 	quest.1745070E60000DD4.quest_subtitle: "M.E.G. level file"
-	quest.1745070E60000DD4.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.1745070E60000DD4.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "On air. Sit anywhere, and help yourself to the drinks.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.504E16E3BB656D86.title: "Reach Level 714"
 	quest.1791E3AB92FBAEE4.title: "Level 715"
 	quest.1791E3AB92FBAEE4.quest_subtitle: "M.E.G. level file"
-	quest.1791E3AB92FBAEE4.quest_desc: ["{image:backrooms:textures/card/bd710e1a131c.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l别自责了，&r", "&#CCA036◆&r &l这不怪你，&r", "&#CCA036◆&r &l没事的&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.1791E3AB92FBAEE4.quest_desc: ["{image:backrooms:textures/card/bd710e1a131c.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l别自责了，&r", "&#CCA036◆&r &l这不怪你，&r", "&#CCA036◆&r &l没事的&r", "", "You know this room. In a town drawn in crayon, nobody will hurt you.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.0344CA88A2EE9DEA.title: "Reach Level 715"
 	quest.6A1E607FB4360A06.title: "Level 716 (unrecorded)"
 	quest.6A1E607FB4360A06.quest_subtitle: "M.E.G. level file"
@@ -3047,7 +3047,7 @@
 	task.1B32D49285C38FA4.title: "Reach Level 717"
 	quest.772953FF676D82DE.title: "Level 718"
 	quest.772953FF676D82DE.quest_subtitle: "M.E.G. level file"
-	quest.772953FF676D82DE.quest_desc: ["{image:backrooms:textures/card/51f82e9b7822.png width:210 height:28 align:center}", "", "&#FFD440◆&r &lSafe&r", "&#FFD440◆&r &lSecure&r", "&#FFD440◆&r &lMinimal entity count&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.772953FF676D82DE.quest_desc: ["{image:backrooms:textures/card/51f82e9b7822.png width:210 height:28 align:center}", "", "&#FFD440◆&r &lSafe&r", "&#FFD440◆&r &lSecure&r", "&#FFD440◆&r &lMinimal entity count&r", "", "The sky is above you and beneath your feet. Do not lose track of time.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.4046B045C4753908.title: "Reach Level 718"
 	quest.1792D1DD03C6D21D.title: "Level 719 (unrecorded)"
 	quest.1792D1DD03C6D21D.quest_subtitle: "M.E.G. level file"
@@ -3059,11 +3059,11 @@
 	task.63AA469CC626F77B.title: "Reach Level 720"
 	quest.22FE533B052E61DC.title: "Level 721"
 	quest.22FE533B052E61DC.quest_subtitle: "M.E.G. level file"
-	quest.22FE533B052E61DC.quest_desc: ["{image:backrooms:textures/card/e8a0edcbbb88.png width:210 height:28 align:center}", "", "&#B987D4◆&r &lUnsafe and unsecure&r", "&#B987D4◆&r &lUndocumented entities&r", "&#B987D4◆&r &lAltered files&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.22FE533B052E61DC.quest_desc: ["{image:backrooms:textures/card/e8a0edcbbb88.png width:210 height:28 align:center}", "", "&#B987D4◆&r &lUnsafe and unsecure&r", "&#B987D4◆&r &lUndocumented entities&r", "&#B987D4◆&r &lAltered files&r", "", "A child's bedroom without windows. None of the books have words.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.49A1126DC4CA6077.title: "Reach Level 721"
 	quest.48687B1A0488B6F4.title: "Level 722"
 	quest.48687B1A0488B6F4.quest_subtitle: "M.E.G. level file"
-	quest.48687B1A0488B6F4.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.48687B1A0488B6F4.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "&cEvery special room is a sin.&r The blank one is the safest.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.68B3469211461B8A.title: "Reach Level 722"
 	quest.630302D6D3554561.title: "Level 723 (unrecorded)"
 	quest.630302D6D3554561.quest_subtitle: "M.E.G. level file"
@@ -3075,11 +3075,11 @@
 	task.4955EC68F612D23E.title: "Reach Level 724"
 	quest.17109929E4E3B5B9.title: "Level 725"
 	quest.17109929E4E3B5B9.quest_subtitle: "M.E.G. level file"
-	quest.17109929E4E3B5B9.quest_desc: ["{image:backrooms:textures/card/34104c476350.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l心理性折磨&r", "&#CCA036◆&r &l现实扭曲构造&r", "&#CCA036◆&r &l欺骗性影响&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.17109929E4E3B5B9.quest_desc: ["{image:backrooms:textures/card/34104c476350.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l心理性折磨&r", "&#CCA036◆&r &l现实扭曲构造&r", "&#CCA036◆&r &l欺骗性影响&r", "", "Mirrors on all six sides. &cFirst check that your reflection moves.&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.3BB4BCD3304B4A92.title: "Reach Level 725"
 	quest.75953390FD5BD99B.title: "Level 726"
 	quest.75953390FD5BD99B.quest_subtitle: "M.E.G. level file"
-	quest.75953390FD5BD99B.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.75953390FD5BD99B.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "Just an ordinary living room. Honestly.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.68292CAF323225E4.title: "Reach Level 726"
 	quest.474FEB063F140E53.title: "Level 727 (unrecorded)"
 	quest.474FEB063F140E53.quest_subtitle: "M.E.G. level file"
@@ -3091,15 +3091,15 @@
 	task.4CC755168B5DA710.title: "Reach Level 728"
 	quest.330A1D0FC7D626D1.title: "Level 729"
 	quest.330A1D0FC7D626D1.quest_subtitle: "M.E.G. level file"
-	quest.330A1D0FC7D626D1.quest_desc: ["{image:backrooms:textures/card/907cd9e2d4c8.png width:210 height:28 align:center}", "", "&#F9823E◆&r &lUnsafe&r", "&#F9823E◆&r &lUnsecure&r", "&#F9823E◆&r &lMedium entity count&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.330A1D0FC7D626D1.quest_desc: ["{image:backrooms:textures/card/907cd9e2d4c8.png width:210 height:28 align:center}", "", "&#F9823E◆&r &lUnsafe&r", "&#F9823E◆&r &lUnsecure&r", "&#F9823E◆&r &lMedium entity count&r", "", "It is Monday. &cKeep your voice down. The walls have ears.&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.5777FC006049BD58.title: "Reach Level 729"
 	quest.47751BE12778EEA7.title: "Level 730"
 	quest.47751BE12778EEA7.quest_subtitle: "M.E.G. level file"
-	quest.47751BE12778EEA7.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.47751BE12778EEA7.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "It is nearly dawn, as always. Just follow the fence.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.571D6E14460BDE1C.title: "Reach Level 730"
 	quest.4CE6A87BC62DF481.title: "Level 731"
 	quest.4CE6A87BC62DF481.quest_subtitle: "M.E.G. level file"
-	quest.4CE6A87BC62DF481.quest_desc: ["{image:backrooms:textures/card/64e0eb09d071.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l已毁灭&r", "&#CCA036◆&r &l无物质&r", "&#CCA036◆&r &l信息未探明&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.4CE6A87BC62DF481.quest_desc: ["{image:backrooms:textures/card/64e0eb09d071.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l已毁灭&r", "&#CCA036◆&r &l无物质&r", "&#CCA036◆&r &l信息未探明&r", "", "&cExits blocked.&r The last log entry was never finished.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.78713745254D91FB.title: "Reach Level 731"
 	quest.70D33553D38B50F8.title: "Level 732 (unrecorded)"
 	quest.70D33553D38B50F8.quest_subtitle: "M.E.G. level file"
@@ -3115,7 +3115,7 @@
 	task.2748993BAFABDA88.title: "Reach Level 734"
 	quest.3DAFA21AFF8B0275.title: "Level 735"
 	quest.3DAFA21AFF8B0275.quest_subtitle: "M.E.G. level file"
-	quest.3DAFA21AFF8B0275.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.3DAFA21AFF8B0275.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "The sea tastes sweet and makes no sound. Be ashore before the storm.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.0CA4DAD6C1DC2519.title: "Reach Level 735"
 	quest.63385B3B4C37E82A.title: "Level 736 (unrecorded)"
 	quest.63385B3B4C37E82A.quest_subtitle: "M.E.G. level file"
@@ -3123,7 +3123,7 @@
 	task.4808680488582068.title: "Reach Level 736"
 	quest.0D66016E0A6925C5.title: "Level 737"
 	quest.0D66016E0A6925C5.quest_subtitle: "M.E.G. level file"
-	quest.0D66016E0A6925C5.quest_desc: ["{image:backrooms:textures/card/907cd9e2d4c8.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l逃离 - 3/5&r", "&#F9823E◆&r &l难以逃离&r", "&#F9823E◆&r &l环境 - 5/5&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.0D66016E0A6925C5.quest_desc: ["{image:backrooms:textures/card/907cd9e2d4c8.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l逃离 - 3/5&r", "&#F9823E◆&r &l难以逃离&r", "&#F9823E◆&r &l环境 - 5/5&r", "", "&c737 degrees.&r More gold than you can carry, and a sun you cannot escape.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.10305E86E2190EA7.title: "Reach Level 737"
 	quest.4E49684F859F6B4D.title: "Level 738 (unrecorded)"
 	quest.4E49684F859F6B4D.quest_subtitle: "M.E.G. level file"
@@ -3175,11 +3175,11 @@
 	task.1B5BD086D090DDCE.title: "Reach Level 749"
 	quest.1026DB7B85D8FB18.title: "Level 750"
 	quest.1026DB7B85D8FB18.quest_subtitle: "M.E.G. level file"
-	quest.1026DB7B85D8FB18.quest_desc: ["{image:backrooms:textures/card/70c423d8c9d8.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l精神危害&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.1026DB7B85D8FB18.quest_desc: ["{image:backrooms:textures/card/70c423d8c9d8.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l精神危害&r", "", "The music never stops. One drink, one dance, and some water.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.0B25E4BA49EFD224.title: "Reach Level 750"
 	quest.30C10B27D2B76080.title: "Level 751"
 	quest.30C10B27D2B76080.quest_subtitle: "M.E.G. level file"
-	quest.30C10B27D2B76080.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.30C10B27D2B76080.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "An October night. The river carries the leaves away. Your attic bed is made.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.5D9B825EF7B6A12E.title: "Reach Level 751"
 	quest.74D0FD08176163EB.title: "Level 752 (unrecorded)"
 	quest.74D0FD08176163EB.quest_subtitle: "M.E.G. level file"
@@ -3195,11 +3195,11 @@
 	task.2EDE7B1B3B008346.title: "Reach Level 754"
 	quest.7CBB0274ACF9EC3E.title: "Level 755"
 	quest.7CBB0274ACF9EC3E.quest_subtitle: "M.E.G. level file"
-	quest.7CBB0274ACF9EC3E.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.7CBB0274ACF9EC3E.quest_desc: ["{image:backrooms:textures/card/fbb383b52714.png width:210 height:28 align:center}", "", "&#CCB994◆&r &lThe wiki page gives no rating&r", "", "In an all-white room, a show is put on just for you. Applause, please.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.49FBE983407FE48F.title: "Reach Level 755"
 	quest.75557A887BE4E216.title: "Level 756"
 	quest.75557A887BE4E216.quest_subtitle: "M.E.G. level file"
-	quest.75557A887BE4E216.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l无敌意实体&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.75557A887BE4E216.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l无敌意实体&r", "", "A single cow lives on the big island.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.658680C637DE411B.title: "Reach Level 756"
 	quest.14ED8D9BFB553C75.title: "Level 757 (unrecorded)"
 	quest.14ED8D9BFB553C75.quest_subtitle: "M.E.G. level file"
@@ -3255,15 +3255,15 @@
 	task.2D0522B75D25A7D4.title: "Reach Level 769"
 	quest.791CBBAE6244347A.title: "Level 770"
 	quest.791CBBAE6244347A.quest_subtitle: "M.E.G. level file"
-	quest.791CBBAE6244347A.quest_desc: ["{image:backrooms:textures/card/503600293488.png width:210 height:28 align:center}", "", "&#CC3733◆&r &lEnvironmental hazards&r", "&#CC3733◆&r &lStrictly uninhabitable&r", "&#CC3733◆&r &lPotential for anomalous entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.791CBBAE6244347A.quest_desc: ["{image:backrooms:textures/card/503600293488.png width:210 height:28 align:center}", "", "&#CC3733◆&r &lEnvironmental hazards&r", "&#CC3733◆&r &lStrictly uninhabitable&r", "&#CC3733◆&r &lPotential for anomalous entities&r", "", "Follow the steps around Mount Scylla. The crystal on top asks where you want to go.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.1BA6EE0F261A8DDC.title: "Reach Level 770"
 	quest.507D49EF36D6451C.title: "Level 771"
 	quest.507D49EF36D6451C.quest_subtitle: "M.E.G. level file"
-	quest.507D49EF36D6451C.quest_desc: ["{image:backrooms:textures/card/d69f40196620.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l神圣土地&r", "&#33CCB3◆&r &l神圣实体&r", "&#33CCB3◆&r &l神圣生态&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.507D49EF36D6451C.quest_desc: ["{image:backrooms:textures/card/d69f40196620.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l神圣土地&r", "&#33CCB3◆&r &l神圣实体&r", "&#33CCB3◆&r &l神圣生态&r", "", "Purple flowers, a castle, a clear sea. Each orb leads to a paradise.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.326CFEA6922713BB.title: "Reach Level 771"
 	quest.18F2329F3CDC09AA.title: "Level 772"
 	quest.18F2329F3CDC09AA.quest_subtitle: "M.E.G. level file"
-	quest.18F2329F3CDC09AA.quest_desc: ["{image:backrooms:textures/card/5e750637c960.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l信息危害&r", "&#CCCCCC◆&r &l极不稳定&r", "&#CCCCCC◆&r &l环境突变&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.18F2329F3CDC09AA.quest_desc: ["{image:backrooms:textures/card/5e750637c960.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l信息危害&r", "&#CCCCCC◆&r &l极不稳定&r", "&#CCCCCC◆&r &l环境突变&r", "", "&cFive trials.&r From the street lamps to the temple, without giving up.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.7D8B4EAEC67B61EB.title: "Reach Level 772"
 	quest.7EFBC7204042B0DC.title: "Level 773 (unrecorded)"
 	quest.7EFBC7204042B0DC.quest_subtitle: "M.E.G. level file"
@@ -3283,7 +3283,7 @@
 	task.435E64E61775577B.title: "Reach Level 776"
 	quest.0F78387755DD0093.title: "Level 777"
 	quest.0F78387755DD0093.quest_subtitle: "M.E.G. level file"
-	quest.0F78387755DD0093.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.0F78387755DD0093.quest_desc: ["{image:backrooms:textures/card/a0b4c66de13e.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &lMysterious properties&r", "&#CCCCCC◆&r &lUnknown information&r", "&#CCCCCC◆&r &lUndocumented entities&r", "", "Fourteen kilometres of casinos. &6The house has more time than you do.&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.2A517550FD50DAFE.title: "Reach Level 777"
 	quest.72DEEF1B8E200761.title: "Level 778 (unrecorded)"
 	quest.72DEEF1B8E200761.quest_subtitle: "M.E.G. level file"
@@ -3331,11 +3331,11 @@
 	task.3FB19B7DD04DA96E.title: "Reach Level 788"
 	quest.4BBEA3F8119DF04A.title: "Level 789"
 	quest.4BBEA3F8119DF04A.quest_subtitle: "M.E.G. level file"
-	quest.4BBEA3F8119DF04A.quest_desc: ["{image:backrooms:textures/card/70c423d8c9d8.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l精神危害&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.4BBEA3F8119DF04A.quest_desc: ["{image:backrooms:textures/card/70c423d8c9d8.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l精神危害&r", "", "Because 7 8 9. Stay out of the halls that do not add up.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.4F38184531A46ED2.title: "Reach Level 789"
 	quest.2783D21B2F3B52FB.title: "Level 790"
 	quest.2783D21B2F3B52FB.quest_subtitle: "M.E.G. level file"
-	quest.2783D21B2F3B52FB.quest_desc: ["{image:backrooms:textures/card/503600293488.png width:210 height:28 align:center}", "", "&#CC3733◆&r &lEnvironmental hazards&r", "&#CC3733◆&r &lStrictly uninhabitable&r", "&#CC3733◆&r &lPotential for anomalous entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.2783D21B2F3B52FB.quest_desc: ["{image:backrooms:textures/card/503600293488.png width:210 height:28 align:center}", "", "&#CC3733◆&r &lEnvironmental hazards&r", "&#CC3733◆&r &lStrictly uninhabitable&r", "&#CC3733◆&r &lPotential for anomalous entities&r", "", "A snowy English town. &cEvery accident here is meant for you.&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.62C9DF0AD6BAAA17.title: "Reach Level 790"
 	quest.131CE92D125B1D22.title: "Level 791 (unrecorded)"
 	quest.131CE92D125B1D22.quest_subtitle: "M.E.G. level file"
@@ -3363,7 +3363,7 @@
 	task.4782BD81B98EA9BC.title: "Reach Level 796"
 	quest.7DF728627884ECBE.title: "Level 797"
 	quest.7DF728627884ECBE.quest_subtitle: "M.E.G. level file"
-	quest.7DF728627884ECBE.quest_desc: ["{image:backrooms:textures/card/d69f40196620.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &lSafe&r", "&#33CCB3◆&r &lSustained communities&r", "&#33CCB3◆&r &lDevoid of harmful entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.7DF728627884ECBE.quest_desc: ["{image:backrooms:textures/card/d69f40196620.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &lSafe&r", "&#33CCB3◆&r &lSustained communities&r", "&#33CCB3◆&r &lDevoid of harmful entities&r", "", "The rock beside the gravel road is full of holes, and each leads elsewhere.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.2C42BAB0BD025A13.title: "Reach Level 797"
 	quest.72F1C99246B5F2C6.title: "Level 798 (unrecorded)"
 	quest.72F1C99246B5F2C6.quest_subtitle: "M.E.G. level file"
@@ -3371,7 +3371,7 @@
 	task.0F57CF6C4CB54FCE.title: "Reach Level 798"
 	quest.4D4519324AADACE1.title: "Level 799"
 	quest.4D4519324AADACE1.quest_subtitle: "M.E.G. level file"
-	quest.4D4519324AADACE1.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
+	quest.4D4519324AADACE1.quest_desc: ["{image:backrooms:textures/card/97c5487ef7f6.png width:210 height:28 align:center}", "", "&#F7E375◆&r &lSafe&r", "&#F7E375◆&r &lSecure&r", "&#F7E375◆&r &lDevoid of entities&r", "", "A warehouse full of old computers. One chair, facing the glass.", "", "&8From the Backrooms Wiki (CC BY-SA 3.0)&r"]
 	task.5DEB186994E56EAF.title: "Reach Level 799"
 	quest.7B10B8E2CE731617.title: "Level 800 (unrecorded)"
 	quest.7B10B8E2CE731617.quest_subtitle: "M.E.G. level file"

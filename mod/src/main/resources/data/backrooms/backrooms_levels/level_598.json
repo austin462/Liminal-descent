@@ -6,22 +6,19 @@
       "how": "special",
       "to": "backrooms:level_7",
       "desc": "洞裡天然的水池",
-      "trigger": "swim",
-      "weight": 4
+      "trigger": "swim"
     },
     {
       "how": "special",
       "to": "backrooms:level_37",
       "desc": "洞裡天然的水池",
-      "trigger": "swim",
-      "weight": 4
+      "trigger": "swim"
     },
     {
       "how": "door",
       "to": "backrooms:level_11_3",
       "desc": "閃著紅光的房子",
-      "style": "rusty",
-      "weight": 4
+      "style": "rusty"
     },
     {
       "how": "special",
@@ -33,29 +30,25 @@
       "how": "special",
       "to": "backrooms:level_75",
       "desc": "一灘會流動的金屬",
-      "trigger": "on:gallium",
-      "weight": 4
+      "trigger": "on:gallium"
     },
     {
       "how": "special",
       "to": "backrooms:level_197",
       "desc": "綠松石色的水晶",
-      "trigger": "touch:turquoise_crystal",
-      "weight": 4
+      "trigger": "touch:turquoise_crystal"
     },
     {
       "how": "special",
       "to": "backrooms:level_260",
       "desc": "像極光一樣綠的光",
-      "trigger": "touch:maze_mirror",
-      "weight": 4
+      "trigger": "touch:maze_mirror"
     },
     {
       "how": "special",
       "to": "backrooms:level_399",
       "desc": "一輛被玻璃凍住的巴士",
-      "trigger": "sit:seat_blue:8",
-      "weight": 4
+      "trigger": "sit:seat_blue:8"
     }
   ]
 }

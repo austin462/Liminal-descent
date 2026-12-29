@@ -37,6 +37,13 @@ public final class Hazards {
 
     private static void cold(ServerPlayer p, boolean deadly) { if (deadly || p.getTicksFrozen() < 100) p.setTicksFrozen(deadly ? 260 : 130); }
 
+    /** 附近不到 n 隻就補上一隻：鸚鵡、那頭牛。 */
+    private static <T extends net.minecraft.world.entity.Mob> void pets(ServerPlayer p, net.minecraft.world.entity.EntityType<T> type, int n, BlockPos where) {
+        if (p.level().getEntities(type, p.getBoundingBox().inflate(140), e -> true).size() >= n) return;
+        T e = type.create(p.serverLevel()); if (e == null) return;
+        e.moveTo(where.getX() + 0.5, where.getY(), where.getZ() + 0.5, p.getRandom().nextFloat() * 360, 0); e.setPersistenceRequired(); e.setHealth(e.getMaxHealth()); p.level().addFreshEntity(e);
+    }
+
     private static void warn(ServerPlayer p, String key) { p.displayClientMessage(Component.translatable("backrooms.hazard." + key), true); }
 
     /** 每 tick：螺旋樓梯接回頂端；燈塔的光束。 */
@@ -286,6 +293,29 @@ public final class Hazards {
             case "level_698" -> { int n = stay(p); if (n % 90 == 60) { warn(p, "stars_reject"); p.playNotifySound(SoundEvents.BEACON_ACTIVATE, SoundSource.HOSTILE, 1.4f, 1.8f); } if (n % 90 > 66 && n % 90 < 74 && n % 2 == 0) { p.setRemainingFireTicks(50); p.hurt(p.damageSources().onFire(), 2); } cold(p, false); }
             case "level_699" -> { int n = stay(p) % 240; boolean sky = p.level().canSeeSky(at.above()); if (n == 140) warn(p, "blizzard"); if (sky) cold(p, n >= 155 && n < 205); if (sky && n >= 155 && n < 205) p.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 50, 0, true, false)); }
             case "level_700" -> { if (on(p).equals("paper_ledge")) warn(p, "thin_ledge"); else stay(p); }
+            case "level_701" -> { if (stay(p) % 90 == 45) { warn(p, "dials"); p.playNotifySound(SoundEvents.BELL_BLOCK, SoundSource.AMBIENT, 0.8f, 0.5f); } }
+            case "level_703" -> { int n = stay(p); if (n % 55 == 30) { warn(p, "recut"); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 120, 0, true, false)); p.randomTeleport(p.getX() + p.getRandom().nextInt(27) - 13, p.getY(), p.getZ() + p.getRandom().nextInt(27) - 13, true); } }
+            case "level_705" -> { stay(p); if (p.isInWater()) { warn(p, "thin_river"); p.hurt(p.damageSources().hotFloor(), 2); p.push(0, -0.25, 0); p.hurtMarked = true; } }      // 滾燙、浮不起來的河
+            case "level_707" -> { boolean wet = p.level().canSeeSky(at.above()); int n = stay(p); if (n % 6 == 0) p.playNotifySound(SoundEvents.WEATHER_RAIN, SoundSource.WEATHER, wet ? 0.7f : 0.3f, 1f); if (wet && n > 120 && n % 60 == 0) { warn(p, "soaked"); cold(p, false); p.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 200, 0, true, false)); } }
+            case "level_710" -> { if (stay(p) % 120 == 40) warn(p, "ring_asks"); }
+            case "level_711" -> { int n = stay(p); if (n % 100 == 60 && near(p, "riveted_hull", 6)) { warn(p, "wreck"); p.playNotifySound(SoundEvents.WOODEN_DOOR_CLOSE, SoundSource.AMBIENT, 0.8f, 0.4f); } }
+            case "level_712" -> { int n = stay(p); if (n % 20 == 4) pets(p, net.minecraft.world.entity.EntityType.PARROT, 4, at.above(3)); if (n % 90 == 50) { warn(p, "parrots"); p.playNotifySound(SoundEvents.PARROT_AMBIENT, SoundSource.AMBIENT, 1f, 0.8f); } }
+            case "level_714", "level_750" -> { int n = stay(p); p.playNotifySound(SoundEvents.NOTE_BLOCK_BASEDRUM.value(), SoundSource.RECORDS, 0.6f, 0.8f); if (n % 2 == 1) p.playNotifySound(SoundEvents.NOTE_BLOCK_BASS.value(), SoundSource.RECORDS, 0.5f, n % 8 < 4 ? 0.7f : 0.9f); if (n % 120 == 100) warn(p, "bass"); }
+            case "level_715", "level_730" -> { int n = stay(p); if (n % 60 == 30) { p.heal(2); if (n % 180 == 30) warn(p, p.level().dimension().location().getPath().equals("level_715") ? "healing" : "guide"); } }
+            case "level_718" -> { if (stay(p) % 240 == 200) warn(p, "bluesky"); }
+            case "level_722" -> { stay(p); if (on(p).equals("spike_floor")) { warn(p, "sin"); p.hurt(p.damageSources().cactus(), 4); } if (on(p).equals("viscera")) { warn(p, "sin"); p.addEffect(new MobEffectInstance(MobEffects.POISON, 60, 0, true, false)); } if (near(p, "voyeur_photos", 4)) p.addEffect(new MobEffectInstance(MobEffects.GLOWING, 60, 0, true, false)); }
+            case "level_725" -> { int n = stay(p); if (near(p, "mirror_bloody", 5)) { if (n % 6 == 0) { warn(p, "reflection"); p.playNotifySound(SoundEvents.GLASS_BREAK, SoundSource.HOSTILE, 0.8f, 0.6f); p.hurt(p.damageSources().magic(), 3); } } }
+            case "level_729" -> { int n = stay(p); if (p.isSprinting() && n % 5 == 0) { warn(p, "heard"); p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 100, 0, true, false)); p.hurt(p.damageSources().magic(), 2); } }
+            case "level_731" -> { if (stay(p) % 80 == 25) { warn(p, "alarm731"); p.playNotifySound(SoundEvents.NOTE_BLOCK_BIT.value(), SoundSource.AMBIENT, 1f, 0.5f); } }
+            case "level_735" -> { int n = stay(p) % 260; if (n == 150) warn(p, "sea_storm"); if (n > 165 && n < 215 && p.level().canSeeSky(at.above())) { if (n % 4 == 0) p.playNotifySound(SoundEvents.LIGHTNING_BOLT_THUNDER, SoundSource.WEATHER, 1f, 0.7f); if (p.isInWater() || at.getY() < 126) { p.push(p.getRandom().nextDouble() - 0.5, 0.15, p.getRandom().nextDouble() - 0.5); p.hurtMarked = true; if (n % 3 == 0) p.hurt(p.damageSources().drown(), 2); } } }      // 暴風雨
+            case "level_737" -> { int n = stay(p); if (p.level().canSeeSky(at.above()) || at.getY() < 200 && !near(p, "pyramid_stone", 3)) { if (n % 8 == 2) warn(p, "midas"); if (n > 12 && n % 3 == 0) { p.setRemainingFireTicks(50); p.hurt(p.damageSources().onFire(), 2); } } }
+            case "level_755" -> { if (stay(p) % 70 == 20) { warn(p, "applause"); p.playNotifySound(SoundEvents.FIREWORK_ROCKET_TWINKLE, SoundSource.AMBIENT, 0.8f, 1.4f); } }
+            case "level_756" -> { if (stay(p) % 20 == 2) { int cx = Math.floorDiv(at.getX(), 700) * 700 + 356, cz = Math.floorDiv(at.getZ(), 700) * 700 + 354; if (at.distSqr(new BlockPos(cx, at.getY(), cz)) < 90 * 90) pets(p, net.minecraft.world.entity.EntityType.COW, 1, p.level().getHeightmapPos(net.minecraft.world.level.levelgen.Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, new BlockPos(cx, 0, cz))); } }      // 大島上只有一頭牛
+            case "level_772" -> { int n = stay(p), t = Math.floorMod(at.getX(), 1500) / 300; if (t == 0 && n % 60 == 30) warn(p, "lonely"); if (t == 0 && n % 60 == 30) p.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 160, 0, true, false)); if (t == 3) { if (n % 20 == 5) warn(p, "red_fog"); if (n % 6 == 0) p.addEffect(new MobEffectInstance(MobEffects.WITHER, 50, 0, true, false)); } }
+            case "level_777" -> { if (stay(p) % 150 == 120) warn(p, "house"); }
+            case "level_789" -> { int n = stay(p); if (near(p, "incorrect_space", 3)) { if (n % 5 == 0) warn(p, "mis"); p.addEffect(new MobEffectInstance(MobEffects.LEVITATION, 25, 1, true, false)); p.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 120, 0, true, false)); } }
+            case "level_790" -> { int n = stay(p) % 100; cold(p, false); if (n == 60) warn(p, "accident"); if (n == 63) { if (on(p).equals("") || p.level().canSeeSky(at.above())) { var a = net.minecraft.world.entity.item.FallingBlockEntity.fall(p.serverLevel(), at.above(14), net.minecraft.world.level.block.Blocks.DAMAGED_ANVIL.defaultBlockState()); a.setHurtsEntities(2f, 14); a.dropItem = false; a.disableDrop(); } } if (n == 70) warn(p, "accident2"); }      // 致命的「意外」
+            case "level_799" -> { if (stay(p) % 110 == 60) warn(p, "selene"); }
             case "level_500" -> { int n = stay(p) % 40; if (n < 9) p.playNotifySound(SoundEvents.NOTE_BLOCK_BIT.value(), SoundSource.AMBIENT, 0.18f, n > 2 && n < 6 ? 0.9f : 1.5f); if (stay(p, 0) == 20) warn(p, "sos"); }      // 一直在發的 S.O.S.
             default -> { }
         }

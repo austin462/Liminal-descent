@@ -1,66 +1,55 @@
 {
   "dimension": "backrooms:level_797",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_10",
-      "desc": "Level 10",
-      "weight": 3
+      "desc": "岩壁上被植物蓋住的洞。每一個通往不同的地方",
+      "weight": 8,
+      "trigger": "in:leafy_hole"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_39",
-      "desc": "Level 39",
-      "weight": 3
+      "desc": "岩壁上被植物蓋住的洞。每一個通往不同的地方",
+      "weight": 8,
+      "trigger": "in:leafy_hole"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_84",
-      "desc": "Level 84",
-      "weight": 3
+      "desc": "岩壁上被植物蓋住的洞。每一個通往不同的地方",
+      "weight": 8,
+      "trigger": "in:leafy_hole"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_134",
-      "desc": "Level 134",
-      "weight": 3
+      "desc": "岩壁上被植物蓋住的洞。每一個通往不同的地方",
+      "weight": 8,
+      "trigger": "in:leafy_hole"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_170",
-      "desc": "Level 170",
-      "weight": 3
+      "desc": "岩壁上被植物蓋住的洞。每一個通往不同的地方",
+      "weight": 8,
+      "trigger": "in:leafy_hole"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_300",
-      "desc": "Level 300",
-      "weight": 3
+      "desc": "岩壁上被植物蓋住的洞。每一個通往不同的地方",
+      "weight": 8,
+      "trigger": "in:leafy_hole"
     },
     {
-      "how": "other",
-      "to": "backrooms:level_420",
-      "desc": "Level 420",
-      "weight": 3
-    },
-    {
-      "how": "other",
-      "to": "backrooms:level_480",
-      "desc": "Level 480",
-      "weight": 3
-    },
-    {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_743",
-      "desc": "Level 743 （未经证实）",
-      "weight": 3
-    },
-    {
-      "how": "other",
-      "to": "backrooms:level_817",
-      "desc": "Level 817",
-      "weight": 3
+      "desc": "岩壁上被植物蓋住的洞。每一個通往不同的地方",
+      "weight": 2,
+      "trigger": "in:leafy_hole"
     }
   ]
 }

@@ -6,8 +6,7 @@
       "how": "special",
       "to": "backrooms:level_1",
       "desc": "照不出你的那面鏡子",
-      "trigger": "touch:faint_mirror",
-      "weight": 4
+      "trigger": "touch:faint_mirror"
     },
     {
       "how": "special",
@@ -19,15 +18,13 @@
       "how": "special",
       "to": "backrooms:level_148",
       "desc": "那面高高的銅鏡",
-      "trigger": "touch:copper_mirror",
-      "weight": 4
+      "trigger": "touch:copper_mirror"
     },
     {
       "how": "special",
       "to": "backrooms:level_345",
       "desc": "傳出嘉年華音樂的哈哈鏡",
-      "trigger": "touch:carnival_mirror",
-      "weight": 4
+      "trigger": "touch:carnival_mirror"
     }
   ]
 }

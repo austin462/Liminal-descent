@@ -1,5 +1,20 @@
 {
   "dimension": "backrooms:level_715",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "好好待過一陣子之後，回到小時候的房間，站在地毯上",
+      "weight": 3,
+      "trigger": "late:persian_rug:150"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "公園長椅旁那個溫柔的影子，陪它坐一會",
+      "weight": 2,
+      "trigger": "near:kind_shadow:40"
+    }
+  ]
 }

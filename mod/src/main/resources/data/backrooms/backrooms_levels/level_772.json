@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_772",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_771",
+      "desc": "五場考驗的最後：神廟盡頭的門",
+      "style": "white"
+    }
+  ]
 }

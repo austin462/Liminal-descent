@@ -1,18 +1,27 @@
 {
   "dimension": "backrooms:level_711",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_8",
-      "desc": "向大型岛屿的洞穴深处探索可以让流浪者被送至Level 8",
-      "weight": 3
+      "desc": "大島的山洞，往最深處走",
+      "weight": 12,
+      "trigger": "in:cave_mouth"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_817",
-      "desc": "找到任意小型的单引擎飞机，并坐在其驾驶位有较低概率将流浪者送至Level 817",
-      "weight": 3
+      "desc": "小型單引擎飛機的駕駛座",
+      "weight": 2,
+      "trigger": "sit:launch_seat:6"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "在船骸裡被水浸透的木板之間待著",
+      "trigger": "near:soaked_plank:90",
+      "weight": 4
     }
   ]
 }

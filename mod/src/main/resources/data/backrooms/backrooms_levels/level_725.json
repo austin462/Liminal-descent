@@ -1,5 +1,20 @@
 {
   "dimension": "backrooms:level_725",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "會起漣漪的鏡子：大多只通往另一間更破的鏡室",
+      "weight": 3,
+      "trigger": "in:rippling_mirror"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "裂開的鏡壁，手能伸進去",
+      "weight": 2,
+      "trigger": "touch:mirror_cracked"
+    }
+  ]
 }

@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "1026DB7B85D8FB18"
-			icon: { id: "minecraft:bookshelf" }
+			icon: { id: "backrooms:mirror_ball" }
 			shape: "circle"
 			x: 0.0d
 			y: 0.0d
@@ -23,7 +23,7 @@
 		}
 		{
 			id: "30C10B27D2B76080"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:maple_litter" }
 			shape: "circle"
 			x: 1.5d
 			y: 0.0d
@@ -67,7 +67,7 @@
 		}
 		{
 			id: "7CBB0274ACF9EC3E"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:applause_sign" }
 			shape: "circle"
 			x: 7.5d
 			y: 0.0d
@@ -78,7 +78,7 @@
 		}
 		{
 			id: "75557A887BE4E216"
-			icon: { id: "minecraft:black_concrete" }
+			icon: { id: "minecraft:cow_spawn_egg" }
 			shape: "circle"
 			x: 9.0d
 			y: 0.0d
@@ -232,7 +232,7 @@
 		}
 		{
 			id: "791CBBAE6244347A"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:scylla_crystal" }
 			shape: "circle"
 			x: 0.0d
 			y: 3.5d
@@ -243,7 +243,7 @@
 		}
 		{
 			id: "507D49EF36D6451C"
-			icon: { id: "minecraft:water_bucket" }
+			icon: { id: "backrooms:purple_bloom" }
 			shape: "circle"
 			x: 1.5d
 			y: 3.5d
@@ -254,7 +254,7 @@
 		}
 		{
 			id: "18F2329F3CDC09AA"
-			icon: { id: "minecraft:black_concrete" }
+			icon: { id: "backrooms:flicker_lamp" }
 			shape: "circle"
 			x: 3.0d
 			y: 3.5d
@@ -309,7 +309,7 @@
 		}
 		{
 			id: "0F78387755DD0093"
-			icon: { id: "minecraft:stone_bricks" }
+			icon: { id: "backrooms:slot_machine" }
 			shape: "circle"
 			x: 10.5d
 			y: 3.5d
@@ -441,7 +441,7 @@
 		}
 		{
 			id: "4BBEA3F8119DF04A"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:math_fractal" }
 			shape: "circle"
 			x: 13.5d
 			y: 5.25d
@@ -452,7 +452,7 @@
 		}
 		{
 			id: "2783D21B2F3B52FB"
-			icon: { id: "minecraft:stone_bricks" }
+			icon: { id: "backrooms:buff_brick" }
 			shape: "circle"
 			x: 0.0d
 			y: 7.0d
@@ -529,7 +529,7 @@
 		}
 		{
 			id: "7DF728627884ECBE"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:pebble_road" }
 			shape: "circle"
 			x: 10.5d
 			y: 7.0d
@@ -551,7 +551,7 @@
 		}
 		{
 			id: "4D4519324AADACE1"
-			icon: { id: "minecraft:barrel" }
+			icon: { id: "backrooms:crt_shelf" }
 			shape: "circle"
 			x: 13.5d
 			y: 7.0d

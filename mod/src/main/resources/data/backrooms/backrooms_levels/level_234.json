@@ -6,8 +6,7 @@
       "how": "special",
       "to": "backrooms:anywhere",
       "desc": "趁綠光亮著時穿過傳送門，由「庇護所」的人帶往其他層級",
-      "trigger": "touch:green_portal",
-      "weight": 4
+      "trigger": "touch:green_portal"
     },
     {
       "how": "special",
@@ -19,15 +18,13 @@
       "how": "special",
       "to": "backrooms:level_414",
       "desc": "走過濃霧裡的繩橋",
-      "trigger": "walk:knot_bridge:2",
-      "weight": 4
+      "trigger": "walk:knot_bridge:2"
     },
     {
       "how": "special",
       "to": "backrooms:level_422",
       "desc": "拉著繩結渡口過水面",
-      "trigger": "on:knot_ferry",
-      "weight": 4
+      "trigger": "on:knot_ferry"
     }
   ]
 }

@@ -2979,7 +2979,7 @@
 	task.12DEEEE774723356.title: "抵達 Level 700"
 	quest.2897215AACA90A00.title: "Level 701「狄烏斯之野」"
 	quest.2897215AACA90A00.quest_subtitle: "M.E.G. 層級檔案"
-	quest.2897215AACA90A00.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "扎卡里猛地睜開雙眼，乾裂的嘴唇間溢出沉重的喘息。他茫然四顧，手摸索著伸進了藍色網兜，觸到了那瓶滿是汙漬的杏仁水。進入這處層級的暈眩感比他預想地更為強烈——扎卡里站起身，打量著四周。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2897215AACA90A00.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "扎卡里猛地睜開雙眼，乾裂的嘴唇間溢出沉重的喘息。他茫然四顧，手摸索著伸進了藍色網兜，觸到了那瓶滿是汙漬的杏仁水。進入這處層級的暈眩感比他預想地更為強烈——扎卡里站起身，打量著四周。", "", "陽光照得到你，卻不暖。沒有兩座鐘的時間是一樣的。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.58E434359AB9B3D1.title: "抵達 Level 701"
 	quest.4084BCCD63088714.title: "Level 702（尚無紀錄）"
 	quest.4084BCCD63088714.quest_subtitle: "M.E.G. 層級檔案"
@@ -2987,7 +2987,7 @@
 	task.3121525B146AECEB.title: "抵達 Level 702"
 	quest.6393AF52B9EF9AD7.title: "Level 703「萬象混剪」"
 	quest.6393AF52B9EF9AD7.quest_subtitle: "M.E.G. 層級檔案"
-	quest.6393AF52B9EF9AD7.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "“真難以置信我他媽迷路了。什麼神必人會想要創造這麼一個地方？我感覺我的大腦正他媽從我耳朵裡融化了流出來。”根據目擊者的報告，我們可以推測，這一層的物理外觀（如果真的有的話）是一個簡單的辦公室，有一張桌子和一把椅子。這一層也有像樣的WiFi信號，可以與其他層級進行交流。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.6393AF52B9EF9AD7.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "“真難以置信我他媽迷路了。什麼神必人會想要創造這麼一個地方？我感覺我的大腦正他媽從我耳朵裡融化了流出來。”根據目擊者的報告，我們可以推測，這一層的物理外觀（如果真的有的話）是一個簡單的辦公室，有一張桌子和一把椅子。這一層也有像樣的WiFi信號，可以與其他層級進行交流。", "", "一間辦公室，一張桌子，一張椅子。&k其他的&r不要問。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.566461FE3B2EE974.title: "抵達 Level 703"
 	quest.27CE4778EE8C927D.title: "Level 704（尚無紀錄）"
 	quest.27CE4778EE8C927D.quest_subtitle: "M.E.G. 層級檔案"
@@ -2995,7 +2995,7 @@
 	task.1E5B5FF219F38162.title: "抵達 Level 704"
 	quest.6DA7EBC0AFCE5D18.title: "Level 705「雙島記」"
 	quest.6DA7EBC0AFCE5D18.quest_subtitle: "M.E.G. 層級檔案"
-	quest.6DA7EBC0AFCE5D18.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l已開發&r", "&#F9823E◆&r &l地形險峻&r", "&#F9823E◆&r &l實體數目變動&r", "", "大多數流浪者切入Level 705時，他們會出現在本層級最安全的地區——大橋上。 連接了兩個島嶼的大橋約有10公里長。橋的西側為“未開發區”，而東側為“開發區”。橋上持續不斷的霧氣營造了一種如同風暴之後一般，沮喪低落的氣氛。橋下有一條河流，但由於其深度過深，一直無法進行直接的勘探。目前能確定的是其溫度很高，且浮力小於常規水體。 因此進入這條河流是絕對禁止的。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.6DA7EBC0AFCE5D18.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l已開發&r", "&#F9823E◆&r &l地形險峻&r", "&#F9823E◆&r &l實體數目變動&r", "", "大多數流浪者切入Level 705時，他們會出現在本層級最安全的地區——大橋上。 連接了兩個島嶼的大橋約有10公里長。橋的西側為“未開發區”，而東側為“開發區”。橋上持續不斷的霧氣營造了一種如同風暴之後一般，沮喪低落的氣氛。橋下有一條河流，但由於其深度過深，一直無法進行直接的勘探。目前能確定的是其溫度很高，且浮力小於常規水體。 因此進入這條河流是絕對禁止的。", "", "兩座島，一座走不完的橋。&c河水浮不起你。&r", "", "&a&l紀錄過的走法&r", "・西邊未開發區的藤蔓隧道，走到最裡面", "・東邊廢墟區瓦礫底下的下水道人孔", "・在重建好的大樓附近多待一會", "・在城區裡一直走", "・在大橋上走得夠久，橋會變成另一座橋", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.074A3DFFE724F3EA.title: "抵達 Level 705"
 	quest.3FC4768A14518FF3.title: "Level 706（尚無紀錄）"
 	quest.3FC4768A14518FF3.quest_subtitle: "M.E.G. 層級檔案"
@@ -3003,11 +3003,11 @@
 	task.73A4E8B9CD3653C2.title: "抵達 Level 706"
 	quest.79386AA83823906C.title: "Level 707「雨一直下」"
 	quest.79386AA83823906C.quest_subtitle: "M.E.G. 層級檔案"
-	quest.79386AA83823906C.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l空間不穩定&r", "&#FFD440◆&r &l實體無交互&r", "", "Level C-7 是一具不定變換特性的非線性空間。各變化終點缺乏顯著相關性，唯一相同的要素是全時段覆蓋由純水構成的中雨。變化終點因人而異：在後室中出生或不具有前廳記憶的流浪者恆處於一片無邊際的夜間草原，而具有前廳記憶的流浪者將會處在一個其熟悉的前廳室外環境，通常其曾在對應環境中目睹過雨景。環境溫度、溼度等特性也會據此改變。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.79386AA83823906C.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l空間不穩定&r", "&#FFD440◆&r &l實體無交互&r", "", "Level C-7 是一具不定變換特性的非線性空間。各變化終點缺乏顯著相關性，唯一相同的要素是全時段覆蓋由純水構成的中雨。變化終點因人而異：在後室中出生或不具有前廳記憶的流浪者恆處於一片無邊際的夜間草原，而具有前廳記憶的流浪者將會處在一個其熟悉的前廳室外環境，通常其曾在對應環境中目睹過雨景。環境溫度、溼度等特性也會據此改變。", "", "雨一直下。先好好聽完這首歌。", "", "&a&l紀錄過的走法&r", "・等到音樂停下來", "・在屋簷下睡著", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.45623F7011A52222.title: "抵達 Level 707"
 	quest.07A03A259E8CB09F.title: "Level 708「永無白日」"
 	quest.07A03A259E8CB09F.quest_subtitle: "M.E.G. 層級檔案"
-	quest.07A03A259E8CB09F.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "太陽永遠停在地平線下的城市：高樓上的酒店房間、空停車場、無人居住的公寓。正午天空最亮，之後又暗下來。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.07A03A259E8CB09F.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "太陽永遠停在地平線下的城市：高樓上的酒店房間、空停車場、無人居住的公寓。正午天空最亮，之後又暗下來。", "", "天不會亮，也不會真的黑。窗外的路燈跟大樓一樣高。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.00B785AAAE3E804A.title: "抵達 Level 708"
 	quest.03D1E71A8BF7C284.title: "Level 709（尚無紀錄）"
 	quest.03D1E71A8BF7C284.quest_subtitle: "M.E.G. 層級檔案"
@@ -3015,27 +3015,27 @@
 	task.653E7C0E32C1A084.title: "抵達 Level 709"
 	quest.3B11DA8589307A2D.title: "Level 710「戒與荒域」"
 	quest.3B11DA8589307A2D.quest_subtitle: "M.E.G. 層級檔案"
-	quest.3B11DA8589307A2D.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "該層級為一枚半空中的銀色環戒，高高懸掛在一片謎團重重的廢墟上空。它的方位與海拔保持恆定不變，直徑超過400英尺，周長約四分之一英里。表面沒有能通過肉眼觀察到的動力系統，該環形物體如何保持浮空仍是一個未解之謎。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3B11DA8589307A2D.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "該層級為一枚半空中的銀色環戒，高高懸掛在一片謎團重重的廢墟上空。它的方位與海拔保持恆定不變，直徑超過400英尺，周長約四分之一英里。表面沒有能通過肉眼觀察到的動力系統，該環形物體如何保持浮空仍是一個未解之謎。", "", "銀色的圓環浮在廢墟上空。它想知道你會留下什麼。", "", "&a&l紀錄過的走法&r", "・環戒看夠了你的選擇，就會放你走", "・朝聖者之路石門上的雕刻，用手碰它", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.54D0CA0FDB9095BB.title: "抵達 Level 710"
 	quest.6FBB2C6BE6A70034.title: "Level 711「墮棄列島」"
 	quest.6FBB2C6BE6A70034.quest_subtitle: "M.E.G. 層級檔案"
-	quest.6FBB2C6BE6A70034.quest_desc: ["{image:backrooms:textures/card/7ceaf68a5e38.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l可能出現實體&r", "&#FE5040◆&r &l反常天氣活動&r", "", "Level 711由一個被熱帶淺海包圍的地域廣大的群島所構成。此層級的具體大小尚不明確，因為所有自Level 711中心離心行進200km以上的流浪者都再未返回。約有15,000座島嶼組成了這個群島，島嶼大小為50 m至3km不等。記錄到的最大的島嶼大小約為1.5 x 2km，最高海拔為250m。這些島嶼大多相當平坦多沙，但也伴生有一些海草和其他植被。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.6FBB2C6BE6A70034.quest_desc: ["{image:backrooms:textures/card/7ceaf68a5e38.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l可能出現實體&r", "&#FE5040◆&r &l反常天氣活動&r", "", "Level 711由一個被熱帶淺海包圍的地域廣大的群島所構成。此層級的具體大小尚不明確，因為所有自Level 711中心離心行進200km以上的流浪者都再未返回。約有15,000座島嶼組成了這個群島，島嶼大小為50 m至3km不等。記錄到的最大的島嶼大小約為1.5 x 2km，最高海拔為250m。這些島嶼大多相當平坦多沙，但也伴生有一些海草和其他植被。", "", "一萬五千座島，每一座都有沒開走的船或飛機。", "", "&a&l紀錄過的走法&r", "・大島的山洞，往最深處走", "・小型單引擎飛機的駕駛座", "・在船骸裡被水浸透的木板之間待著", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.5BEA876F032D41AE.title: "抵達 Level 711"
 	quest.6A61C3339EF9D352.title: "Level 712「鵡教徒原野」"
 	quest.6A61C3339EF9D352.quest_subtitle: "M.E.G. 層級檔案"
-	quest.6A61C3339EF9D352.quest_desc: ["{image:backrooms:textures/card/e46d168b0106.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l穩定&r", "&#F5B23D◆&r &l非藍鳥鵡主&r", "", "Level C-712 是一片永遠被薄霧籠罩的原野，地表形態表現為一個相對高度約為 50 米到 100 米，坡度較緩的山丘，近似於一個扁平的圓錐體。主要的植被是一種常見的青草和偶爾會單獨出現的樹木。該層級的樹木通常處於枯死狀態，其周邊也沒有落葉或是樹葉正在落下的的現象被觀察到。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.6A61C3339EF9D352.quest_desc: ["{image:backrooms:textures/card/e46d168b0106.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l穩定&r", "&#F5B23D◆&r &l非藍鳥鵡主&r", "", "Level C-712 是一片永遠被薄霧籠罩的原野，地表形態表現為一個相對高度約為 50 米到 100 米，坡度較緩的山丘，近似於一個扁平的圓錐體。主要的植被是一種常見的青草和偶爾會單獨出現的樹木。該層級的樹木通常處於枯死狀態，其周邊也沒有落葉或是樹葉正在落下的的現象被觀察到。", "", "往山上走。離山頂太遠，就會從另一邊走回來。", "", "&a&l紀錄過的走法&r", "・山頂向日葵田裡的那扇門", "・一直靠在枯樹旁邊", "・向鸚鵡大聲讚美 Jerry", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.6C211284DF372110.title: "抵達 Level 712"
 	quest.391764B7D1CF5085.title: "Level 713「事出他處」"
 	quest.391764B7D1CF5085.quest_subtitle: "M.E.G. 層級檔案"
-	quest.391764B7D1CF5085.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l可能不存在實體&r", "", "Level 713 表現為一個面積巨大的戶外環境，其面積可能為無限。層級中有眾多道路，鐵軌，運河及更多形式的通道，使得多種交通工具皆可通行。所有通路全部建造在茂密的森林或廣闊的平原中。所有道路的終點處都存在大量植物生長而將路擋住，它們也因此全部廢棄。許多道路上遍是小坑窪，大多都生長著花草或樹木。層級內其他運河的河床以及鐵軌亦如此，但生長的明顯更加茂盛。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.391764B7D1CF5085.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l可能不存在實體&r", "", "Level 713 表現為一個面積巨大的戶外環境，其面積可能為無限。層級中有眾多道路，鐵軌，運河及更多形式的通道，使得多種交通工具皆可通行。所有通路全部建造在茂密的森林或廣闊的平原中。所有道路的終點處都存在大量植物生長而將路擋住，它們也因此全部廢棄。許多道路上遍是小坑窪，大多都生長著花草或樹木。層級內其他運河的河床以及鐵軌亦如此，但生長的明顯更加茂盛。", "", "樹從柏油裡長出來。所有的路都沒有人走了。", "", "&a&l紀錄過的走法&r", "・灰色大樓的金屬門", "・靠近盛開的櫻花樹", "・窗戶全部釘死的屋子", "・像從城裡搬來的磚樓，白色的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.6444826EC8DEF556.title: "抵達 Level 713"
 	quest.1745070E60000DD4.title: "Level 714「未來放克電臺」"
 	quest.1745070E60000DD4.quest_subtitle: "M.E.G. 層級檔案"
-	quest.1745070E60000DD4.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "從佈局上看，Level 714由一個休息室組成，你將從那裡進入本層級。它通向一個長長的大廳，兩側有門，你可以進入錄音區和編輯區，這兩個地方是Level 714不可或缺的靈魂之地！大廳的入口處甚至有“未來放克廣播電臺”的標誌！", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1745070E60000DD4.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "從佈局上看，Level 714由一個休息室組成，你將從那裡進入本層級。它通向一個長長的大廳，兩側有門，你可以進入錄音區和編輯區，這兩個地方是Level 714不可或缺的靈魂之地！大廳的入口處甚至有“未來放克廣播電臺”的標誌！", "", "直播中。隨便坐，冰箱裡的都可以喝。", "", "&a&l紀錄過的走法&r", "・長廊盡頭「直播中」燈牌底下的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.504E16E3BB656D86.title: "抵達 Level 714"
 	quest.1791E3AB92FBAEE4.title: "Level 715「愈傷」"
 	quest.1791E3AB92FBAEE4.quest_subtitle: "M.E.G. 層級檔案"
-	quest.1791E3AB92FBAEE4.quest_desc: ["{image:backrooms:textures/card/0da13fb497c9.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l別自責了，&r", "&#CCA036◆&r &l這不怪你，&r", "&#CCA036◆&r &l沒事的&r", "", "Level 715並無固定描述，因報告中其佈局對每個進入該層級的流浪者均不同。然而，根據目擊記錄，其入口始終為一白色木門，但遺憾的是，在事件之後，如今已難甚至不可能再遭遇這一層級；任何踏入者都描述稱自己被置於某個類似於過往生活中場景的地方。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1791E3AB92FBAEE4.quest_desc: ["{image:backrooms:textures/card/0da13fb497c9.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l別自責了，&r", "&#CCA036◆&r &l這不怪你，&r", "&#CCA036◆&r &l沒事的&r", "", "Level 715並無固定描述，因報告中其佈局對每個進入該層級的流浪者均不同。然而，根據目擊記錄，其入口始終為一白色木門，但遺憾的是，在事件之後，如今已難甚至不可能再遭遇這一層級；任何踏入者都描述稱自己被置於某個類似於過往生活中場景的地方。", "", "你認得這個房間。蠟筆畫裡的小鎮，沒有人會傷害你。", "", "&a&l紀錄過的走法&r", "・好好待過一陣子之後，回到小時候的房間，站在地毯上", "・公園長椅旁那個溫柔的影子，陪它坐一會", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.0344CA88A2EE9DEA.title: "抵達 Level 715"
 	quest.6A1E607FB4360A06.title: "Level 716（尚無紀錄）"
 	quest.6A1E607FB4360A06.quest_subtitle: "M.E.G. 層級檔案"
@@ -3047,7 +3047,7 @@
 	task.1B32D49285C38FA4.title: "抵達 Level 717"
 	quest.772953FF676D82DE.title: "Level 718「澄澈藍天」"
 	quest.772953FF676D82DE.quest_subtitle: "M.E.G. 層級檔案"
-	quest.772953FF676D82DE.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "Level 718 表現為一片無垠的澄澈藍天，遠處散佈著零星的白雲。層級地面擁有強反射特性，其上覆蓋著一層類似水的透明液體，液體無法離開地面，由於厚度極薄，也無法以任何方式穿透。生物可以在液體上行走，其表面張力似乎能承載無限的重量。躺在地面上時，其觸感格外柔軟，就像一張稍硬的床，站立時則近似於某種木材。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.772953FF676D82DE.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "Level 718 表現為一片無垠的澄澈藍天，遠處散佈著零星的白雲。層級地面擁有強反射特性，其上覆蓋著一層類似水的透明液體，液體無法離開地面，由於厚度極薄，也無法以任何方式穿透。生物可以在液體上行走，其表面張力似乎能承載無限的重量。躺在地面上時，其觸感格外柔軟，就像一張稍硬的床，站立時則近似於某種木材。", "", "天空在頭上，也在腳下。不要待到忘記時間。", "", "&a&l紀錄過的走法&r", "・一直靠近發光的歷史學家", "・平原上那團白霧", "・待太久，藍天會把你換到別的地方", "・待太久", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.4046B045C4753908.title: "抵達 Level 718"
 	quest.1792D1DD03C6D21D.title: "Level 719（尚無紀錄）"
 	quest.1792D1DD03C6D21D.quest_subtitle: "M.E.G. 層級檔案"
@@ -3059,11 +3059,11 @@
 	task.63AA469CC626F77B.title: "抵達 Level 720"
 	quest.22FE533B052E61DC.title: "Level 721「小事」"
 	quest.22FE533B052E61DC.quest_subtitle: "M.E.G. 層級檔案"
-	quest.22FE533B052E61DC.quest_desc: ["{image:backrooms:textures/card/c07d36d2bc26.png width:210 height:28 align:center}", "", "&#B987D4◆&r &l不安全且不穩定&r", "&#B987D4◆&r &l未知實體數量&r", "&#B987D4◆&r &l文件被篡改&r", "", "Level 721是一間單人房，形同孩子的臥室，其中有各種各樣的雜物，如玩具、備用衣物，以及各種傢俱。房間牆壁漆深藍色油漆，地板為橡木所制；房間內設有一個衣櫃，內有多件衣物，均為青少年男性型號；有一張床，上覆兩層床單及一張毯子；此外，房間內還有大量書架，擺滿玩具及書本，但均無法辨識這些物品的具體特徵，特別是書本，內部都沒有文字。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.22FE533B052E61DC.quest_desc: ["{image:backrooms:textures/card/c07d36d2bc26.png width:210 height:28 align:center}", "", "&#B987D4◆&r &l不安全且不穩定&r", "&#B987D4◆&r &l未知實體數量&r", "&#B987D4◆&r &l文件被篡改&r", "", "Level 721是一間單人房，形同孩子的臥室，其中有各種各樣的雜物，如玩具、備用衣物，以及各種傢俱。房間牆壁漆深藍色油漆，地板為橡木所制；房間內設有一個衣櫃，內有多件衣物，均為青少年男性型號；有一張床，上覆兩層床單及一張毯子；此外，房間內還有大量書架，擺滿玩具及書本，但均無法辨識這些物品的具體特徵，特別是書本，內部都沒有文字。", "", "孩子的房間，沒有窗戶。書架上的書都沒有字。", "", "&a&l紀錄過的走法&r", "・孩子房間的木門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.49A1126DC4CA6077.title: "抵達 Level 721"
 	quest.48687B1A0488B6F4.title: "Level 722「人心淵惡」"
 	quest.48687B1A0488B6F4.quest_subtitle: "M.E.G. 層級檔案"
-	quest.48687B1A0488B6F4.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 722 一度被認為是一個僅存在於理論上的層級，而唯一證實其存在的是，該層級曾無法進入的單一入口；此情況持續至 2023 年 3 月 15 日，之後此層的入口被發現神秘開啟。本層級的外觀呈現為一座極其龐大的宅邸內部，其內傢俱和裝飾都寥寥無幾，連色彩都極為寡淡。總體而言，宅邸內為室溫（有少數例外），全層光線均勻，且並無可見光源。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.48687B1A0488B6F4.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 722 一度被認為是一個僅存在於理論上的層級，而唯一證實其存在的是，該層級曾無法進入的單一入口；此情況持續至 2023 年 3 月 15 日，之後此層的入口被發現神秘開啟。本層級的外觀呈現為一座極其龐大的宅邸內部，其內傢俱和裝飾都寥寥無幾，連色彩都極為寡淡。總體而言，宅邸內為室溫（有少數例外），全層光線均勻，且並無可見光源。", "", "&c每一間特別的房間都是一種罪。&r空白的那間最安全。", "", "&a&l紀錄過的走法&r", "・走廊邊一扇白色的門", "・拉下沒有用途的機器上的拉桿", "・畫裡的畫家伸出手，握住它", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.68B3469211461B8A.title: "抵達 Level 722"
 	quest.630302D6D3554561.title: "Level 723（尚無紀錄）"
 	quest.630302D6D3554561.quest_subtitle: "M.E.G. 層級檔案"
@@ -3075,11 +3075,11 @@
 	task.4955EC68F612D23E.title: "抵達 Level 724"
 	quest.17109929E4E3B5B9.title: "Level 725「光明與黑暗」"
 	quest.17109929E4E3B5B9.quest_subtitle: "M.E.G. 層級檔案"
-	quest.17109929E4E3B5B9.quest_desc: ["{image:backrooms:textures/card/78c489445f82.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l心理性折磨&r", "&#CCA036◆&r &l現實扭曲構造&r", "&#CCA036◆&r &l欺騙性影響&r", "", "由鏡子構成的房間與走廊，會照出你受傷的模樣。有些鏡面不是固態，後面只有虛無。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.17109929E4E3B5B9.quest_desc: ["{image:backrooms:textures/card/78c489445f82.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l心理性折磨&r", "&#CCA036◆&r &l現實扭曲構造&r", "&#CCA036◆&r &l欺騙性影響&r", "", "由鏡子構成的房間與走廊，會照出你受傷的模樣。有些鏡面不是固態，後面只有虛無。", "", "六面都是鏡子。&c先確認倒影有跟著你動。&r", "", "&a&l紀錄過的走法&r", "・會起漣漪的鏡子：大多只通往另一間更破的鏡室", "・裂開的鏡壁，手能伸進去", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.3BB4BCD3304B4A92.title: "抵達 Level 725"
 	quest.75953390FD5BD99B.title: "Level 726「只是一間普通的客廳」"
 	quest.75953390FD5BD99B.quest_subtitle: "M.E.G. 層級檔案"
-	quest.75953390FD5BD99B.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 726 是一個小型層級（約 218 平方英尺），只有唯一一間房間。房間裡點綴著幾把椅子、一面咖啡桌、一張毛毯、一個壁爐，以及兩扇窗戶，窗外是樹林景象。我進入該層級之後，親眼看著窗外的樹葉由綠轉紅，也看見大雪紛飛，一如前廳所見。我覺得這裡的時間流速與前廳有異，但無從證明，只知道窗外日夜的交替與我的手錶一致。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.75953390FD5BD99B.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 726 是一個小型層級（約 218 平方英尺），只有唯一一間房間。房間裡點綴著幾把椅子、一面咖啡桌、一張毛毯、一個壁爐，以及兩扇窗戶，窗外是樹林景象。我進入該層級之後，親眼看著窗外的樹葉由綠轉紅，也看見大雪紛飛，一如前廳所見。我覺得這裡的時間流速與前廳有異，但無從證明，只知道窗外日夜的交替與我的手錶一致。", "", "只是一間普通的客廳。真的。", "", "&a&l紀錄過的走法&r", "・客廳的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.68292CAF323225E4.title: "抵達 Level 726"
 	quest.474FEB063F140E53.title: "Level 727（尚無紀錄）"
 	quest.474FEB063F140E53.quest_subtitle: "M.E.G. 層級檔案"
@@ -3091,15 +3091,15 @@
 	task.4CC755168B5DA710.title: "抵達 Level 728"
 	quest.330A1D0FC7D626D1.title: "Level 729「星期一」"
 	quest.330A1D0FC7D626D1.quest_subtitle: "M.E.G. 層級檔案"
-	quest.330A1D0FC7D626D1.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不穩定&r", "&#F9823E◆&r &l中量實體&r", "", "Level 729由無限的方形房間組成。每個房間都有一張單桌和塗上了純色的牆壁。通常來說，居住在這些房間中的是與吉姆·戴維斯創作的美國動漫中的角色“加菲貓”類似的實體。這些實體不會承認流浪者的存在，並且會一遍又一遍地重複相同的動作，模仿能在加菲貓漫畫中找到的動作。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.330A1D0FC7D626D1.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不穩定&r", "&#F9823E◆&r &l中量實體&r", "", "Level 729由無限的方形房間組成。每個房間都有一張單桌和塗上了純色的牆壁。通常來說，居住在這些房間中的是與吉姆·戴維斯創作的美國動漫中的角色“加菲貓”類似的實體。這些實體不會承認流浪者的存在，並且會一遍又一遍地重複相同的動作，模仿能在加菲貓漫畫中找到的動作。", "", "今天是星期一。&c小聲一點，牆壁有耳。&r", "", "&a&l紀錄過的走法&r", "・單色牆上一扇白色的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.5777FC006049BD58.title: "抵達 Level 729"
 	quest.47751BE12778EEA7.title: "Level 730「我們一路走來」"
 	quest.47751BE12778EEA7.quest_subtitle: "M.E.G. 層級檔案"
-	quest.47751BE12778EEA7.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "Level 730 內是一條風景如畫的徒步小徑。天色永遠在凌晨時分，溫度是清爽的 24°C/75°F。不知名的鳥兒一路上伴你鳴唱。深吸一口氣，然後呼出。放鬆片刻吧；呼吸。你很好。你就在這兒。你很安全。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.47751BE12778EEA7.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "Level 730 內是一條風景如畫的徒步小徑。天色永遠在凌晨時分，溫度是清爽的 24°C/75°F。不知名的鳥兒一路上伴你鳴唱。深吸一口氣，然後呼出。放鬆片刻吧；呼吸。你很好。你就在這兒。你很安全。", "", "天快亮了，一直都快亮了。沿著圍籬走就好。", "", "&a&l紀錄過的走法&r", "・走到心裡的傷好了為止", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.571D6E14460BDE1C.title: "抵達 Level 730"
 	quest.4CE6A87BC62DF481.title: "Level 731「出口受阻//艙室工廠日誌」"
 	quest.4CE6A87BC62DF481.quest_subtitle: "M.E.G. 層級檔案"
-	quest.4CE6A87BC62DF481.quest_desc: ["{image:backrooms:textures/card/6c61ce7c73d1.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l已毀滅&r", "&#CCA036◆&r &l無物質&r", "&#CCA036◆&r &l信息未探明&r", "", "位置不明。U.E.C. 的數據庫已被抹除。其餘一切細節亦均被隱匿。相關信息被有意壓制——數名叛逃者聲稱對 Level 731 一無所知，而那些瞭解該空間情況的人，則證實了“舉報就會遭到懲處”的說法。所有涉及“731/X 事件”的人員均推定已陣亡（見附件文件）。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4CE6A87BC62DF481.quest_desc: ["{image:backrooms:textures/card/6c61ce7c73d1.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l已毀滅&r", "&#CCA036◆&r &l無物質&r", "&#CCA036◆&r &l信息未探明&r", "", "位置不明。U.E.C. 的數據庫已被抹除。其餘一切細節亦均被隱匿。相關信息被有意壓制——數名叛逃者聲稱對 Level 731 一無所知，而那些瞭解該空間情況的人，則證實了“舉報就會遭到懲處”的說法。所有涉及“731/X 事件”的人員均推定已陣亡（見附件文件）。", "", "&c出口受阻。&r最後一篇日誌沒有寫完。", "", "&a&l紀錄過的走法&r", "・出口受阻。以前南翼的艙門通往 Level 76 和 Level 11", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.78713745254D91FB.title: "抵達 Level 731"
 	quest.70D33553D38B50F8.title: "Level 732（尚無紀錄）"
 	quest.70D33553D38B50F8.quest_subtitle: "M.E.G. 層級檔案"
@@ -3115,7 +3115,7 @@
 	task.2748993BAFABDA88.title: "抵達 Level 734"
 	quest.3DAFA21AFF8B0275.title: "Level 735「寂靜海」"
 	quest.3DAFA21AFF8B0275.quest_subtitle: "M.E.G. 層級檔案"
-	quest.3DAFA21AFF8B0275.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 735內部具備無可計數的島嶼，這些島嶼基本相同，且互相之間的確切距離並不明晰。層級內部的光照程度大致被鎖定在航海曙暮光這一級別上。然而，進入層級者對光照強度的感知互不相同，從民用曙暮光到天文曙暮光的區間皆有人報告過。這種異常往常被誤認為是該層級內具備的可以誘發認知影響的效應導致的。這解釋了各個人類個體之間對Level 735的感受的不同。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3DAFA21AFF8B0275.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 735內部具備無可計數的島嶼，這些島嶼基本相同，且互相之間的確切距離並不明晰。層級內部的光照程度大致被鎖定在航海曙暮光這一級別上。然而，進入層級者對光照強度的感知互不相同，從民用曙暮光到天文曙暮光的區間皆有人報告過。這種異常往常被誤認為是該層級內具備的可以誘發認知影響的效應導致的。這解釋了各個人類個體之間對Level 735的感受的不同。", "", "海水是甜的，海面沒有聲音。暴風雨來之前先上岸。", "", "&a&l紀錄過的走法&r", "・有些島的水面下有開口，游進去，走到碎石洞的最底", "・有些島的水面下有開口", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.0CA4DAD6C1DC2519.title: "抵達 Level 735"
 	quest.63385B3B4C37E82A.title: "Level 736（尚無紀錄）"
 	quest.63385B3B4C37E82A.quest_subtitle: "M.E.G. 層級檔案"
@@ -3123,7 +3123,7 @@
 	task.4808680488582068.title: "抵達 Level 736"
 	quest.0D66016E0A6925C5.title: "Level 737「金丘永恆」"
 	quest.0D66016E0A6925C5.quest_subtitle: "M.E.G. 層級檔案"
-	quest.0D66016E0A6925C5.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l逃離 - 3/5&r", "&#F9823E◆&r &l難以逃離&r", "&#F9823E◆&r &l環境 - 5/5&r", "", "由細膩金沙構成的無垠沙漠，被一顆類似太陽的天體烤到極端高溫。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0D66016E0A6925C5.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l逃離 - 3/5&r", "&#F9823E◆&r &l難以逃離&r", "&#F9823E◆&r &l環境 - 5/5&r", "", "由細膩金沙構成的無垠沙漠，被一顆類似太陽的天體烤到極端高溫。", "", "&c七百三十七度。&r金子多得帶不走，太陽重得躲不掉。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.10305E86E2190EA7.title: "抵達 Level 737"
 	quest.4E49684F859F6B4D.title: "Level 738（尚無紀錄）"
 	quest.4E49684F859F6B4D.quest_subtitle: "M.E.G. 層級檔案"
@@ -3175,11 +3175,11 @@
 	task.1B5BD086D090DDCE.title: "抵達 Level 749"
 	quest.1026DB7B85D8FB18.title: "Level 750「寰宇夜店」"
 	quest.1026DB7B85D8FB18.quest_subtitle: "M.E.G. 層級檔案"
-	quest.1026DB7B85D8FB18.quest_desc: ["{image:backrooms:textures/card/095a68e9c73e.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不穩定&r", "&#CCA036◆&r &l精神危害&r", "", "一間燈光絢麗、電子樂不停的夜店。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1026DB7B85D8FB18.quest_desc: ["{image:backrooms:textures/card/095a68e9c73e.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不穩定&r", "&#CCA036◆&r &l精神危害&r", "", "一間燈光絢麗、電子樂不停的夜店。", "", "音樂不會停。喝一杯，跳一支，記得喝水。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.0B25E4BA49EFD224.title: "抵達 Level 750"
 	quest.30C10B27D2B76080.title: "Level 751「一切逝在川中之物。」"
 	quest.30C10B27D2B76080.quest_subtitle: "M.E.G. 層級檔案"
-	quest.30C10B27D2B76080.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "七歲的我，站在原地——睜眼四顧心茫然，不幸地對我將為何物毫無準備——是一縷十月之門前的無知無邪的靈魂，亦是漸飾火紅的葉片。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.30C10B27D2B76080.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "七歲的我，站在原地——睜眼四顧心茫然，不幸地對我將為何物毫無準備——是一縷十月之門前的無知無邪的靈魂，亦是漸飾火紅的葉片。", "", "十月的晚上，流水把楓葉帶走了。閣樓的床鋪好了。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.5D9B825EF7B6A12E.title: "抵達 Level 751"
 	quest.74D0FD08176163EB.title: "Level 752（尚無紀錄）"
 	quest.74D0FD08176163EB.quest_subtitle: "M.E.G. 層級檔案"
@@ -3195,11 +3195,11 @@
 	task.2EDE7B1B3B008346.title: "抵達 Level 754"
 	quest.7CBB0274ACF9EC3E.title: "Level 755「藜麥的房間」"
 	quest.7CBB0274ACF9EC3E.quest_subtitle: "M.E.G. 層級檔案"
-	quest.7CBB0274ACF9EC3E.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "我的——不，藜麥的房間是一處沒有真實固定形態、結構或大小的空間。這兒的一切基本上都是由我創造。一般這裡是我的工作室！一間漂亮的工作室，裡面有個麥克風，和一張藍色天空的海報，以防我忘了它長什麼樣。如果我沒有去使用這房間，這兒就僅僅是一處無限的白色空間，沒有任何可見表面。但我可不喜歡看它這樣，讓我感到不舒服。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7CBB0274ACF9EC3E.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "我的——不，藜麥的房間是一處沒有真實固定形態、結構或大小的空間。這兒的一切基本上都是由我創造。一般這裡是我的工作室！一間漂亮的工作室，裡面有個麥克風，和一張藍色天空的海報，以防我忘了它長什麼樣。如果我沒有去使用這房間，這兒就僅僅是一處無限的白色空間，沒有任何可見表面。但我可不喜歡看它這樣，讓我感到不舒服。", "", "全白的房間裡有一個只為你開的節目。請鼓掌。", "", "&a&l紀錄過的走法&r", "・一扇你自己想像出來、慢慢變成實體的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.49FBE983407FE48F.title: "抵達 Level 755"
 	quest.75557A887BE4E216.title: "Level 756「大島上只生活着一頭牛。」"
 	quest.75557A887BE4E216.quest_subtitle: "M.E.G. 層級檔案"
-	quest.75557A887BE4E216.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l無敵意實體&r", "", "Level 756 是懸浮於彌霧虛空中的八座小島之集合。構成島嶼的草地上，點綴著稀疏的橡樹。中島之大不及一個城區，其周圍環繞七座小島，如車輪輻條般交聯著搖晃的木橋。尚不清楚彌霧虛空其底如何，亦不曉遠處是否存在其他島嶼，然迄今未見有。一段重複且扭曲的鋼琴旋律，始終遍奏在此層級裡。據旅行者報告，這能使他們平靜。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.75557A887BE4E216.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l無敵意實體&r", "", "Level 756 是懸浮於彌霧虛空中的八座小島之集合。構成島嶼的草地上，點綴著稀疏的橡樹。中島之大不及一個城區，其周圍環繞七座小島，如車輪輻條般交聯著搖晃的木橋。尚不清楚彌霧虛空其底如何，亦不曉遠處是否存在其他島嶼，然迄今未見有。一段重複且扭曲的鋼琴旋律，始終遍奏在此層級裡。據旅行者報告，這能使他們平靜。", "", "大島上只生活著一頭牛。", "", "&a&l紀錄過的走法&r", "・躺在草地上睡一覺", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.658680C637DE411B.title: "抵達 Level 756"
 	quest.14ED8D9BFB553C75.title: "Level 757（尚無紀錄）"
 	quest.14ED8D9BFB553C75.quest_subtitle: "M.E.G. 層級檔案"
@@ -3255,15 +3255,15 @@
 	task.2D0522B75D25A7D4.title: "抵達 Level 769"
 	quest.791CBBAE6244347A.title: "Level 770"
 	quest.791CBBAE6244347A.quest_subtitle: "M.E.G. 層級檔案"
-	quest.791CBBAE6244347A.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l環境危害&r", "&#CC3733◆&r &l極度不宜居&r", "&#CC3733◆&r &l潛在異常實體&r", "", "解放數據庫的機密文件，加載不出正文。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.791CBBAE6244347A.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l環境危害&r", "&#CC3733◆&r &l極度不宜居&r", "&#CC3733◆&r &l潛在異常實體&r", "", "解放數據庫的機密文件，加載不出正文。", "", "沿著石階繞上錫拉山，山頂的水晶會問你想去哪裡。", "", "&a&l紀錄過的走法&r", "・錫拉山頂的水晶：碰它，選一座天堂", "・錫拉山頂的水晶", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.1BA6EE0F261A8DDC.title: "抵達 Level 770"
 	quest.507D49EF36D6451C.title: "Level 771"
 	quest.507D49EF36D6451C.quest_subtitle: "M.E.G. 層級檔案"
-	quest.507D49EF36D6451C.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l神聖土地&r", "&#33CCB3◆&r &l神聖實體&r", "&#33CCB3◆&r &l神聖生態&r", "", "半徑約 10 公里、形狀像漏斗的巨大島嶼，中央是長滿植物、有動物棲息的平原，正上方漂浮著一座浮空島。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.507D49EF36D6451C.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l神聖土地&r", "&#33CCB3◆&r &l神聖實體&r", "&#33CCB3◆&r &l神聖生態&r", "", "半徑約 10 公里、形狀像漏斗的巨大島嶼，中央是長滿植物、有動物棲息的平原，正上方漂浮著一座浮空島。", "", "紫花、城堡、很清的海。每一顆寶珠通往一座天堂。", "", "&a&l紀錄過的走法&r", "・古廟前廳的紫色寶珠", "・古城廢墟中央的淺藍色寶珠", "・城堡花園迷宮正中間的綠色寶珠", "・南邊海底的大洞，潛到最深", "・海面下用白磁磚砌成的通道", "・古廟聖間裡的彩虹色寶珠", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.326CFEA6922713BB.title: "抵達 Level 771"
 	quest.18F2329F3CDC09AA.title: "Level 772"
 	quest.18F2329F3CDC09AA.quest_subtitle: "M.E.G. 層級檔案"
-	quest.18F2329F3CDC09AA.quest_desc: ["{image:backrooms:textures/card/b313ec7475bc.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l信息危害&r", "&#CCCCCC◆&r &l極不穩定&r", "&#CCCCCC◆&r &l環境突變&r", "", "Paradise 772表現為一片無盡的平坦場景，其中隨機分佈著幾盞完全一樣的路燈。一片壓抑而漆黑的天空籠罩著目光所及之處，讓整個場景陷入永夜。天空的黑暗，加上詭異的寂靜，一次性影響著你五感中的兩種，由此，不安、偏執的心緒縈繞著你。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.18F2329F3CDC09AA.quest_desc: ["{image:backrooms:textures/card/b313ec7475bc.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l信息危害&r", "&#CCCCCC◆&r &l極不穩定&r", "&#CCCCCC◆&r &l環境突變&r", "", "Paradise 772表現為一片無盡的平坦場景，其中隨機分佈著幾盞完全一樣的路燈。一片壓抑而漆黑的天空籠罩著目光所及之處，讓整個場景陷入永夜。天空的黑暗，加上詭異的寂靜，一次性影響著你五感中的兩種，由此，不安、偏執的心緒縈繞著你。", "", "&c五場考驗。&r從路燈走到神廟，中間不能放棄。", "", "&a&l紀錄過的走法&r", "・五場考驗的最後：神廟盡頭的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.7D8B4EAEC67B61EB.title: "抵達 Level 772"
 	quest.7EFBC7204042B0DC.title: "Level 773（尚無紀錄）"
 	quest.7EFBC7204042B0DC.quest_subtitle: "M.E.G. 層級檔案"
@@ -3283,7 +3283,7 @@
 	task.435E64E61775577B.title: "抵達 Level 776"
 	quest.0F78387755DD0093.title: "Level 777「機遇遊戲」"
 	quest.0F78387755DD0093.quest_subtitle: "M.E.G. 層級檔案"
-	quest.0F78387755DD0093.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 777是一條賭場林立的街道。街道本身長度頗短，僅有14公里長。建築物從頭到尾列滿了整條街道的兩邊。這裡沒有小巷，並且任何嘗試通過翻越建築以前往另一側的行為均以失敗告終。所有建築都能夠進入，並且它們的內部面積都顯著大於建築表面的尺寸。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0F78387755DD0093.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Level 777是一條賭場林立的街道。街道本身長度頗短，僅有14公里長。建築物從頭到尾列滿了整條街道的兩邊。這裡沒有小巷，並且任何嘗試通過翻越建築以前往另一側的行為均以失敗告終。所有建築都能夠進入，並且它們的內部面積都顯著大於建築表面的尺寸。", "", "十四公里的賭場街。&6莊家永遠比你有時間。&r", "", "&a&l紀錄過的走法&r", "・大廳深處的電梯", "・在三巨頭的賭場贏一把", "・紫色布幕後面的塔羅牌房間", "・故障的輪盤", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.2A517550FD50DAFE.title: "抵達 Level 777"
 	quest.72DEEF1B8E200761.title: "Level 778（尚無紀錄）"
 	quest.72DEEF1B8E200761.quest_subtitle: "M.E.G. 層級檔案"
@@ -3331,11 +3331,11 @@
 	task.3FB19B7DD04DA96E.title: "抵達 Level 788"
 	quest.4BBEA3F8119DF04A.title: "Level 789「爲何六害怕七」"
 	quest.4BBEA3F8119DF04A.quest_subtitle: "M.E.G. 層級檔案"
-	quest.4BBEA3F8119DF04A.quest_desc: ["{image:backrooms:textures/card/095a68e9c73e.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不穩定&r", "&#CCA036◆&r &l精神危害&r", "", "Level 789的物理外觀類似於一座專門展出數學藝術品的現代美術館。展品包括：複雜幾何多面體、分形藝術、數學視錯覺、藝術曲線、平面密鋪/平面對稱性演示和對一些數學常數的藝術化表達，例如黃金比例。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4BBEA3F8119DF04A.quest_desc: ["{image:backrooms:textures/card/095a68e9c73e.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不穩定&r", "&#CCA036◆&r &l精神危害&r", "", "Level 789的物理外觀類似於一座專門展出數學藝術品的現代美術館。展品包括：複雜幾何多面體、分形藝術、數學視錯覺、藝術曲線、平面密鋪/平面對稱性演示和對一些數學常數的藝術化表達，例如黃金比例。", "", "因為 7 8 9。算錯的展廳不要進去。", "", "&a&l紀錄過的走法&r", "・撕開大型的紙多面體", "・數位展品的螢幕", "・數學錯誤空間", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.4F38184531A46ED2.title: "抵達 Level 789"
 	quest.2783D21B2F3B52FB.title: "Level 790「在劫難逃」"
 	quest.2783D21B2F3B52FB.quest_subtitle: "M.E.G. 層級檔案"
-	quest.2783D21B2F3B52FB.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l環境危害&r", "&#CC3733◆&r &l極度不宜居&r", "&#CC3733◆&r &l潛在異常實體&r", "", "Level 790是一座被雪覆蓋的城鎮，每天颳起的暴風雪會使這些雪不斷補充。雖然這裡的房屋呈現出老式英國石磚建築的樣貌，但它們都具備現代風格的裝潢與電器。例如雙開玻璃窗、中央供暖、供水和供電。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2783D21B2F3B52FB.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l環境危害&r", "&#CC3733◆&r &l極度不宜居&r", "&#CC3733◆&r &l潛在異常實體&r", "", "Level 790是一座被雪覆蓋的城鎮，每天颳起的暴風雪會使這些雪不斷補充。雖然這裡的房屋呈現出老式英國石磚建築的樣貌，但它們都具備現代風格的裝潢與電器。例如雙開玻璃窗、中央供暖、供水和供電。", "", "下雪的英國小鎮。&c這裡的每一件意外都是衝著你來的。&r", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.62C9DF0AD6BAAA17.title: "抵達 Level 790"
 	quest.131CE92D125B1D22.title: "Level 791（尚無紀錄）"
 	quest.131CE92D125B1D22.quest_subtitle: "M.E.G. 層級檔案"
@@ -3363,7 +3363,7 @@
 	task.4782BD81B98EA9BC.title: "抵達 Level 796"
 	quest.7DF728627884ECBE.title: "Level 797「少有人走的路」"
 	quest.7DF728627884ECBE.quest_subtitle: "M.E.G. 層級檔案"
-	quest.7DF728627884ECBE.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l安全&r", "&#33CCB3◆&r &l長期聚居地&r", "&#33CCB3◆&r &l無有害實體&r", "", "Level 797 看似是一條覆有大量植被的石路。正如上文所述，路邊有數塊岩石，部分岩石上有石窟，流浪者可以通過這些石窟前往其他層級。路邊的森林茂密且缺少相關信息，最好避開以免受到植被可能產生的不利影響。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7DF728627884ECBE.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l安全&r", "&#33CCB3◆&r &l長期聚居地&r", "&#33CCB3◆&r &l無有害實體&r", "", "Level 797 看似是一條覆有大量植被的石路。正如上文所述，路邊有數塊岩石，部分岩石上有石窟，流浪者可以通過這些石窟前往其他層級。路邊的森林茂密且缺少相關信息，最好避開以免受到植被可能產生的不利影響。", "", "碎石路旁的岩壁上全是洞，每一個都通往別的地方。", "", "&a&l紀錄過的走法&r", "・岩壁上被植物蓋住的洞。每一個通往不同的地方", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.2C42BAB0BD025A13.title: "抵達 Level 797"
 	quest.72F1C99246B5F2C6.title: "Level 798（尚無紀錄）"
 	quest.72F1C99246B5F2C6.quest_subtitle: "M.E.G. 層級檔案"
@@ -3371,7 +3371,7 @@
 	task.0F57CF6C4CB54FCE.title: "抵達 Level 798"
 	quest.4D4519324AADACE1.title: "Level 799「賽列妮與她的回憶」"
 	quest.4D4519324AADACE1.quest_subtitle: "M.E.G. 層級檔案"
-	quest.4D4519324AADACE1.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 799被假定為由無限組類似於能在科研設施內找到的房間組成。該層級內的房間有相當類似的樣式，總是有著白色塑料地磚，乾燥的白色牆面，還有各色放置於層壓板檯面的科學儀器。 詭異的是, 許多儀器都印有U.E.C.與後室機器人科技的標誌。然而，鑑於這似乎無盡的房間內的設備都帶有這些團體的標誌，目前只得假定這是該層級的自然現象而非由上述團體的人員攜帶進入此層級。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4D4519324AADACE1.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 799被假定為由無限組類似於能在科研設施內找到的房間組成。該層級內的房間有相當類似的樣式，總是有著白色塑料地磚，乾燥的白色牆面，還有各色放置於層壓板檯面的科學儀器。 詭異的是, 許多儀器都印有U.E.C.與後室機器人科技的標誌。然而，鑑於這似乎無盡的房間內的設備都帶有這些團體的標誌，目前只得假定這是該層級的自然現象而非由上述團體的人員攜帶進入此層級。", "", "堆滿舊電腦的倉庫。有一張椅子，面對著玻璃。", "", "&a&l紀錄過的走法&r", "・倉庫外牆生鏽的門", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.5DEB186994E56EAF.title: "抵達 Level 799"
 	quest.7B10B8E2CE731617.title: "Level 800（尚無紀錄）"
 	quest.7B10B8E2CE731617.quest_subtitle: "M.E.G. 層級檔案"
