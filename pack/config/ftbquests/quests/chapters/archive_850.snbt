@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "5BE3B6A9FACB32B1"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:playground_teal" }
 			shape: "circle"
 			x: 0.0d
 			y: 0.0d
@@ -34,7 +34,7 @@
 		}
 		{
 			id: "5656EF02357DDF6C"
-			icon: { id: "backrooms:mall_shutter" }
+			icon: { id: "backrooms:final_sale_sign" }
 			shape: "circle"
 			x: 3.0d
 			y: 0.0d
@@ -45,7 +45,7 @@
 		}
 		{
 			id: "7FB5F43EF4C0AB2E"
-			icon: { id: "minecraft:black_concrete" }
+			icon: { id: "backrooms:panel_351" }
 			shape: "circle"
 			x: 4.5d
 			y: 0.0d
@@ -56,7 +56,7 @@
 		}
 		{
 			id: "2C1D43884C04AE86"
-			icon: { id: "minecraft:oak_door" }
+			icon: { id: "backrooms:scorched_yellow" }
 			shape: "circle"
 			x: 6.0d
 			y: 0.0d
@@ -111,7 +111,7 @@
 		}
 		{
 			id: "7A69A9D5EC811811"
-			icon: { id: "minecraft:stone_bricks" }
+			icon: { id: "backrooms:tom_poster" }
 			shape: "circle"
 			x: 13.5d
 			y: 0.0d
@@ -166,7 +166,7 @@
 		}
 		{
 			id: "4E6B8FB11D31220D"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:caravan_shell" }
 			shape: "circle"
 			x: 6.0d
 			y: 1.75d
@@ -298,7 +298,7 @@
 		}
 		{
 			id: "42BADDF3D3CBEAE2"
-			icon: { id: "backrooms:office_carpet" }
+			icon: { id: "minecraft:tall_grass" }
 			shape: "circle"
 			x: 9.0d
 			y: 3.5d
@@ -320,7 +320,7 @@
 		}
 		{
 			id: "083DF0406A26209A"
-			icon: { id: "backrooms:yellow_wallpaper" }
+			icon: { id: "backrooms:kunomo_fruit" }
 			shape: "circle"
 			x: 12.0d
 			y: 3.5d
@@ -430,7 +430,7 @@
 		}
 		{
 			id: "303E033F1F707D7E"
-			icon: { id: "minecraft:oak_sapling" }
+			icon: { id: "backrooms:diatomite" }
 			shape: "circle"
 			x: 12.0d
 			y: 5.25d
@@ -452,7 +452,7 @@
 		}
 		{
 			id: "52E394FEAC75817F"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:ticket_sign" }
 			shape: "circle"
 			x: 0.0d
 			y: 7.0d
@@ -551,7 +551,7 @@
 		}
 		{
 			id: "30118D3913350D0E"
-			icon: { id: "minecraft:black_concrete" }
+			icon: { id: "backrooms:aurora_green" }
 			shape: "circle"
 			x: 13.5d
 			y: 7.0d

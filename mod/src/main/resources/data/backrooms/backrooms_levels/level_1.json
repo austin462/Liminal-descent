@@ -97,7 +97,8 @@
     {
       "how": "noclip",
       "to": "backrooms:level_817",
-      "desc": "切入一個裝滿廢金屬的板條箱"
+      "desc": "切入一個裝滿廢金屬的板條箱",
+      "weight": 4
     }
   ]
 }

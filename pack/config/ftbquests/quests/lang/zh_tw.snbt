@@ -3379,7 +3379,7 @@
 	task.33303556232C69AA.title: "抵達 Level 800"
 	quest.3D936D9D40D412D4.title: "Level 801「一段你曾擁有的記憶」"
 	quest.3D936D9D40D412D4.quest_subtitle: "M.E.G. 層級檔案"
-	quest.3D936D9D40D412D4.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "記住。記住你的人生。你曾擁有的朋友，你住過的街區。她的房子。你最後一次見到家人的時候。現在，別再想了。你在這裡。此刻。永遠地重溫那些記憶。你看到了嗎？你在想他們在哪兒嗎？我知道你愛他們，你離他們那麼近。想想你與他們一起做過的事，想想你與他們共度的時光。他們已經不在這裡了，對吧？他們現在來到了你們的人生，你被困在這裡之前的人生…", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3D936D9D40D412D4.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "記住。記住你的人生。你曾擁有的朋友，你住過的街區。她的房子。你最後一次見到家人的時候。現在，別再想了。你在這裡。此刻。永遠地重溫那些記憶。你看到了嗎？你在想他們在哪兒嗎？我知道你愛他們，你離他們那麼近。想想你與他們一起做過的事，想想你與他們共度的時光。他們已經不在這裡了，對吧？他們現在來到了你們的人生，你被困在這裡之前的人生…", "", "一切都跟你家附近一樣，只是都是塑膠做的。房子打開來是空殼。不要一直盯著你想不起來的那塊綠色。", "", "&a&l紀錄過的走法&r", "・沒有任何出口的紀錄", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.3040C44875C35F46.title: "抵達 Level 801"
 	quest.79BD8C6536278FD1.title: "Level 802（尚無紀錄）"
 	quest.79BD8C6536278FD1.quest_subtitle: "M.E.G. 層級檔案"
@@ -3403,11 +3403,11 @@
 	task.7411933B44EBD104.title: "抵達 Level 806"
 	quest.11B4C7151F2D69E6.title: "Level 807「污浸廢壤」"
 	quest.11B4C7151F2D69E6.quest_subtitle: "M.E.G. 層級檔案"
-	quest.11B4C7151F2D69E6.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l安全&r", "&#33CCB3◆&r &l長期聚居地&r", "&#33CCB3◆&r &l無有害實體&r", "", "Level 807是後室中最安全的層級之一。然而，此層級存在非歐幾何性質，若沿直線持續前行，流浪者終將回到原處。儘管如此，流浪者在層級內迷路的幾率卻近乎為零，這是因為層級相對較小，據估計面積不足200平方千米。該層級始終遵循24小時的晝夜循環，天空中有一顆與前廳相仿的太陽，但卻不見月亮的蹤影。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.11B4C7151F2D69E6.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l安全&r", "&#33CCB3◆&r &l長期聚居地&r", "&#33CCB3◆&r &l無有害實體&r", "", "Level 807是後室中最安全的層級之一。然而，此層級存在非歐幾何性質，若沿直線持續前行，流浪者終將回到原處。儘管如此，流浪者在層級內迷路的幾率卻近乎為零，這是因為層級相對較小，據估計面積不足200平方千米。該層級始終遵循24小時的晝夜循環，天空中有一顆與前廳相仿的太陽，但卻不見月亮的蹤影。", "", "安全的松林，地底下全是礦。每天會下一到三場雨。找猴麵包樹離開。", "", "&a&l紀錄過的走法&r", "・碰一棵猴麵包樹：回到你來的地方", "・如果 Level 16 那時候不是雨林，猴麵包樹會把你送到 Level 182", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.530402A9A63AECFB.title: "抵達 Level 807"
 	quest.233733CF1946EB89.title: "Level 808「電子霓虹」"
 	quest.233733CF1946EB89.quest_subtitle: "M.E.G. 層級檔案"
-	quest.233733CF1946EB89.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l特定群體宜居&r", "", "Level C-70是一座具有合成器風格的大陸。在這片大陸上，生活著許多有許多激光網格的多邊形拼貼而成的立體實體，由於其邊數過少，因此該實體的樣貌無法確定。當流浪者進入本層級時，其身體也會散發出霓虹色的光線，併成為一個移動的光源。根據長時間觀察，這種光線似乎是在某種效應下，流浪者本身具有的“人體輝光”被急劇放大導致的。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.233733CF1946EB89.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l特定群體宜居&r", "", "Level C-70是一座具有合成器風格的大陸。在這片大陸上，生活著許多有許多激光網格的多邊形拼貼而成的立體實體，由於其邊數過少，因此該實體的樣貌無法確定。當流浪者進入本層級時，其身體也會散發出霓虹色的光線，併成為一個移動的光源。根據長時間觀察，這種光線似乎是在某種效應下，流浪者本身具有的“人體輝光”被急劇放大導致的。", "", "雷射網格的大陸，太陽永遠在落下。日落城市裡有一個叫「中轉處」的地鐵站。", "", "&a&l紀錄過的走法&r", "・日落城市裡標著「中轉處」的地鐵站，搭車去 Level C-61", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.2859B7B9D3EA38B4.title: "抵達 Level 808"
 	quest.07AB62DC7C15958B.title: "Level 809（尚無紀錄）"
 	quest.07AB62DC7C15958B.quest_subtitle: "M.E.G. 層級檔案"
@@ -3419,15 +3419,15 @@
 	task.2D37C6303EBB1878.title: "抵達 Level 810"
 	quest.414888E1B4516CFB.title: "Level 811「泰坦墓」"
 	quest.414888E1B4516CFB.quest_subtitle: "M.E.G. 層級檔案"
-	quest.414888E1B4516CFB.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l部分穩定&r", "&#FFD440◆&r &l輕度環境危險&r", "&#FFD440◆&r &l無敵對實體&r", "", "“泰坦墓”。廣闊的草原，遍佈小山、河流、花圃、火山與山脈，氣候與地球相同；其中有幾處石造與金屬的遺蹟，建造者不明。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.414888E1B4516CFB.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l部分穩定&r", "&#FFD440◆&r &l輕度環境危險&r", "&#FFD440◆&r &l無敵對實體&r", "", "“泰坦墓”。廣闊的草原，遍佈小山、河流、花圃、火山與山脈，氣候與地球相同；其中有幾處石造與金屬的遺蹟，建造者不明。", "", "巨人的劍、頭盔、盾和軀幹散在草原上，電路還會發光。山洞裡的鏽人指著出口。", "", "&a&l紀錄過的走法&r", "・跟著山洞裡指向前方的鏽人走：龍骷峰", "・伊卡洛斯附近的坑洞，據說通往 Level 170", "・潛進岡尼爾周圍的河，從 Level 466 的湖裡浮出來", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.0A060F089A9DFAEE.title: "抵達 Level 811"
 	quest.04FD6F8786E98A15.title: "Level 812「廢墟之路」"
 	quest.04FD6F8786E98A15.quest_subtitle: "M.E.G. 層級檔案"
-	quest.04FD6F8786E98A15.quest_desc: ["{image:backrooms:textures/card/e46d168b0106.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l穩定&r", "&#F5B23D◆&r &l少量實體&r", "", "廢墟之路主要由蜿蜒的道路構成，這些道路有的深入谷底、有的會以天橋的形式互相交叉，也有些作為十字路口交疊。在道路兩側，散落著各種路面交通工具的空殼，包括自行車、轎車、卡車，以及坦克。道路本身沒有任何特殊之處，其上也沒有真正的路標或指示牌指引旅客。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.04FD6F8786E98A15.quest_desc: ["{image:backrooms:textures/card/e46d168b0106.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l穩定&r", "&#F5B23D◆&r &l少量實體&r", "", "廢墟之路主要由蜿蜒的道路構成，這些道路有的深入谷底、有的會以天橋的形式互相交叉，也有些作為十字路口交疊。在道路兩側，散落著各種路面交通工具的空殼，包括自行車、轎車、卡車，以及坦克。道路本身沒有任何特殊之處，其上也沒有真正的路標或指示牌指引旅客。", "", "公路互相跨過，車都只剩空殼。這片沙有盡頭，找到邊緣跳下去。", "", "&a&l紀錄過的走法&r", "・找到這一層的邊緣，從邊緣跳出去：藍色通道", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.08B97C7DC168102C.title: "抵達 Level 812"
 	quest.55D1FE543AAFD5EC.title: "Level 813「凜冽島」"
 	quest.55D1FE543AAFD5EC.quest_subtitle: "M.E.G. 層級檔案"
-	quest.55D1FE543AAFD5EC.quest_desc: ["{image:backrooms:textures/card/3a8fa23f0a5d.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l變化的安全程度&r", "&#CCA036◆&r &l極度不穩定&r", "&#CCA036◆&r &l多種實體存在&r", "", "Level 813是一片廣闊的嚴寒戶外地貌群，根據探索者在其範圍內的位置，呈現幾種不同地貌類型。不像其他大部分層級，Level 813實際上出人意料的小——至少依據我們實際的探索而言是這樣——據估計，從層級的一頭抵達另一頭的距離只有600多英里。即將抵達層級邊緣時，探險者會遇到一片廣闊的水域，向前全方向地延伸到無法量算的遠處，前方也沒有陸地存在的跡象。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.55D1FE543AAFD5EC.quest_desc: ["{image:backrooms:textures/card/3a8fa23f0a5d.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l變化的安全程度&r", "&#CCA036◆&r &l極度不穩定&r", "&#CCA036◆&r &l多種實體存在&r", "", "Level 813是一片廣闊的嚴寒戶外地貌群，根據探索者在其範圍內的位置，呈現幾種不同地貌類型。不像其他大部分層級，Level 813實際上出人意料的小——至少依據我們實際的探索而言是這樣——據估計，從層級的一頭抵達另一頭的距離只有600多英里。即將抵達層級邊緣時，探險者會遇到一片廣闊的水域，向前全方向地延伸到無法量算的遠處，前方也沒有陸地存在的跡象。", "", "由外到內：海濱、密林、雪山。拱門底下的地是溫的。中央的塔到不了。", "", "&a&l紀錄過的走法&r", "・海岸上的大理石拱門，底下的地會發出溫暖的橙光", "・內陸的拱門通往哪裡，沒有人知道", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.461D3632C07083C7.title: "抵達 Level 813"
 	quest.4774C4908F47207E.title: "Level 814（尚無紀錄）"
 	quest.4774C4908F47207E.quest_subtitle: "M.E.G. 層級檔案"
@@ -3443,7 +3443,7 @@
 	task.36D79DF711E8071F.title: "抵達 Level 816"
 	quest.369B96819BDD2020.title: "Level 817「垃圾場」"
 	quest.369B96819BDD2020.quest_subtitle: "M.E.G. 層級檔案"
-	quest.369B96819BDD2020.quest_desc: ["{image:backrooms:textures/card/2f5db0136e1a.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l安全&r", "&#CCA036◆&r &l穩定&r", "&#CCA036◆&r &l實體數目少&r", "", "本層級大部分地區為一有許多巨型沙丘的大沙漠，幾乎沒有植被覆蓋。不過在沙漠中也有些值得注意的區域，例如：", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.369B96819BDD2020.quest_desc: ["{image:backrooms:textures/card/2f5db0136e1a.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l安全&r", "&#CCA036◆&r &l穩定&r", "&#CCA036◆&r &l實體數目少&r", "", "本層級大部分地區為一有許多巨型沙丘的大沙漠，幾乎沒有植被覆蓋。不過在沙漠中也有些值得注意的區域，例如：", "", "銹蝕朋克的垃圾場。大家都說那台噴射冰箱還在。公路、鹽鹼地和龍骷峰都值得走一趟。", "", "&a&l紀錄過的走法&r", "・垃圾場的金屬牆：切出去可能會到 Level 1", "・沿著裂開的高速公路一直走到盡頭", "・龍骷峰的洞穴深處", "・龍骷峰的洞穴，極少數時候", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.47C314B556517200.title: "抵達 Level 817"
 	quest.3C7ED55A7C1C64DD.title: "Level 818（尚無紀錄）"
 	quest.3C7ED55A7C1C64DD.quest_subtitle: "M.E.G. 層級檔案"
@@ -3463,7 +3463,7 @@
 	task.6B70B5061A99FCCE.title: "抵達 Level 821"
 	quest.27A34B1BACFD2AB8.title: "Level 822「通向地獄之途」"
 	quest.27A34B1BACFD2AB8.quest_subtitle: "M.E.G. 層級檔案"
-	quest.27A34B1BACFD2AB8.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "“真恨不得你從未降臨這世間，你這渾蛋！” Nijuni Takumi嘶吼著，怒不可遏地奪門而出，也不知在氣頭上的她會去往何方。就在此時，一股莫名的拉扯感悄然襲來。起初，那感覺不過是輕輕的一扯，極易被忽視。Faust下意識地跳上床，然而這一舉動卻讓拉扯感從腳底迅速蔓延至後背—彷彿整個房間瞬間化作一片流沙，正無情地將他拖向未知的深淵…究竟是何處？", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.27A34B1BACFD2AB8.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "“真恨不得你從未降臨這世間，你這渾蛋！” Nijuni Takumi嘶吼著，怒不可遏地奪門而出，也不知在氣頭上的她會去往何方。就在此時，一股莫名的拉扯感悄然襲來。起初，那感覺不過是輕輕的一扯，極易被忽視。Faust下意識地跳上床，然而這一舉動卻讓拉扯感從腳底迅速蔓延至後背—彷彿整個房間瞬間化作一片流沙，正無情地將他拖向未知的深淵…究竟是何處？", "", "雨夜的公路。樹在呼吸，走進森林只會繞回來。不要上那輛藍色的車。", "", "&a&l紀錄過的走法&r", "・沿著公路一直走。遠處那點微弱的光，是一座無垠的城市", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.26375FC9A4B713D2.title: "抵達 Level 822"
 	quest.7DE79826EE53AE34.title: "Level 823（尚無紀錄）"
 	quest.7DE79826EE53AE34.quest_subtitle: "M.E.G. 層級檔案"
@@ -3475,19 +3475,19 @@
 	task.288FCF6015AEDF54.title: "抵達 Level 824"
 	quest.5FFA813F8CD6D456.title: "Level 825「我終將歸於天國」"
 	quest.5FFA813F8CD6D456.quest_subtitle: "M.E.G. 層級檔案"
-	quest.5FFA813F8CD6D456.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l孤立&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 825呈現為一片看似無限延伸的原野，目前被認為是安全的。此處鮮有風吹過，氣溫保持在13°C（55.4°F）。這裡未見季節更替的跡象，天氣恆定在類似春天的狀態；然而，人們卻常常能在此發現一些本應生長於不同季節或環境的植物物種。晝夜循環表現為長達10個小時的白天及12個小時的夜晚，這使得人們可以在此觀測到日出，日落等自然現象。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5FFA813F8CD6D456.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l孤立&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 825呈現為一片看似無限延伸的原野，目前被認為是安全的。此處鮮有風吹過，氣溫保持在13°C（55.4°F）。這裡未見季節更替的跡象，天氣恆定在類似春天的狀態；然而，人們卻常常能在此發現一些本應生長於不同季節或環境的植物物種。晝夜循環表現為長達10個小時的白天及12個小時的夜晚，這使得人們可以在此觀測到日出，日落等自然現象。", "", "你一定會在草地上醒來，小傷也都好了。這裡沒有任何一棟房子，也沒有任何一隻動物。", "", "&a&l紀錄過的走法&r", "・待到天空覺得你該走了。所有有天空的層級都有可能", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.1E9B070A2CABB891.title: "抵達 Level 825"
 	quest.12642C75962285B0.title: "Level 826「骸骨之海」"
 	quest.12642C75962285B0.quest_subtitle: "M.E.G. 層級檔案"
-	quest.12642C75962285B0.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l危險環境&r", "&#CC3733◆&r &l極度難以生存&r", "&#CC3733◆&r &l不可靠出口&r", "", "Level 826是一堆看似無限的骨頭，它們形成了一個大致平坦的平面。這些骨頭中的大多數似乎是人類的，儘管有一些報道稱，他們發現了來自未知實體的頭骨和骨頭。流浪者在穿越層級時應該小心，因為骨頭經常從地面伸出，它們之間的空間很容易使流浪者被絆倒或扭傷流浪者的腳踝。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.12642C75962285B0.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l危險環境&r", "&#CC3733◆&r &l極度難以生存&r", "&#CC3733◆&r &l不可靠出口&r", "", "Level 826是一堆看似無限的骨頭，它們形成了一個大致平坦的平面。這些骨頭中的大多數似乎是人類的，儘管有一些報道稱，他們發現了來自未知實體的頭骨和骨頭。流浪者在穿越層級時應該小心，因為骨頭經常從地面伸出，它們之間的空間很容易使流浪者被絆倒或扭傷流浪者的腳踝。", "", "骨頭鋪到地平線，又熱又濕。食物很快就壞，待太久連你也會。這是夢，會醒的。", "", "&a&l紀錄過的走法&r", "・這是一場夢。睡夠六到八個小時，你就會在原來的地方醒來", "・掉進巨手下面的坑裡。沒有人知道會怎樣", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.79EDDAB2B7AF815F.title: "抵達 Level 826"
 	quest.15A2636DB4D8192D.title: "Level 827「片刻喘息」"
 	quest.15A2636DB4D8192D.quest_subtitle: "M.E.G. 層級檔案"
-	quest.15A2636DB4D8192D.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 827 是一條無限延伸的沙灘，兩側皆是無窮無盡的海洋。沙灘寬約 30 米（100 英尺），但左右方向卻永無盡頭。該層級最顯著的特徵，是沙灘中央一字排開的無數張床鋪。這些床鋪均有著相同的鐵質床架，並配有一套潔白的床墊、床單與枕頭。然而，每張床的被單顏色卻各不相同。這些床有著不同的性質，有些溫良無害，也有些危險致命。因此，十分建議流浪者擇床就寢前，先了解床的性質。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.15A2636DB4D8192D.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 827 是一條無限延伸的沙灘，兩側皆是無窮無盡的海洋。沙灘寬約 30 米（100 英尺），但左右方向卻永無盡頭。該層級最顯著的特徵，是沙灘中央一字排開的無數張床鋪。這些床鋪均有著相同的鐵質床架，並配有一套潔白的床墊、床單與枕頭。然而，每張床的被單顏色卻各不相同。這些床有著不同的性質，有些溫良無害，也有些危險致命。因此，十分建議流浪者擇床就寢前，先了解床的性質。", "", "沙灘上一張接一張的床。黃色最好，白色沒事，藍色和黑色不會讓你醒來，綠色會殺了你。", "", "&a&l紀錄過的走法&r", "・在黃色的床上睡著（蹲下）：可能到 Level 48", "・在黃色的床上睡著（蹲下）：可能到 Level 72", "・在黃色的床上睡著（蹲下）：可能到 Level 100", "・在黃色的床上睡著（蹲下）：可能到 Level 134", "・在黃色的床上睡著（蹲下）：可能到 Level 149", "・在黃色的床上睡著（蹲下）：可能到 Level 201", "・在黃色的床上睡著（蹲下）：可能到 Level 303", "・在黃色的床上睡著（蹲下）：可能到 Level 436", "・在黃色的床上睡著（蹲下）：可能到 Level 994", "・在紅色的床上睡著（蹲下）：可能到 Level 127，都比較危險", "・在紅色的床上睡著（蹲下）：可能到 Level 141，都比較危險", "・在紅色的床上睡著（蹲下）：可能到 Level 187，都比較危險", "・在紅色的床上睡著（蹲下）：可能到 Level 368，都比較危險", "・在紅色的床上睡著（蹲下）：可能到 Level 440，都比較危險", "・在紅色的床上睡著（蹲下）：可能到 Level 854，都比較危險", "・在紅色的床上睡著（蹲下）：可能到 Level 966，都比較危險", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.7F92BDF40BF4DC5E.title: "抵達 Level 827"
 	quest.0A8374A2ED7FFAA9.title: "Level 828「枕頭堡」"
 	quest.0A8374A2ED7FFAA9.quest_subtitle: "M.E.G. 層級檔案"
-	quest.0A8374A2ED7FFAA9.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 828，又名枕頭堡，其形態為一座廣袤無垠而封閉的建築綜合體，被隨機分割成無數較小的構造單元，且整座建築完全由各類寢具配件構築而成。枕頭為Level 828的核心要素，它們雜亂無章地層層堆砌，進而構建出周邊的牆壁、地面以及天花板。這些枕頭品類繁多、形態各異，某些情況下甚至相互交疊穿插，內部填充著諸如羽毛、棉花或羊毛之類的材料。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0A8374A2ED7FFAA9.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 828，又名枕頭堡，其形態為一座廣袤無垠而封閉的建築綜合體，被隨機分割成無數較小的構造單元，且整座建築完全由各類寢具配件構築而成。枕頭為Level 828的核心要素，它們雜亂無章地層層堆砌，進而構建出周邊的牆壁、地面以及天花板。這些枕頭品類繁多、形態各異，某些情況下甚至相互交疊穿插，內部填充著諸如羽毛、棉花或羊毛之類的材料。", "", "整座堡壘都是枕頭。在這裡睡覺會讓傷好得快。從衣櫃出去。", "", "&a&l紀錄過的走法&r", "・從同一個衣櫃出去", "・硬要切出去的話", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.0CF2EBA023A36D0C.title: "抵達 Level 828"
 	quest.472BB0F7D7C15783.title: "Level 829（尚無紀錄）"
 	quest.472BB0F7D7C15783.quest_subtitle: "M.E.G. 層級檔案"
@@ -3499,7 +3499,7 @@
 	task.6665690D896CFE7A.title: "抵達 Level 830"
 	quest.177556E2EAAB21C4.title: "Level 831「被摧毀的實驗室」"
 	quest.177556E2EAAB21C4.quest_subtitle: "M.E.G. 層級檔案"
-	quest.177556E2EAAB21C4.quest_desc: ["{image:backrooms:textures/card/912e931e7758.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l安全性未知&r", "&#CCCCCC◆&r &l不穩定&r", "&#CCCCCC◆&r &l未探明實體存在&r", "", "Level 831 中的可探索區域包括一條三處末端均被瓦礫堆封堵的十字形走廊，以及可經由一扇破損的雙開門到達的大型實驗室區域。顯著跡象表明，該區域曾遭火災和爆炸破壞，對其中多數機械裝置及傢俱造成了無法修繕的損傷。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.177556E2EAAB21C4.quest_desc: ["{image:backrooms:textures/card/912e931e7758.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l安全性未知&r", "&#CCCCCC◆&r &l不穩定&r", "&#CCCCCC◆&r &l未探明實體存在&r", "", "Level 831 中的可探索區域包括一條三處末端均被瓦礫堆封堵的十字形走廊，以及可經由一扇破損的雙開門到達的大型實驗室區域。顯著跡象表明，該區域曾遭火災和爆炸破壞，對其中多數機械裝置及傢俱造成了無法修繕的損傷。", "", "五個玻璃缸都破了，其中一個是從裡面打破的。", "", "&a&l紀錄過的走法&r", "・走廊盡頭有出口標誌的門，通往你進來的地方", "・同一扇門，也可能是 Level 817 公路旁的地堡", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.5E2E2E7A12082648.title: "抵達 Level 831"
 	quest.173AF4ADAD4D7E0E.title: "Level 832（尚無紀錄）"
 	quest.173AF4ADAD4D7E0E.quest_subtitle: "M.E.G. 層級檔案"
@@ -3511,7 +3511,7 @@
 	task.788F075717721C43.title: "抵達 Level 833"
 	quest.4C5FFA0ACEEB6710.title: "Level 834「螺旋螺旋螺旋螺旋」"
 	quest.4C5FFA0ACEEB6710.quest_subtitle: "M.E.G. 層級檔案"
-	quest.4C5FFA0ACEEB6710.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l極度不宜居&r", "&#CC3733◆&r &l不穩定的表層&r", "&#CC3733◆&r &l環境危害&r", "", "Level 834內流浪者必須保持著極度的小心謹慎，在這裡只要走錯一步便可致你於死地。在切入之初，流浪者便被拋在了全然的混亂之中：金屬階梯，凌駕於深淵之上，延伸至不可以道里計之遠處，該階梯處於一種扭曲的狀態中，因強大莫測的力量而不住顫動著，以致這條工業巨龍在狂風之中左右搖擺著。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4C5FFA0ACEEB6710.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l極度不宜居&r", "&#CC3733◆&r &l不穩定的表層&r", "&#CC3733◆&r &l環境危害&r", "", "Level 834內流浪者必須保持著極度的小心謹慎，在這裡只要走錯一步便可致你於死地。在切入之初，流浪者便被拋在了全然的混亂之中：金屬階梯，凌駕於深淵之上，延伸至不可以道里計之遠處，該階梯處於一種扭曲的狀態中，因強大莫測的力量而不住顫動著，以致這條工業巨龍在狂風之中左右搖擺著。", "", "階梯掛在深淵上，被風吹得一直晃。風大的時候抓緊、蹲下，看到門就跑。", "", "&a&l紀錄過的走法&r", "・平台上的金屬逃生門。看到就快跑，它隨時會被吹走", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.732C297FE1258CE3.title: "抵達 Level 834"
 	quest.4F62FCA20A79B45A.title: "Level 835（尚無紀錄）"
 	quest.4F62FCA20A79B45A.quest_subtitle: "M.E.G. 層級檔案"
@@ -3539,7 +3539,7 @@
 	task.79C9381904CD7311.title: "抵達 Level 840"
 	quest.5E87FD0F5473FA81.title: "Level 841「蛻變前夕。」"
 	quest.5E87FD0F5473FA81.quest_subtitle: "M.E.G. 層級檔案"
-	quest.5E87FD0F5473FA81.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Planum 841平和而靜謐。Planum 841是光滑的、鑿刻的大理石殘片的家園。嗡鳴般的安靜交談聲創造出了一首無法忽視的交響樂，一首不可明瞭的合唱。如果你找到一尊如同岩石般安靜佇立的雕塑，與它對話。讓它教導你起始與終末的恐怖。如果它開始破碎或腐化，那麼請離開。蛻變不需要你。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5E87FD0F5473FA81.quest_desc: ["{image:backrooms:textures/card/c7d4f2d8574f.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性質未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明實體&r", "", "Planum 841平和而靜謐。Planum 841是光滑的、鑿刻的大理石殘片的家園。嗡鳴般的安靜交談聲創造出了一首無法忽視的交響樂，一首不可明瞭的合唱。如果你找到一尊如同岩石般安靜佇立的雕塑，與它對話。讓它教導你起始與終末的恐怖。如果它開始破碎或腐化，那麼請離開。蛻變不需要你。", "", "嗡嗡聲不是燈發出來的。可以跟它們說話，但如果看到在哭的那一尊，就離開。", "", "&a&l紀錄過的走法&r", "・談話聲夠多的時候，你會很自然地離開", "・關掉開關，從他們為黑暗勇士準備的門離開", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.7D9B05CBA7DDA496.title: "抵達 Level 841"
 	quest.2103252D0AC3BE8E.title: "Level 842（尚無紀錄）"
 	quest.2103252D0AC3BE8E.quest_subtitle: "M.E.G. 層級檔案"
@@ -3567,7 +3567,7 @@
 	task.119AAC327DA200E7.title: "抵達 Level 847"
 	quest.01FB44EA1FDA6BB0.title: "Level 848「海闊天空」"
 	quest.01FB44EA1FDA6BB0.quest_subtitle: "M.E.G. 層級檔案"
-	quest.01FB44EA1FDA6BB0.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "Level 848是由無數個類似傳統劇院的廳堂和房間組成的無限空間。雖然大部分後臺區域和儲藏室都是空的，但有些房間裡存放著各種道具、戲服和劇院相關設備。兩張由愁眉苦臉倉促繪製的圖畫的其中之一，用於紅毯事件期間向另一層級的M.E.G.前哨站求助。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.01FB44EA1FDA6BB0.quest_desc: ["{image:backrooms:textures/card/542abfa09ecd.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l頁面沒有寫等級&r", "&#CCB994◆&r &l安全、穩定、實體都要自己判斷&r", "", "Level 848是由無數個類似傳統劇院的廳堂和房間組成的無限空間。雖然大部分後臺區域和儲藏室都是空的，但有些房間裡存放著各種道具、戲服和劇院相關設備。兩張由愁眉苦臉倉促繪製的圖畫的其中之一，用於紅毯事件期間向另一層級的M.E.G.前哨站求助。", "", "一間又一間的劇院。愁眉苦臉會來這裡排立體模型。燒過的那幾間不要久留。", "", "&a&l紀錄過的走法&r", "・後台的玻璃門", "・走下後台的粉紅色樓梯", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.286960E2FC248617.title: "抵達 Level 848"
 	quest.00579345B24DC76A.title: "Level 849（尚無紀錄）"
 	quest.00579345B24DC76A.quest_subtitle: "M.E.G. 層級檔案"
@@ -3575,7 +3575,7 @@
 	task.1C6F6956269A7D62.title: "抵達 Level 849"
 	quest.5BE3B6A9FACB32B1.title: "Level 850「相接操場」"
 	quest.5BE3B6A9FACB32B1.quest_subtitle: "M.E.G. 層級檔案"
-	quest.5BE3B6A9FACB32B1.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "Level 850 是一個維度空間，由無限的層級內運動場的自相似版本組成，以極高的分佈方位的精度，以及一致性在層級內出現。任何設法進入層級的個人以及群體都將被自動分離到 Level 850 內離散以及任意的位置。由於這一層級所具有的超自然的特徵以及規模，預期能在層級中與另外的人相遇是不現實的。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5BE3B6A9FACB32B1.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "Level 850 是一個維度空間，由無限的層級內運動場的自相似版本組成，以極高的分佈方位的精度，以及一致性在層級內出現。任何設法進入層級的個人以及群體都將被自動分離到 Level 850 內離散以及任意的位置。由於這一層級所具有的超自然的特徵以及規模，預期能在層級中與另外的人相遇是不現實的。", "", "一模一樣的操場，靠很長的小徑相連。留在光裡，不要理會樹林裡的聲音。", "", "&a&l紀錄過的走法&r", "・在小徑的死胡同向左走", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.516D6003A28D9552.title: "抵達 Level 850"
 	quest.6F5F1C4A1F591EDE.title: "Level 851（尚無紀錄）"
 	quest.6F5F1C4A1F591EDE.quest_subtitle: "M.E.G. 層級檔案"
@@ -3583,15 +3583,15 @@
 	task.7D8CC720E04F472C.title: "抵達 Level 851"
 	quest.5656EF02357DDF6C.title: "Level 852「零售療法」"
 	quest.5656EF02357DDF6C.quest_subtitle: "M.E.G. 層級檔案"
-	quest.5656EF02357DDF6C.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不穩定&r", "&#F9823E◆&r &l中量實體&r", "", "Level 852 內擁有縱向無限堆積的百貨商店，百貨商店之間由一組自動扶梯相連接。每一層的面積都與標準的百貨商店相當，溫度約為 68°F。流浪者報告稱這裡的所有區域都飄蕩著一種地板蠟以及新鮮爆米花的氣味。雖然 Level 852 中的百貨商店數量非常多，但其內的貨架幾乎全是空置的，除了一些可以在層級內隨機發現散落的無標籤盒子與罐頭。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5656EF02357DDF6C.quest_desc: ["{image:backrooms:textures/card/9cb76986ea4d.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不穩定&r", "&#F9823E◆&r &l中量實體&r", "", "Level 852 內擁有縱向無限堆積的百貨商店，百貨商店之間由一組自動扶梯相連接。每一層的面積都與標準的百貨商店相當，溫度約為 68°F。流浪者報告稱這裡的所有區域都飄蕩著一種地板蠟以及新鮮爆米花的氣味。雖然 Level 852 中的百貨商店數量非常多，但其內的貨架幾乎全是空置的，除了一些可以在層級內隨機發現散落的無標籤盒子與罐頭。", "", "百貨公司往上往下都沒有盡頭。離起點越遠越奇怪。牆後面還有一層暗的。", "", "&a&l紀錄過的走法&r", "・找到促銷層，拿兩瓶杏仁水", "・從電梯的地板切出去（在電梯角落蹲下）", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.405AEFE6600A1365.title: "抵達 Level 852"
 	quest.7FB5F43EF4C0AB2E.title: "Level 853「曲折死域」"
 	quest.7FB5F43EF4C0AB2E.quest_subtitle: "M.E.G. 層級檔案"
-	quest.7FB5F43EF4C0AB2E.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "深陷於腐爛的綠色地毯與褪色的黃色牆面之間，Level 853似乎由無數曲折的廊道相接而成，隨處可見死路與岔道。M.E.G.推測該層級內部存在某種循環，導致其規模遠遠超過了實際尺寸。倘若這個後室層級存在於現實，應當只有約25平方米大小。據報告，地毯上隨機分佈著洗滌液坑，導致該層級內充斥著一股濃郁的化學試劑氣味，某些區域還帶有少許黴味。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7FB5F43EF4C0AB2E.quest_desc: ["{image:backrooms:textures/card/69bf309513b6.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l不穩定&r", "&#FE5040◆&r &l大量實體&r", "", "深陷於腐爛的綠色地毯與褪色的黃色牆面之間，Level 853似乎由無數曲折的廊道相接而成，隨處可見死路與岔道。M.E.G.推測該層級內部存在某種循環，導致其規模遠遠超過了實際尺寸。倘若這個後室層級存在於現實，應當只有約25平方米大小。據報告，地毯上隨機分佈著洗滌液坑，導致該層級內充斥著一股濃郁的化學試劑氣味，某些區域還帶有少許黴味。", "", "出口標誌大多指向死路。沒有寫 351 的門後面有東西在笑。", "", "&a&l紀錄過的走法&r", "・門楣上刻著 351 的門", "・一直跟著遠處的微光走", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.1288CAF0A315232B.title: "抵達 Level 853"
 	quest.2C1D43884C04AE86.title: "Level 854「家，甜蜜的家」"
 	quest.2C1D43884C04AE86.quest_subtitle: "M.E.G. 層級檔案"
-	quest.2C1D43884C04AE86.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l嚴重火災危害&r", "&#CC3733◆&r &l致癌性大氣&r", "&#CC3733◆&r &l異常實體&r", "", "Level 854形似一間經歷嚴重火災的房屋殘體，牆壁部分燻黑倒塌，天花板崩解碎落，應存在於常規房屋中任何形式的傢俱或必備設施均遭焚燬，推測為地面大量焚塵的來源。此外，在該層級的結構底層發現了仍在燃燒的明火及其導致的濃厚煙塵。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2C1D43884C04AE86.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l嚴重火災危害&r", "&#CC3733◆&r &l致癌性大氣&r", "&#CC3733◆&r &l異常實體&r", "", "Level 854形似一間經歷嚴重火災的房屋殘體，牆壁部分燻黑倒塌，天花板崩解碎落，應存在於常規房屋中任何形式的傢俱或必備設施均遭焚燬，推測為地面大量焚塵的來源。此外，在該層級的結構底層發現了仍在燃燒的明火及其導致的濃厚煙塵。", "", "白色的房間是假的，房子早就燒光了。前門在最底下，火在那裡一直燒。", "", "&a&l紀錄過的走法&r", "・底層的房屋前門", "・在壁爐前蹲下，切進去", "・「女人」逃走時緊跟著她", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.3E96C0980CA916E1.title: "抵達 Level 854"
 	quest.5FBAE5E7D26D6B5B.title: "Level 855（尚無紀錄）"
 	quest.5FBAE5E7D26D6B5B.quest_subtitle: "M.E.G. 層級檔案"
@@ -3611,7 +3611,7 @@
 	task.233FF9443949240A.title: "抵達 Level 858"
 	quest.7A69A9D5EC811811.title: "Level 859「獵犬湯姆」"
 	quest.7A69A9D5EC811811.quest_subtitle: "M.E.G. 層級檔案"
-	quest.7A69A9D5EC811811.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "Level 859 由兩個區域組成，其核心是餐廳的內部，也是切入 Level 859 的流浪者們通常抵達的位置。然而，由於門窗皆牢不可破，沒有辦法離開核心區域。這也就意味著無法離開餐廳。餐廳的外部是一片建築群，我們對其知之甚少。從餐廳向外眺望時，可以看到不同國家的地標建築。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7A69A9D5EC811811.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "Level 859 由兩個區域組成，其核心是餐廳的內部，也是切入 Level 859 的流浪者們通常抵達的位置。然而，由於門窗皆牢不可破，沒有辦法離開核心區域。這也就意味著無法離開餐廳。餐廳的外部是一片建築群，我們對其知之甚少。從餐廳向外眺望時，可以看到不同國家的地標建築。", "", "獵犬湯姆漢堡店。每層樓的窗外都是不同的國家，掛的旗子沒有一面是對的。", "", "&a&l紀錄過的走法&r", "・一扇白色的門", "・地板上的大洞", "・碰一扇發著黃光的窗戶", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.271AAB96E2C23BCF.title: "抵達 Level 859"
 	quest.6CCEC302D58E2D65.title: "Level 860（尚無紀錄）"
 	quest.6CCEC302D58E2D65.quest_subtitle: "M.E.G. 層級檔案"
@@ -3631,7 +3631,7 @@
 	task.6D20630D37E57370.title: "抵達 Level 863"
 	quest.4E6B8FB11D31220D.title: "Level 864「路途上的家園」"
 	quest.4E6B8FB11D31220D.quest_subtitle: "M.E.G. 層級檔案"
-	quest.4E6B8FB11D31220D.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l安全&r", "&#33CCB3◆&r &l無有害實體&r", "&#33CCB3◆&r &l難以捉摸的拓撲性質&r", "", "“路途上的家園”為一隱秘層級，由在一筆直的四車道高速公路上行駛的無限數量的房車組合而成。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4E6B8FB11D31220D.quest_desc: ["{image:backrooms:textures/card/2756ebb42def.png width:210 height:28 align:center}", "", "&#33CCB3◆&r &l安全&r", "&#33CCB3◆&r &l無有害實體&r", "&#33CCB3◆&r &l難以捉摸的拓撲性質&r", "", "“路途上的家園”為一隱秘層級，由在一筆直的四車道高速公路上行駛的無限數量的房車組合而成。", "", "四線道上無限多輛房車。門外常常是另一輛車。跳到路邊，你就不在這裡了。", "", "&a&l紀錄過的走法&r", "・跳到路邊：沙漠", "・跳到路邊：立著 66 號公路牌的地方", "・跳到路邊：天全黑、車燈照出濃霧的地方", "・跳到路邊：遠處有雪山的沙漠", "・跳到路邊：有峽谷和廢車的地方，廢墟之路", "・在駕駛座上睡著（極少數）", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.03341C841F114340.title: "抵達 Level 864"
 	quest.1806F527D5D8FD7D.title: "Level 865（尚無紀錄）"
 	quest.1806F527D5D8FD7D.quest_subtitle: "M.E.G. 層級檔案"
@@ -3679,7 +3679,7 @@
 	task.29F358522C23E69F.title: "抵達 Level 875"
 	quest.42BADDF3D3CBEAE2.title: "Level 876「水淹公園」"
 	quest.42BADDF3D3CBEAE2.quest_subtitle: "M.E.G. 層級檔案"
-	quest.42BADDF3D3CBEAE2.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 876是一個由穿流於一大型野生動物公園內柏油小徑構成的盤虯迷宮。它們呈現著近來已被棄用的狀態：雜草叢生，道路老化且局部開裂。一些小徑的兩旁置有長椅及鏽跡斑斑的健身器材。該層級永久處於正午狀態。當日時間在u/_ssskywing置身本層級的48小時內皆未改變，但其亦有可能與永久靜止相反，有著流逝得異常之慢的時間。還需進一步的勘察。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.42BADDF3D3CBEAE2.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "Level 876是一個由穿流於一大型野生動物公園內柏油小徑構成的盤虯迷宮。它們呈現著近來已被棄用的狀態：雜草叢生，道路老化且局部開裂。一些小徑的兩旁置有長椅及鏽跡斑斑的健身器材。該層級永久處於正午狀態。當日時間在u/_ssskywing置身本層級的48小時內皆未改變，但其亦有可能與永久靜止相反，有著流逝得異常之慢的時間。還需進一步的勘察。", "", "永遠是中午的公園，又冷又濕。長椅站在積水裡。沿著小徑一直走。", "", "&a&l紀錄過的走法&r", "・在小徑上遊蕩很長一段路", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.6F0D48EEB1BEF37D.title: "抵達 Level 876"
 	quest.16DB93E811658DDC.title: "Level 877（尚無紀錄）"
 	quest.16DB93E811658DDC.quest_subtitle: "M.E.G. 層級檔案"
@@ -3687,7 +3687,7 @@
 	task.1208E69C82C8B0A4.title: "抵達 Level 877"
 	quest.083DF0406A26209A.title: "Level 878「溫暖長存」"
 	quest.083DF0406A26209A.quest_subtitle: "M.E.G. 層級檔案"
-	quest.083DF0406A26209A.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "一片草原與河流的無邊廣地，與前廳不列顛群島的低地景觀相似。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.083DF0406A26209A.quest_desc: ["{image:backrooms:textures/card/3e14fd49f08b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l穩定&r", "&#F7E375◆&r &l實體絕跡&r", "", "一片草原與河流的無邊廣地，與前廳不列顛群島的低地景觀相似。", "", "風很大的草原，樹上長著能吃的長果子。不要靠近那座開滿花的土丘，老朋友在睡覺。", "", "&a&l紀錄過的走法&r", "・帶著離開的念頭，把自己浸到河水裡", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.6A7AC169FF44ACE8.title: "抵達 Level 878"
 	quest.5FCF81213EB7CA8F.title: "Level 879（尚無紀錄）"
 	quest.5FCF81213EB7CA8F.quest_subtitle: "M.E.G. 層級檔案"
@@ -3727,7 +3727,7 @@
 	task.69A438265232BBFA.title: "抵達 Level 887"
 	quest.303E033F1F707D7E.title: "Level 888「無邪」"
 	quest.303E033F1F707D7E.quest_subtitle: "M.E.G. 層級檔案"
-	quest.303E033F1F707D7E.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l極度不適宜居住&r", "&#CC3733◆&r &l持續生成的實體&r", "&#CC3733◆&r &l無解的認知危險&r", "", "Level 888中最有必要去探索和了解的區域就是它的森林景觀。裡面只有落葉樹和灌木，而這些植物全都已經或者將要死亡。經測量，此地溫度最低可至-34°C (-29.2°F)，最高至-5°C (23°F)。晝夜週期40小時，季節變化可以忽略不計或者說根本不存在。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.303E033F1F707D7E.quest_desc: ["{image:backrooms:textures/card/ddfae1e4cd6d.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l極度不適宜居住&r", "&#CC3733◆&r &l持續生成的實體&r", "&#CC3733◆&r &l無解的認知危險&r", "", "Level 888中最有必要去探索和了解的區域就是它的森林景觀。裡面只有落葉樹和灌木，而這些植物全都已經或者將要死亡。經測量，此地溫度最低可至-34°C (-29.2°F)，最高至-5°C (23°F)。晝夜週期40小時，季節變化可以忽略不計或者說根本不存在。", "", "那不是雪，是會讓你咳血的粉。跟在你後面的阿米卡犬不會傷害你，牠只是活不久。", "", "&a&l紀錄過的走法&r", "・接觸天外存在之後，會在別的地方醒來", "・接觸天外存在之後，偶爾會是 Level 974", "・據說殺死把你當獵物的負蚤織工，會切入 Level 63", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.255AF0447F11B419.title: "抵達 Level 888"
 	quest.0F3455DC2A8127B4.title: "Level 889（尚無紀錄）"
 	quest.0F3455DC2A8127B4.quest_subtitle: "M.E.G. 層級檔案"
@@ -3735,7 +3735,7 @@
 	task.6400A7021F122654.title: "抵達 Level 889"
 	quest.52E394FEAC75817F.title: "Level 890「溺護」"
 	quest.52E394FEAC75817F.quest_subtitle: "M.E.G. 層級檔案"
-	quest.52E394FEAC75817F.quest_desc: ["{image:backrooms:textures/card/912e931e7758.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l不安全&r", "&#CCCCCC◆&r &l不穩定&r", "&#CCCCCC◆&r &l少量實體&r", "", "先描述一下我看見了些什麼：這一層級就是個巨大的遊樂園。我已經走了一段路了，現在停下來記錄這些內容。這裡有餐車和一些賣紀念品的，但沒啥用。全都是腐爛的食物和花裡胡哨的紀念品。我是不是得報告一下這裡的環境信息？", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.52E394FEAC75817F.quest_desc: ["{image:backrooms:textures/card/912e931e7758.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l不安全&r", "&#CCCCCC◆&r &l不穩定&r", "&#CCCCCC◆&r &l少量實體&r", "", "先描述一下我看見了些什麼：這一層級就是個巨大的遊樂園。我已經走了一段路了，現在停下來記錄這些內容。這裡有餐車和一些賣紀念品的，但沒啥用。全都是腐爛的食物和花裡胡哨的紀念品。我是不是得報告一下這裡的環境信息？", "", "樂世界全部的設施都還能動。不要一個人走進黑色的帳篷，也不要靠近會動的雕像。", "", "&a&l紀錄過的走法&r", "・紀念品店裡標著「出口」的門", "・切進寫著「商場」的彩色牆", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.06167168F0AF1BD2.title: "抵達 Level 890"
 	quest.112F16C27DAE404A.title: "Level 891（尚無紀錄）"
 	quest.112F16C27DAE404A.quest_subtitle: "M.E.G. 層級檔案"
@@ -3771,11 +3771,11 @@
 	task.1582E032958ECA71.title: "抵達 Level 898"
 	quest.30118D3913350D0E.title: "Level 899「邈遠之終」"
 	quest.30118D3913350D0E.quest_subtitle: "M.E.G. 層級檔案"
-	quest.30118D3913350D0E.quest_desc: ["{image:backrooms:textures/card/912e931e7758.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l安全性未知&r", "&#CCCCCC◆&r &l不穩定&r", "&#CCCCCC◆&r &l未探明實體存在&r", "", "邈遠之終由一群心懷遠見之人創立，意在為這個世界提供一種選擇。自創立以來，這裡便一直是所有有需要之人、所有明智地不去闖蕩黑暗之人的避風港，多年來我們不斷擴建，如今已能容納數十位前來躲避外界兇險的人。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.30118D3913350D0E.quest_desc: ["{image:backrooms:textures/card/912e931e7758.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l安全性未知&r", "&#CCCCCC◆&r &l不穩定&r", "&#CCCCCC◆&r &l未探明實體存在&r", "", "邈遠之終由一群心懷遠見之人創立，意在為這個世界提供一種選擇。自創立以來，這裡便一直是所有有需要之人、所有明智地不去闖蕩黑暗之人的避風港，多年來我們不斷擴建，如今已能容納數十位前來躲避外界兇險的人。", "", "浮島上沒有危險，也沒有煩惱。待上幾天，你就會一輩子待在這裡。", "", "&a&l紀錄過的走法&r", "・跟管理員卡爾說你不能留下，她會帶你走回去", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.6A8A654E8CB5B5D9.title: "抵達 Level 899"
 	quest.53D21AB1CC7151E6.title: "Level 900「休息區」"
 	quest.53D21AB1CC7151E6.quest_subtitle: "M.E.G. 層級檔案"
-	quest.53D21AB1CC7151E6.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "Level 900 看起來是一個極大但有界的床墊商店。此層級層的寬度與普通前廳床墊店的寬度相似，但是，該層級的長度約為 800 公里（~500 英里）。雖然床墊是該店最常見的傢俱，但該店還有床上用品、枕頭、床架、架子和床頭櫃。", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
+	quest.53D21AB1CC7151E6.quest_desc: ["{image:backrooms:textures/card/43eaf7ce14a5.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l穩定&r", "&#FFD440◆&r &l極少量實體&r", "", "Level 900 看起來是一個極大但有界的床墊商店。此層級層的寬度與普通前廳床墊店的寬度相似，但是，該層級的長度約為 800 公里（~500 英里）。雖然床墊是該店最常見的傢俱，但該店還有床上用品、枕頭、床架、架子和床頭櫃。", "", "八百公里長的床墊店，你一定從正中央開始。不要睡沒有枕頭毯子的床，會被送回起點。", "", "&a&l紀錄過的走法&r", "・店後面的巷子裡，在那張髒床墊上睡一覺（蹲下）", "", "&8整理自後室 Wiki（CC BY-SA 3.0）&r"]
 	task.74EA9D811531E765.title: "抵達 Level 900"
 	quest.7A0D69D99532510D.title: "Level 901「工業供電區」"
 	quest.7A0D69D99532510D.quest_subtitle: "M.E.G. 層級檔案"

@@ -1,19 +1,18 @@
 {
   "dimension": "backrooms:level_853",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
       "how": "door",
       "to": "backrooms:level_854",
-      "desc": "进入标有“351”的门会将你即刻送入Level 854",
-      "style": "metal",
-      "weight": 3
+      "desc": "門楣上刻著 351 的門",
+      "style": "wooden"
     },
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_0",
-      "desc": "在该层级内的走廊中跟随一个微光向导，即可进入Level 0",
-      "weight": 3
+      "desc": "一直跟著遠處的微光走",
+      "trigger": "walk:rot_carpet:260"
     }
   ]
 }

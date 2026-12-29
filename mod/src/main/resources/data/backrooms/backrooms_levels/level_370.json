@@ -48,7 +48,8 @@
       "how": "special",
       "to": "backrooms:level_808",
       "desc": "霓虹櫃子",
-      "trigger": "touch:neon_cabinet"
+      "trigger": "touch:neon_cabinet",
+      "weight": 4
     },
     {
       "how": "door",

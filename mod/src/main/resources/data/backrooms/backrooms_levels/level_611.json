@@ -6,15 +6,13 @@
       "how": "special",
       "to": "backrooms:level_11",
       "desc": "不穩定的地方會發出一圈光。走進去",
-      "trigger": "in:exit_halo",
-      "weight": 4
+      "trigger": "in:exit_halo"
     },
     {
       "how": "special",
       "to": "backrooms:level_566",
       "desc": "不穩定的地方會發出一圈光。走進去",
-      "trigger": "in:exit_halo",
-      "weight": 4
+      "trigger": "in:exit_halo"
     },
     {
       "how": "special",
@@ -26,7 +24,7 @@
       "how": "special",
       "to": "backrooms:anywhere",
       "desc": "不穩定的地方會發出一圈光",
-      "weight": 2.4,
+      "weight": 0.6,
       "trigger": "in:exit_halo"
     }
   ]

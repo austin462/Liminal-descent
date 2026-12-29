@@ -20,7 +20,8 @@
       "how": "special",
       "to": "backrooms:level_864",
       "desc": "一棵黑得看不見的樹",
-      "trigger": "touch:jet_black_tree"
+      "trigger": "touch:jet_black_tree",
+      "weight": 4
     },
     {
       "how": "special",

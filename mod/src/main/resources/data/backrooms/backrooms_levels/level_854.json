@@ -1,25 +1,25 @@
 {
   "dimension": "backrooms:level_854",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
       "how": "door",
       "to": "backrooms:level_855",
-      "desc": "● 结构前门指向Level 855",
-      "style": "metal",
-      "weight": 3
+      "desc": "底層的房屋前門",
+      "style": "dark_wood"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_902",
-      "desc": "● 从壁炉处切出将去往Level 902",
-      "weight": 3
+      "desc": "在壁爐前蹲下，切進去",
+      "trigger": "kneel:clay_red_brick"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_217",
-      "desc": "● “女人”逃离时，若紧随其后，则将去往Level 217",
-      "weight": 3
+      "desc": "「女人」逃走時緊跟著她",
+      "trigger": "near:the_woman:2",
+      "weight": 4
     }
   ]
 }

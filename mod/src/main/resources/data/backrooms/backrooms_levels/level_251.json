@@ -12,14 +12,12 @@
       "how": "special",
       "to": "backrooms:level_58",
       "desc": "觸摸一根跟植株相似的支柱",
-      "trigger": "touch:vine_pillar",
-      "weight": 4
+      "trigger": "touch:vine_pillar"
     },
     {
       "how": "noclip",
       "to": "backrooms:level_33",
-      "desc": "從地面切出",
-      "weight": 4
+      "desc": "從地面切出"
     }
   ]
 }

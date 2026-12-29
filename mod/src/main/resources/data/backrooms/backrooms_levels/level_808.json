@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_808",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "日落城市裡標著「中轉處」的地鐵站，搭車去 Level C-61",
+      "style": "elevator"
+    }
+  ]
 }

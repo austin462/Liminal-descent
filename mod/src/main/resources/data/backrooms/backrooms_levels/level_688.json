@@ -12,8 +12,7 @@
       "how": "special",
       "to": "backrooms:level_602",
       "desc": "地表岩石上的活板門",
-      "trigger": "on:rust_hatch",
-      "weight": 4
+      "trigger": "on:rust_hatch"
     }
   ]
 }

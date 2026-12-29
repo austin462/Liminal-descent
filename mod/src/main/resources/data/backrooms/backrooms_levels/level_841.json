@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_841",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "談話聲夠多的時候，你會很自然地離開",
+      "trigger": "time:260-200"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "關掉開關，從他們為黑暗勇士準備的門離開",
+      "trigger": "use:marble_switch"
+    }
+  ]
 }

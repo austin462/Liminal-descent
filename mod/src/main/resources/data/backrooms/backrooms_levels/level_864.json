@@ -1,35 +1,42 @@
 {
   "dimension": "backrooms:level_864",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_50",
-      "desc": "Level 50，于沙漠外景处",
-      "weight": 3
+      "desc": "跳到路邊：沙漠",
+      "trigger": "on:minecraft.sand"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_125",
-      "desc": "Level 125，于标有“66号公路”或“道路尽头”的标志处",
-      "weight": 3
+      "desc": "跳到路邊：立著 66 號公路牌的地方",
+      "trigger": "on:minecraft.red_sand"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_69",
-      "desc": "Level 69，于天色成一片漆黑，车头灯下露出浓雾处",
-      "weight": 3
+      "desc": "跳到路邊：天全黑、車燈照出濃霧的地方",
+      "trigger": "on:minecraft.black_concrete_powder"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_80",
-      "desc": "Level 80，于沙漠中，远处是喜马拉雅山脉处",
-      "weight": 3
+      "desc": "跳到路邊：遠處有雪山的沙漠",
+      "trigger": "on:minecraft.terracotta"
     },
     {
-      "how": "other",
+      "how": "special",
+      "to": "backrooms:level_812",
+      "desc": "跳到路邊：有峽谷和廢車的地方，廢墟之路",
+      "trigger": "on:void_sand"
+    },
+    {
+      "how": "special",
       "to": "backrooms:level_238",
-      "desc": "在极少数情况下，在车辆的驾驶座上睡着会导致于Level 238中醒来"
+      "desc": "在駕駛座上睡著（極少數）",
+      "trigger": "sit:seat_blue:25"
     }
   ]
 }

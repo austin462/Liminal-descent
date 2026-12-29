@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_825",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "待到天空覺得你該走了。所有有天空的層級都有可能",
+      "trigger": "time:360-300"
+    }
+  ]
 }

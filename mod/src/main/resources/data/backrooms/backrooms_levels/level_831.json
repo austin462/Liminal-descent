@@ -1,5 +1,20 @@
 {
   "dimension": "backrooms:level_831",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "走廊盡頭有出口標誌的門，通往你進來的地方",
+      "style": "metal",
+      "weight": 3
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_817",
+      "desc": "同一扇門，也可能是 Level 817 公路旁的地堡",
+      "style": "metal",
+      "weight": 2
+    }
+  ]
 }

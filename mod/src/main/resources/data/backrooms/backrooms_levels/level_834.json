@@ -1,5 +1,27 @@
 {
   "dimension": "backrooms:level_834",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:level_54",
+      "desc": "平台上的金屬逃生門。看到就快跑，它隨時會被吹走",
+      "style": "metal",
+      "weight": 2
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_92",
+      "desc": "平台上的金屬逃生門。看到就快跑，它隨時會被吹走",
+      "style": "metal",
+      "weight": 2
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_280",
+      "desc": "平台上的金屬逃生門。看到就快跑，它隨時會被吹走",
+      "style": "metal",
+      "weight": 2
+    }
+  ]
 }

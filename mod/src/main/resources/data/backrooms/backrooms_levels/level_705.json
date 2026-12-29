@@ -27,7 +27,7 @@
       "how": "special",
       "to": "backrooms:level_854",
       "desc": "在重建好的大樓附近多待一會",
-      "weight": 2,
+      "weight": 8,
       "trigger": "walk:brt_panel:20"
     },
     {

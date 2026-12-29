@@ -765,8 +765,9 @@ import levels_401_500  # noqa: E402
 import levels_501_600  # noqa: E402
 import levels_601_700  # noqa: E402
 import levels_701_800  # noqa: E402
+import levels_801_900  # noqa: E402
 import levels_901_999  # noqa: E402
-OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_501_600.build(E, S) | levels_601_700.build(E, S) | levels_701_800.build(E, S) | levels_901_999.build(E, S)
+OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_501_600.build(E, S) | levels_601_700.build(E, S) | levels_701_800.build(E, S) | levels_801_900.build(E, S) | levels_901_999.build(E, S)
 
 for lid, r in WIKI.items():
     n = r["n"]
@@ -1100,6 +1101,48 @@ MSG = {
     "book.771.0": ("This system of paradises is a wonder. It is as if God had granted every wish I ever had...", "這個天堂系統真的很迷人。彷彿神滿足了我所有的願望……", "这个天堂系统真的很迷人。仿佛神满足了我所有的愿望……"),
     "book.771.1": ("There are trials below. Pass all of them, then open the door of the temple.\n\nDo not try to noclip out. You cannot.", "底下有五場考驗。全部走完，才能打開神廟的門。\n\n不要試著切出去，在那裡是切不出去的。", "底下有五场考验。全部走完，才能打开神庙的门。\n\n不要试着切出去，在那里是切不出去的。"),
     "book.771.2": ("I thought months had passed. Outside, it had been one second.\n\nWas I ever really there?", "我以為過了好幾個月。外面只過了一秒。\n\n我真的去過那裡嗎？", "我以为过了好几个月。外面只过了一秒。\n\n我真的去过那里吗？"),
+    "hazard.lost_patch": ("Your eyes blur. You cannot remember what used to stand here.", "眼睛一陣模糊。你想不起來這裡原本有什麼。", "眼睛一阵模糊。你想不起来这里原本有什么。"),
+    "hazard.rain807": ("Rain drums on the pine crowns.", "雨打在松樹的樹冠上。", "雨打在松树的树冠上。"),
+    "hazard.synth_night": ("The grid turns from magenta to green. It is what they call night.", "網格從紫紅變成黑綠。這就是這裡的「夜晚」。", "网格从紫红变成黑绿。这就是这里的“夜晚”。"),
+    "hazard.titan_pulse": ("The circuits in the metal glow for a moment.", "金屬裡的電路亮了一下。", "金属里的电路亮了一下。"),
+    "hazard.lost_road": ("You look back. The road you came by is not there.", "你回頭看。剛才走的那條路不見了。", "你回头看。刚才走的那条路不见了。"),
+    "hazard.freeze813": ("The cold goes through your coat. Find a fire.", "寒氣鑽進衣服裡。快找到火。", "寒气钻进衣服里。快找到火。"),
+    "hazard.sister": ("\"You always ruin everything.\" There is nobody on the road.", "「你總是把所有的事情都搞砸。」路上一個人也沒有。", "“你总是把所有的事情都搞砸。”路上一个人也没有。"),
+    "hazard.breathing": ("Are these trees... breathing?", "這些樹……在呼吸？", "这些树……在呼吸？"),
+    "hazard.healed825": ("Your small wounds have closed. You feel lighter.", "你的小傷都癒合了，心裡也輕了一點。", "你的小伤都愈合了，心里也轻了一点。"),
+    "hazard.bone_heat": ("It is hot and wet here. You feel yourself wearing away.", "又熱又濕。你覺得自己正在一點一點壞掉。", "又热又湿。你觉得自己正在一点一点坏掉。"),
+    "hazard.bed_green": ("The green sheets are eating into your skin!", "綠色的床單正在溶解你的皮膚！", "绿色的床单正在溶解你的皮肤！"),
+    "hazard.bed_blue": ("A lovely dream. You do not want to wake. You may never.", "一個很美的夢。你不想醒來，也可能再也醒不來。", "一个很美的梦。你不想醒来，也可能再也醒不来。"),
+    "hazard.bed_black": ("Teeth. More teeth. Get off the bed!", "牙齒。更多牙齒。快離開這張床！", "牙齿。更多牙齿。快离开这张床！"),
+    "hazard.bed_purple": ("Nobody who slept in a purple bed has been seen again.", "睡過紫色床的人，再也沒有人見過。", "睡过紫色床的人，再也没有人见过。"),
+    "hazard.bed_orange": ("You wake in another orange bed, somewhere down the beach.", "你在另一張橙色的床上醒來，不知道是沙灘的哪一段。", "你在另一张橙色的床上醒来，不知道是沙滩的哪一段。"),
+    "hazard.pillow_rest": ("Soft, dim, safe. You could sleep here for a week.", "柔軟、昏暗、安全。你可以在這裡睡上一個星期。", "柔软、昏暗、安全。你可以在这里睡上一个星期。"),
+    "hazard.gale": ("The stairs lurch. Crouch and hold on!", "階梯猛地一晃。蹲下，抓緊！", "阶梯猛地一晃。蹲下，抓紧！"),
+    "hazard.marble_talk": ("Low voices, humming, in a tongue you do not know.", "低低的說話聲，像嗡鳴。你聽不懂。", "低低的说话声，像嗡鸣。你听不懂。"),
+    "hazard.weeper": ("You have seen the Weeper.", "你看見了哭泣者。", "你看见了哭泣者。"),
+    "hazard.burnt_stage": ("Someone in the burnt seats is giggling.", "燒焦的座位那邊有人在笑。", "烧焦的座位那边有人在笑。"),
+    "hazard.playground_dark": ("Screams and rustling among the trees. Get back to the trail!", "樹林裡有尖叫和沙沙聲。回到小徑上！", "树林里有尖叫和沙沙声。回到小径上！"),
+    "hazard.escalator": ("Metal shrieks somewhere above. An escalator has sped up.", "樓上傳來金屬的尖叫。有一座手扶梯變快了。", "楼上传来金属的尖叫。有一座扶梯变快了。"),
+    "hazard.lights351": ("The lights go out. Only the exit signs are left. Doors are opening.", "燈全滅了，只剩下出口標誌的綠光。有門打開了。", "灯全灭了，只剩下出口标志的绿光。有门打开了。"),
+    "hazard.detergent": ("The chemical smell makes your head spin.", "藥水味讓你頭昏腦脹。", "药水味让你头昏脑胀。"),
+    "hazard.house_smoke": ("Thick smoke. Crouch and stay low!", "煙很濃。蹲低走！", "烟很浓。蹲低走！"),
+    "hazard.the_woman": ("Why won't anyone stay with me?", "為什麼就不能有人留下來陪陪我？", "为什么就不能有人留下来陪陪我？"),
+    "hazard.tom": ("A poster of Tom Hound smiles at you. Fresh burgers, every 40 hours.", "海報上的獵犬湯姆對你笑。漢堡每四十小時補一次。", "海报上的猎犬汤姆对你笑。汉堡每四十小时补一次。"),
+    "hazard.rv_shift": ("The motorhome changes lanes. Which one is next door now?", "房車換了車道。現在隔壁是哪一輛？", "房车换了车道。现在隔壁是哪一辆？"),
+    "hazard.park_he": ("They seemed to enjoy their time with me. We never spoke.", "他們好像很享受跟我在一起的時光。我們從來沒說過話。", "他们好像很享受跟我在一起的时光。我们从来没说过话。"),
+    "hazard.auld_yin": ("A great shadow passes over the moor.", "一個巨大的影子掠過草原。", "一个巨大的影子掠过草原。"),
+    "hazard.auld_gust": ("Wings beat, and the gust pushes you away from the mound.", "翅膀一拍，一陣狂風把你推離土丘。", "翅膀一拍，一阵狂风把你推离土丘。"),
+    "hazard.dust888": ("The white dust gets into your lungs.", "白色的粉末跑進你的肺裡。", "白色的粉末跑进你的肺里。"),
+    "hazard.amica": ("An Amica dog has decided that you are its friend.", "一隻阿米卡犬認定你是牠的朋友了。", "一只阿米卡犬认定你是它的朋友了。"),
+    "hazard.dark_dwelling": ("You went in alone. Something in here knows this is its home.", "你一個人走了進來。這裡面有誰，知道這是他的家。", "你一个人走了进来。这里面有谁，知道这是他的家。"),
+    "hazard.statues890": ("The statue has turned its head toward you.", "那座雕像把頭轉向你了。", "那座雕像把头转向你了。"),
+    "hazard.nine_am": ("It is nine in the morning.", "現在是上午九點。", "现在是上午九点。"),
+    "hazard.stay899": ("Your hands look older. Decide soon.", "你的手看起來老了。快點決定。", "你的手看起来老了。快点决定。"),
+    "hazard.lullaby": ("A music box is playing a lullaby, very far away.", "很遠的地方，音樂盒在放搖籃曲。", "很远的地方，音乐盒在放摇篮曲。"),
+    "hazard.bare_mattress": ("You wake up in the middle of the store again.", "你又在店的正中央醒來了。", "你又在店的正中央醒来了。"),
+    "book.831.title": ("Recovered Log", "已恢復的資料", "已恢复的资料"),
+    "book.831.0": ("GENE FUSION 11.6\nLog error: invalid date\n\nTank 2, infusion 108 starting...\nWARNING: no sedative found. The patient may be in severe pain.\nContinue? [y/N] y", "基因融合 版本 11.6\n日誌錯誤：日期無效\n\n2 號缸 輸注 108 啟動中……\n警告：未檢測到鎮靜劑。患者可能嚴重疼痛。\n是否繼續？[y/N] y", "基因融合 版本 11.6\n日志错误：日期无效\n\n2 号缸 输注 108 启动中……\n警告：未检测到镇静剂。患者可能严重疼痛。\n是否继续？[y/N] y"),
+    "book.831.1": ("Progress: 98%\n!! CRITICAL !! Power subsystem at 101% of its safe limit. Going on will cause permanent damage.\nContinue? [y/N] y", "輸注進度：98%\n！！嚴重警告！！能源子系統溫度已達安全限制的 101%。繼續將造成不可逆的損傷。\n是否繼續？[y/N] y", "输注进度：98%\n！！严重警告！！能源子系统温度已达安全限制的 101%。继续将造成不可逆的损伤。\n是否继续？[y/N] y"),
     "hazard.room_sign": ("The sign says you are on floor -01.1.", "牌子上寫著：你在 -01.1 樓。", "牌子上写着：你在 -01.1 楼。"),
     "flight.wait": ("Flight to Level %s is not boarding yet. Please wait %s s.", "前往 Level %s 的航班尚未開始登機，請再等候 %s 秒。"),
     "matrix.sit": ("You sit down. It is very quiet.", "你坐了下來。非常安靜。"),

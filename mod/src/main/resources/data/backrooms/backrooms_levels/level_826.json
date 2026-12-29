@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_826",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "這是一場夢。睡夠六到八個小時，你就會在原來的地方醒來",
+      "trigger": "time:480-240"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "掉進巨手下面的坑裡。沒有人知道會怎樣",
+      "trigger": "low:12"
+    }
+  ]
 }

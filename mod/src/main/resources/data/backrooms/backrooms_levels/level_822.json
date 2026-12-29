@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_822",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:level_11",
+      "desc": "沿著公路一直走。遠處那點微弱的光，是一座無垠的城市",
+      "trigger": "walk:wet_asphalt:150"
+    }
+  ]
 }

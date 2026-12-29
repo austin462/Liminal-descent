@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_812",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "找到這一層的邊緣，從邊緣跳出去：藍色通道",
+      "trigger": "low:20"
+    }
+  ]
 }

@@ -1,24 +1,24 @@
 {
   "dimension": "backrooms:level_811",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_817",
-      "desc": "跟随他们将带你去到Level 817的龙骷峰",
-      "weight": 3
+      "desc": "跟著山洞裡指向前方的鏽人走：龍骷峰",
+      "trigger": "near:rust_figure:3"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_170",
-      "desc": "据说位于伊卡洛斯附近的一些坑洞通向Level 170，但这一点尚待确认",
-      "weight": 3
+      "desc": "伊卡洛斯附近的坑洞，據說通往 Level 170",
+      "trigger": "low:24"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_466",
-      "desc": "还有报告称，有人潜入了冈尼尔周围的河流中，后在Level 466的湖泊中浮出水面",
-      "weight": 3
+      "desc": "潛進岡尼爾周圍的河，從 Level 466 的湖裡浮出來",
+      "trigger": "swim:0-54"
     }
   ]
 }

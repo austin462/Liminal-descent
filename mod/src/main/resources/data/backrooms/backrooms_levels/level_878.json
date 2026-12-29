@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_878",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:level_303",
+      "desc": "帶著離開的念頭，把自己浸到河水裡",
+      "trigger": "swim"
+    }
+  ]
 }

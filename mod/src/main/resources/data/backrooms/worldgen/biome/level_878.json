@@ -3,11 +3,12 @@
   "temperature": 0.8,
   "downfall": 0.0,
   "effects": {
-    "fog_color": 7694125,
-    "sky_color": 7694125,
-    "water_color": 4151882,
+    "fog_color": 13689068,
+    "sky_color": 8172780,
+    "water_color": 4876922,
     "water_fog_color": 1714722,
-    "grass_color": 9087072,
+    "grass_color": 10266700,
+    "foliage_color": 8818753,
     "mood_sound": {
       "sound": "minecraft:ambient.cave",
       "tick_delay": 6000,

@@ -1,12 +1,12 @@
 {
   "dimension": "backrooms:level_876",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_445",
-      "desc": "在小径上游荡过长距离后即可来到Level 445",
-      "weight": 3
+      "desc": "在小徑上遊蕩很長一段路",
+      "trigger": "walk:asphalt:220"
     }
   ]
 }

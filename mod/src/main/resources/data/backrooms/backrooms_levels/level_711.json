@@ -6,7 +6,7 @@
       "how": "special",
       "to": "backrooms:level_8",
       "desc": "大島的山洞，往最深處走",
-      "weight": 12,
+      "weight": 3,
       "trigger": "in:cave_mouth"
     },
     {
@@ -20,8 +20,7 @@
       "how": "special",
       "to": "backrooms:anywhere",
       "desc": "在船骸裡被水浸透的木板之間待著",
-      "trigger": "near:soaked_plank:90",
-      "weight": 4
+      "trigger": "near:soaked_plank:90"
     }
   ]
 }

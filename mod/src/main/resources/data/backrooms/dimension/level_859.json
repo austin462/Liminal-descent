@@ -1,5 +1,5 @@
 {
-  "type": "backrooms:outdoor_night",
+  "type": "backrooms:bright",
   "generator": {
     "type": "backrooms:backrooms",
     "biome_source": {

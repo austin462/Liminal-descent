@@ -1,5 +1,13 @@
 {
   "dimension": "backrooms:level_899",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "跟管理員卡爾說你不能留下，她會帶你走回去",
+      "weight": 3,
+      "trigger": "near:keeper_karl:3"
+    }
+  ]
 }

@@ -1,22 +1,25 @@
 {
   "dimension": "backrooms:level_888",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
-      "to": "backrooms:level_63",
-      "desc": "击杀一只将你作为猎物的负蚤织工或骸布潜行者，可使你切入Level 63",
-      "weight": 3
-    },
-    {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_11",
-      "desc": "目前，对于这种极其罕见的情况，记录在案的终点有Level 11和Level 9…"
+      "desc": "接觸天外存在之後，會在別的地方醒來",
+      "weight": 12,
+      "trigger": "near:light_helix:4"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_974",
+      "desc": "接觸天外存在之後，偶爾會是 Level 974",
+      "trigger": "near:light_helix:4"
     },
     {
       "how": "other",
-      "to": "backrooms:level_974",
-      "desc": "目前，对于这种极其罕见的情况，记录在案的终点有Level 11和Level 9…"
+      "to": "backrooms:unknown",
+      "desc": "據說殺死把你當獵物的負蚤織工，會切入 Level 63",
+      "weight": 4
     }
   ]
 }
