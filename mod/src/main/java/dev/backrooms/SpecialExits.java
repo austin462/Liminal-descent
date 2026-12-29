@@ -41,6 +41,7 @@ public final class SpecialExits {
         t.putInt("x", spot.getX());
         t.putInt("z", spot.getZ());
         p.getPersistentData().put(KEY, t);
+        SelfNoclip.arrived(p);
     }
 
     static List<Exit> with(ServerPlayer p, String trigger) {

@@ -177,6 +177,7 @@ Level 51–100 在 `tools/levels_51_100.py`、`tools/blocks3.py`（方塊），�
 - 動態光源：Sodium Dynamic Lights*（拿著火把、燈籠會照亮周圍）
 - 腳步聲：The Sound of Walking*（依地面材質發出不同腳步聲）
 - 第一人稱：First-person Model*＋Not Enough Animations*（低頭看得到自己的身體）。它的開關鍵預設不綁定（原本的 F6 太容易誤按，按到手就變回原版）
+- 主動切出：在同一層待滿 5 分鐘後，按住 G 三秒（按鍵可改；時間用 `/gamerule backroomsNoclipDelay 秒數` 調整）。目的地照這一層的切出記錄，沒有記錄就從它的其他出口裡挑
 - 放大鏡：按住 C，滾輪調整倍率（Backrooms Core 內建，手感照 Zoomify；Zoomify 本身在 1.21.1 只有 Fabric 版）
 - Mouse Tweaks：背包拖曳與滾輪搬物品
 - 預設設定：第一次啟動時套用一次（音樂關閉、介面 3x、走路晃動關閉、亮度最高、視距 12……），之後不會蓋掉你自己改的設定
@@ -209,8 +210,8 @@ Sodium 固定在 0.8.13，因為 Iris 只支援這版；Sodium Extra 與 Reese's
 - `mod/`：模組原始碼（Java，NeoForge 21.1）
 - `pack/`：模組包（packwiz 格式）
 - `tools/`：貼圖、音效、JSON 產生器（全部程式生成，沒有外部素材）
-- `Liminal-Descent-0.2.0-beta.3.zip`：匯出的模組包（CurseForge 格式），可直接匯入 CurseForge App / Prism / HMCL / PCL2
-- `Liminal-Descent-0.2.0-beta.3.mrpack`：同一個模組包的 Modrinth 格式，可匯入 Modrinth App / Prism
+- `Liminal-Descent-0.2.0-beta.4.zip`：匯出的模組包（CurseForge 格式），可直接匯入 CurseForge App / Prism / HMCL / PCL2
+- `Liminal-Descent-0.2.0-beta.4.mrpack`：同一個模組包的 Modrinth 格式，可匯入 Modrinth App / Prism
 
 ## 建置
 

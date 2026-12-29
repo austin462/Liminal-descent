@@ -79,7 +79,7 @@ public final class CommonEvents {
             return;
         }
         if (here != null) { SpecialExits.tick(player); Hazards.tick(player); ThinWalls.tick(player); }
-        if (here != null && player.tickCount % 20 == 0) { ThinWalls.second(player); SpecialExits.second(player); Hazards.second(player); }
+        if (here != null && player.tickCount % 20 == 0) { SelfNoclip.second(player); ThinWalls.second(player); SpecialExits.second(player); Hazards.second(player); }
         if (here == Levels.LEVEL_0) Lobby.tick(player);
         else if (here != null) Dread.tick(player);
 
@@ -234,7 +234,7 @@ public final class CommonEvents {
 
     @SubscribeEvent
     public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
-        if (event.getEntity() instanceof ServerPlayer p) { Lobby.forget(p); Dread.forget(p); Matrix.forget(p); ThinWalls.forget(p); Stages.forgetPlayer(p); dev.backrooms.story.Story.forget(p); }
+        if (event.getEntity() instanceof ServerPlayer p) { Lobby.forget(p); Dread.forget(p); Matrix.forget(p); ThinWalls.forget(p); SelfNoclip.forget(p); Stages.forgetPlayer(p); dev.backrooms.story.Story.forget(p); }
     }
 
     @SubscribeEvent
@@ -259,6 +259,8 @@ public final class CommonEvents {
             reg.playToClient(dev.backrooms.net.GazePayload.TYPE, dev.backrooms.net.GazePayload.STREAM_CODEC, (payload, ctx) -> ClientSanity.gaze(payload.state()));
             reg.playToServer(dev.backrooms.net.BuildPayload.TYPE, dev.backrooms.net.BuildPayload.STREAM_CODEC,
                     (payload, ctx) -> ctx.enqueueWork(() -> { if (ctx.player() instanceof ServerPlayer sp) dev.backrooms.story.Story.build(sp, payload.device()); }));
+            reg.playToServer(dev.backrooms.net.SelfNoclipPayload.TYPE, dev.backrooms.net.SelfNoclipPayload.STREAM_CODEC,
+                    (payload, ctx) -> ctx.enqueueWork(() -> { if (ctx.player() instanceof ServerPlayer sp) SelfNoclip.onHold(sp); }));
             reg.playToServer(dev.backrooms.net.WallPushPayload.TYPE, dev.backrooms.net.WallPushPayload.STREAM_CODEC,
                     (payload, ctx) -> ctx.enqueueWork(() -> {
                         if (ctx.player() instanceof ServerPlayer sp) Entry.onWallPush(sp);

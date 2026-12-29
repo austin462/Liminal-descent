@@ -136,11 +136,13 @@ HANDBOOK = [
         "三種出口", "門、閾界、切出。", [
             "&e門&r：&e碰到&r就會進去，不用按任何鍵。門的&e外觀&r決定它通往哪裡；這一層沒有記錄的門是鎖著的。",
             "&e平滑閾界&r：走廊會越走越像另一個地方——材質、燈光一點一點換掉。走到底就無縫進入下一層。",
-            "&e切出&r：薄弱的牆會&e閃一下黑、掉碎屑、發出低沉的嗡鳴&r（十二格內，每三秒一次），循著聲音找到它，面對它&e按住 W 五秒&r就會穿過去。推三秒後畫面會告訴你：「實心」就換一面牆，「牆在往後退」就繼續推。也可以掉出地板或跑到結構外面（Level 7 是潛到海底）。只會去這一層記錄過的地方；沒有記錄的話，你只會在同一層的別處醒來。"],
+            "&e切出&r：薄弱的牆會&e閃一下黑、掉碎屑、發出低沉的嗡鳴&r（十二格內，每三秒一次），循著聲音找到它，面對它&e按住 W 五秒&r就會穿過去。推三秒後畫面會告訴你：「實心」就換一面牆，「牆在往後退」就繼續推。也可以掉出地板或跑到結構外面（Level 7 是潛到海底）。只會去這一層記錄過的地方；沒有記錄的話，你只會在同一層的別處醒來。",
+            "&e主動切出&r：在同一層待滿&e五分鐘&r後，&e按住 G 三秒&r就能把自己推出去（按鍵可以在設定裡改）。這一層有切出記錄就照記錄走，沒有的話會落到這一層其他出口通往的地方。換層或死掉，時間重新算。"],
         "Three Kinds of Exits", "Doors, thresholds, noclips.", [
             "&eDoors&r: &etouch a door&r and you go through, no button needed. Its &elooks&r decide where it leads. Doors this level has no record of are locked.",
             "&eSmooth thresholds&r: a hallway slowly turns into somewhere else, its materials and lights changing bit by bit. Walk to the end and you are in the next level.",
-            "&eNoclips&r: thin walls &eflicker black, shed crumbs and hum&r (within twelve blocks, every three seconds). Follow the sound, then &ehold W into it for five seconds&r. After three seconds the screen tells you: if it is solid, try another wall; if it is giving way, keep pushing. You can also fall through the floor, or get outside the structure (in Level 7, diving to the bottom). They only lead where this level's records say; if there are none, you just wake up elsewhere in the same level."])),
+            "&eNoclips&r: thin walls &eflicker black, shed crumbs and hum&r (within twelve blocks, every three seconds). Follow the sound, then &ehold W into it for five seconds&r. After three seconds the screen tells you: if it is solid, try another wall; if it is giving way, keep pushing. You can also fall through the floor, or get outside the structure (in Level 7, diving to the bottom). They only lead where this level's records say; if there are none, you just wake up elsewhere in the same level.",
+            "&eNoclipping on purpose&r: after &efive minutes&r in one level, &ehold G for three seconds&r to push yourself out (you can rebind it in Controls). It follows this level's noclip records; with none, you land where one of its other exits leads. Changing levels or dying restarts the clock."])),
     ("home", 7.5, 0, "backrooms:home_key", text(
         "家", "一個你可以一直回去的地方。", [
             "&e走過 15 個不同的層&r之後，你的口袋裡會多出一把&e家門鑰匙&r。在後室任何一層&e按住右鍵五秒&r，就會回到家：一棟只屬於你的房子，和一個被牆圍起來的院子。牆挖不動。",

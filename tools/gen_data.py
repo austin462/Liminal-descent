@@ -909,6 +909,10 @@ MSG = {
     "entry.1": ("You lean into the wall. Keep walking…", "牆比你想的還要冷。", "墙比你想的还要冷。"),
     "entry.2": ("The wall feels a little soft…", "牆摸起來有點軟……", "墙摸起来有点软……"),
     "entry.3": ("You can hear fluorescent lights buzzing.", "你聽見日光燈的嗡嗡聲。", "你听见日光灯的嗡嗡声。"),
+    "noclip_key.ready": ("This place is loosening its grip. Hold [%s] to noclip out.", "這裡快抓不住你了。按住 [%s] 可以切出。", "这里快抓不住你了。按住 [%s] 可以切出。"),
+    "noclip_key.wait": ("This place still has hold of you. %s to go.", "這裡還抓著你不放。還要 %s。", "这里还抓着你不放。还要 %s。"),
+    "noclip_key.pushing": ("You are slipping out of here…", "你正在從這裡滑出去……", "你正在从这里滑出去……"),
+    "noclip_key.not_here": ("You can't noclip out of here.", "這裡切不出去。", "这里切不出去。"),
     "push.solid": ("This wall is solid. Look for one that flickers black and buzzes.", "這面牆是實心的。找那種會閃黑、會嗡嗡響的牆。"),
     "push.none": ("Nothing gives way. This level has other ways out.", "牆紋絲不動。這一層得找別的出路。", "墙纹丝不动。这一层得找别的出路。"),
     "unrecorded": ("Nobody has mapped this level yet. A green door, never far away, leads back to %s.", "這一層還沒有人記錄過。附近一定有一扇綠色的門，可以回到 %s。"),
@@ -1405,6 +1409,8 @@ for idx, lang in enumerate(["en_us", "zh_tw", "zh_cn"]):
     L[f"{NS}.no_light"] = ("The light dies the moment you set it down.", "光源一放下就失去了作用。", "光源一放下就失去了作用。")[idx]
     L[f"{NS}.woke_up"] = ("You wake up on damp carpet. You are still in the Backrooms.", "你在潮濕的地毯上醒來。你還在後室裡。", "你在潮湿的地毯上醒来。你还在后室里。")[idx]
     L[f"subtitles.{NS}.entity.breath"] = ("Something breathes", "有東西在呼吸", "有东西在呼吸")[idx]
+    L[f"key.{NS}.noclip"] = ("Noclip out (hold; after 5 minutes in a level)", "主動切出（在一層待滿 5 分鐘後，按住）", "主动切出（在一层待满 5 分钟后，按住）")[idx]
+    L["gamerule.backroomsNoclipDelay"] = ("Backrooms: seconds in a level before you can noclip out with the key", "後室：在一層待滿幾秒後才能按鍵切出", "后室：在一层待满几秒后才能按键切出")[idx]
     L[f"key.{NS}.zoom"] = ("Zoom (hold; scroll to adjust)", "放大鏡（按住，滾輪調整倍率）", "放大镜（按住，滚轮调整倍率）")[idx]
     L[f"key.categories.{NS}"] = ("Backrooms", "後室", "后室")[idx]
     L[f"{NS}.door.locked"] = ("It's locked.", "門鎖住了。", "门锁住了。")[idx]

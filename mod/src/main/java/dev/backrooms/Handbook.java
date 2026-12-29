@@ -165,7 +165,7 @@ public final class Handbook {
             return;
         }
         if (p.tickCount % 40 == 0) {
-            if (!d.getBoolean(READ) && has(p)) p.displayClientMessage(t("remind").copy().withStyle(ChatFormatting.YELLOW), true);
+            if (!d.getBoolean(READ) && has(p) && !SelfNoclip.speaking(p)) p.displayClientMessage(t("remind").copy().withStyle(ChatFormatting.YELLOW), true);
             // 到了新的層：提醒一聲，內容自己翻
             int n2 = Home.explored(p);
             if (n2 != d.getInt(PAGES)) {

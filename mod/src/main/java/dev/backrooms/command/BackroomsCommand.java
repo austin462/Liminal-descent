@@ -174,6 +174,7 @@ public final class BackroomsCommand {
                 .then(Commands.literal("stay").requires(s -> s.hasPermission(2)).then(Commands.argument("seconds", com.mojang.brigadier.arguments.IntegerArgumentType.integer(0, 36000)).executes(c -> {
                     dev.backrooms.Stages.skip(c.getSource().getPlayerOrException(), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "seconds"));
                     dev.backrooms.Hazards.skip(c.getSource().getPlayerOrException(), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "seconds"));
+                    dev.backrooms.SelfNoclip.skip(c.getSource().getPlayerOrException(), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "seconds"));
                     return 1;
                 })))
                 .then(Commands.literal("hunt").requires(s -> s.hasPermission(2)).executes(c -> {
