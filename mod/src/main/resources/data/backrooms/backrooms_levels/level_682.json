@@ -1,12 +1,12 @@
 {
   "dimension": "backrooms:level_682",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_47",
-      "desc": "进入一个树洞，当你再次出来时，会发现自己身处于 Level 47",
-      "weight": 3
+      "desc": "鑽進灰樹的樹洞，再出來。聽說已經失效了",
+      "trigger": "touch:grey_treehole"
     }
   ]
 }

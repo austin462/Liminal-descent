@@ -6,15 +6,13 @@
       "how": "special",
       "to": "backrooms:level_39",
       "desc": "爬過森林天花板上的洞",
-      "trigger": "in:ceiling_hole",
-      "weight": 4
+      "trigger": "in:ceiling_hole"
     },
     {
       "how": "special",
       "to": "backrooms:level_62",
       "desc": "穿過某片森林，出來時已經在另一邊",
-      "trigger": "far:350",
-      "weight": 4
+      "trigger": "far:350"
     },
     {
       "how": "special",

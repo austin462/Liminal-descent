@@ -1,12 +1,12 @@
 {
   "dimension": "backrooms:level_601",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
-      "to": "backrooms:level_0",
-      "desc": "一个从小岛延展到锡安1再回到Level 0的笑容",
-      "weight": 3
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "偽現實：書架中間長出一間你認得的房間。那扇門有時候是真的",
+      "style": "wooden"
     }
   ]
 }

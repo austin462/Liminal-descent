@@ -1,25 +1,31 @@
 {
   "dimension": "backrooms:level_667",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_611",
-      "desc": "在此层级的商场内找到一家牛排店，牛排店的后厨内有着鲜血涂抹的墙壁，切入此墙壁会…",
-      "weight": 3
+      "desc": "牛排店的後廚，塗滿鮮血的那面牆",
+      "trigger": "touch:viscera"
     },
     {
-      "how": "noclip",
+      "how": "special",
       "to": "backrooms:level_628",
-      "desc": "在一处有着蓝色标记的防腐层上凿开入口，拨开这层防腐层切入其下层的紫花沙会使你切…",
-      "weight": 3
+      "desc": "荒廢的球裡，防腐層底下的紫花沙",
+      "trigger": "kneel:periwinkle_sand"
     },
     {
       "how": "door",
       "to": "backrooms:level_277",
-      "desc": "找到四联尖塔内随机出现一处表面写有数字“277”的员工休息室，携带手机等通讯设…",
-      "style": "metal",
-      "weight": 3
+      "desc": "四聯尖塔裡，門牌寫著 277 的員工休息室",
+      "style": "white"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "照順序喝完三杯咖啡，然後睡著",
+      "weight": 0.6,
+      "trigger": "use:yellow_cup"
     }
   ]
 }

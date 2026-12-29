@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_648",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "沙地上剛好容得下一個人的坑。當地人不想冒險",
+      "trigger": "in:person_hole"
+    }
+  ]
 }

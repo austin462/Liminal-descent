@@ -6,15 +6,13 @@
       "how": "door",
       "to": "backrooms:level_500",
       "desc": "爬進海軍軍艦艦橋上的破窗",
-      "style": "glass",
-      "weight": 4
+      "style": "glass"
     },
     {
       "how": "door",
       "to": "backrooms:level_515",
       "desc": "倒置太空梭的助推器噴嘴",
-      "style": "vent",
-      "weight": 4
+      "style": "vent"
     },
     {
       "how": "door",

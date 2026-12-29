@@ -1,5 +1,19 @@
 {
   "dimension": "backrooms:level_654",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "原路返回",
+      "style": "metal"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "地板上的裂縫",
+      "weight": 0.6,
+      "trigger": "in:cave_mouth"
+    }
+  ]
 }

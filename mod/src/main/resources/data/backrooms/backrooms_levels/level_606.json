@@ -1,18 +1,18 @@
 {
   "dimension": "backrooms:level_606",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_0",
-      "desc": "目前，所有有关伪层级的信息都来自于出现在Level 0到Level 8的躯体身…",
-      "weight": 3
+      "desc": "一直往黑暗裡走。關於這裡的紀錄，都是在 Level 0 到 Level 8 的屍體身上找到的",
+      "trigger": "far:300"
     },
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_8",
-      "desc": "目前，所有有关伪层级的信息都来自于出现在Level 0到Level 8的躯体身…",
-      "weight": 3
+      "desc": "一直往黑暗裡走",
+      "trigger": "far:300"
     }
   ]
 }

@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_626",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "穿過圍牆東南邊的圓洞，把自己整個沉進黑色的海裡十秒",
+      "trigger": "swim"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "塔頂的機器：把你的全名交給它",
+      "trigger": "use:name_machine"
+    }
+  ]
 }

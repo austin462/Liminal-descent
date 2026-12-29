@@ -1,12 +1,19 @@
 {
   "dimension": "backrooms:level_688",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_827",
-      "desc": "在上面入睡者将会被传送至Level 827",
-      "weight": 3
+      "desc": "爬上地表：海邊那張黃色的床。睡一覺",
+      "trigger": "on:minecraft.yellow_bed"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_602",
+      "desc": "地表岩石上的活板門",
+      "trigger": "on:rust_hatch",
+      "weight": 4
     }
   ]
 }

@@ -137,7 +137,7 @@ public final class Noclip {
                 level.getChunk(s);
                 for (int dx = 0; dx < 7; dx++) for (int k = 0; k < 13; k++) {      // 先試原本的高度，再往上下找
                     BlockPos q = s.offset(dx, k % 2 == 0 ? -k / 2 : (k + 1) / 2, 0);
-                    if (level.getBlockState(q.below()).isSolid() && level.getBlockState(q).isAir() && level.getBlockState(q.above()).isAir()) return q;
+                    BlockState under = level.getBlockState(q.below()); if ((under.isSolid() || under.is(net.minecraft.world.level.block.Blocks.SNOW)) && level.getBlockState(q).isAir() && level.getBlockState(q.above()).isAir()) return q;
                 }
             }
         }

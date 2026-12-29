@@ -1,19 +1,27 @@
 {
   "dimension": "backrooms:level_678",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
-    {
-      "how": "threshold",
-      "to": "backrooms:level_105",
-      "desc": "进入或离开教堂时，有极微小的概率将流浪者传送至Level 105",
-      "weight": 3
-    },
     {
       "how": "door",
       "to": "backrooms:level_165",
-      "desc": "从主门离开会去往Level 165",
+      "desc": "鐵絲網圍籬的主門",
       "style": "metal",
-      "weight": 3
+      "weight": 4
+    },
+    {
+      "how": "door",
+      "to": "backrooms:level_105",
+      "desc": "進出教堂的時候，極小的機率",
+      "style": "wooden",
+      "weight": 4
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_910",
+      "desc": "被困在「關機」事件裡",
+      "weight": 0.4,
+      "trigger": "late:minecraft.grass_block:900"
     }
   ]
 }

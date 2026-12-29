@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_677",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:back",
+      "desc": "溫柔一點。它最終會離開的",
+      "trigger": "late:inner_wall:150"
+    }
+  ]
 }

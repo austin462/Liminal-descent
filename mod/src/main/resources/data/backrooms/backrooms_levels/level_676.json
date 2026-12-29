@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_676",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "從外面上鎖的門",
+      "style": "metal"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "十八級臺階底下：把它縫起來。不要出聲",
+      "trigger": "use:stitched_flesh"
+    }
+  ]
 }

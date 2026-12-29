@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_700",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "轉身，離開崖邊，一直走",
+      "trigger": "far:220"
+    }
+  ]
 }

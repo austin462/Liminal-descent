@@ -1,5 +1,18 @@
 {
   "dimension": "backrooms:level_684",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "東側兩部嘎吱作響的電梯",
+      "style": "elevator"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:back",
+      "desc": "東側兩部嘎吱作響的電梯",
+      "style": "elevator"
+    }
+  ]
 }

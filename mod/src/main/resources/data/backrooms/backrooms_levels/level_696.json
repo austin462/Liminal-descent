@@ -1,12 +1,18 @@
 {
   "dimension": "backrooms:level_696",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_0",
-      "desc": "如果你在该层级中死亡，你将来到Level 0",
-      "weight": 3
+      "desc": "&c死在這裡：從陽台掉下去",
+      "trigger": "fall"
+    },
+    {
+      "how": "door",
+      "to": "backrooms:anywhere",
+      "desc": "按得到 -9999 層的電梯",
+      "style": "elevator"
     }
   ]
 }

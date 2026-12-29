@@ -749,6 +749,7 @@ for k, d in {"moon": dim(False, 0.55, 18000, INDOOR_SKY),        # 24：黑色�
              "sunset": dim(True, 0.05, 12300, REAL_SKY),         # 48：晴朗的日落
              "moonsea": dim(True, 0.22, 18000, REAL_SKY),        # 59、73：永恆的滿月
              "overcast": dim(True, 0.1, 6000, INDOOR_SKY),       # 405、407、442：陰天，亮但沒有太陽
+             "void": dim(True, 0.16, 18000, INDOOR_SKY),         # 698：沒有雲的太空
              "archive": dim_type(0.13),      # 906：燭光照不到的地方也還看得見輪廓
              "crescent": dim(True, 0.18, 90000, REAL_SKY),      # 97：永恆的彎月
              "cycle": dim(True, 0.0, None, REAL_SKY),            # 46：白天、夜晚、黎明
@@ -762,8 +763,9 @@ import levels_201_300  # noqa: E402
 import levels_301_400  # noqa: E402
 import levels_401_500  # noqa: E402
 import levels_501_600  # noqa: E402
+import levels_601_700  # noqa: E402
 import levels_901_999  # noqa: E402
-OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_501_600.build(E, S) | levels_901_999.build(E, S)
+OWN = levels_21_50.build(E, S) | levels_51_100.build(E, S) | levels_101_200.build(E, S) | levels_201_300.build(E, S) | levels_301_400.build(E, S) | levels_401_500.build(E, S) | levels_501_600.build(E, S) | levels_601_700.build(E, S) | levels_901_999.build(E, S)
 
 for lid, r in WIKI.items():
     n = r["n"]
@@ -1031,6 +1033,43 @@ MSG = {
     "hazard.addict": ("There is no reason to leave.", "沒有任何理由要離開。", "没有任何理由要离开。"),
     "hazard.glass_light": ("Every light in here has moved.", "所有的光都換了位置。", "所有的光都换了位置。"),
     "hazard.nadir": ("Nadir is pulling at you.", "Nadir 正在把你往下拉。", "Nadir 正在把你往下拉。"),
+    "hazard.end_near": ("The end is near. Nothing electric works here.", "終點近了。這裡的電器全都不會動。", "终点近了。这里的电器全都不会动。"),
+    "hazard.mirage": ("The town was right there a moment ago.", "剛剛那座城鎮明明還在那裡。", "刚刚那座城镇明明还在那里。"),
+    "hazard.lure": ("The humming is almost a melody. Come closer.", "嗡嗡聲幾乎像一段旋律。再靠近一點。", "嗡嗡声几乎像一段旋律。再靠近一点。"),
+    "hazard.parched": ("The closer you get, the drier your mouth is.", "越靠近中心，喉嚨越乾。", "越靠近中心，喉咙越干。"),
+    "hazard.sniper": ("A red dot. Get back inside the fence.", "身上多了一個紅點。快退回圍籬裡。", "身上多了一个红点。快退回围栏里。"),
+    "hazard.creak": ("Something creaked on the floor above. Or below.", "樓上有東西嘎吱了一聲。也可能是樓下。", "楼上有东西嘎吱了一声。也可能是楼下。"),
+    "hazard.still_looking": ("They are still looking at you.", "它們還是那樣看著你。", "它们还是那样看着你。"),
+    "hazard.slick": ("The film under your feet slides.", "腳底下的薄膜滑了一下。", "脚底下的薄膜滑了一下。"),
+    "hazard.swamp_breath": ("It shows you its breath. It is very hot.", "它向你展露它的氣息。好熱。", "它向你展露它的气息。好热。"),
+    "hazard.geyser": ("The geyser goes off beneath you.", "間歇泉在你腳下噴發了。", "间歇泉在你脚下喷发了。"),
+    "hazard.tablet": ("Your legs will not take you any closer to the tablet.", "你的腿不肯再靠近那塊石碑。", "你的腿不肯再靠近那块石碑。"),
+    "hazard.hollow": ("The painted man was facing the other way before.", "噴漆的人剛剛是面向另一邊的。", "喷漆的人刚刚是面向另一边的。"),
+    "hazard.father_turns": ("The great eye is turning. Get behind something.", "那隻眼睛轉過來了。快找東西擋住自己。", "那只眼睛转过来了。快找东西挡住自己。"),
+    "hazard.father_sees": ("The grey ray passes over you.", "灰色的光束掃過了你。", "灰色的光束扫过了你。"),
+    "hazard.isle_storm": ("A storm closes over the island. Only the sapphire tower stays clear.", "風暴蓋住了這座島。只有藍寶石塔沒事。", "风暴盖住了这座岛。只有蓝宝石塔没事。"),
+    "hazard.cold_rain": ("The rain hisses on your face.", "雨嘶嘶地落在你臉上。", "雨嘶嘶地落在你脸上。"),
+    "hazard.no_flowers": ("It has never received any flowers.", "它從來沒有收到過任何鮮花。", "它从来没有收到过任何鲜花。"),
+    "hazard.falls_again": ("Something heavy landed out in the desert.", "有重物掉在外面的沙漠裡。", "有重物掉在外面的沙漠里。"),
+    "hazard.solid_dark": ("The dark is not the absence of light. It is touching you.", "這不是沒有光。黑暗正在碰你。", "这不是没有光。黑暗正在碰你。"),
+    "hazard.sidewalk": ("Go no further. Something in the yard is watching.", "不要再往前。院子裡有東西在看你。", "不要再往前。院子里有东西在看你。"),
+    "hazard.yard": ("It has its hand on you.", "它的手搭在你身上了。", "它的手搭在你身上了。"),
+    "hazard.hell": ("It knows exactly what you are afraid of.", "它完全知道你在怕什麼。", "它完全知道你在怕什么。"),
+    "hazard.heavy_water": ("Heavy water. Your stomach turns.", "是重水。你一陣反胃。", "是重水。你一阵反胃。"),
+    "hazard.eyesight": ("Your sight grows a little worse.", "你的視力又差了一點。", "你的视力又差了一点。"),
+    "hazard.no_way_out": ("You pass the same mine prop again. Or one just like it.", "你又經過同一根坑木。或者只是很像。", "你又经过同一根坑木。或者只是很像。"),
+    "hazard.be_silent": ("Unauthorised noise. Do not run.", "未經許可的噪音。不要跑。", "未经许可的噪音。不要跑。"),
+    "hazard.burden": ("It is so heavy. Be gentle with it.", "它好重。對它溫柔一點。", "它好重。对它温柔一点。"),
+    "hazard.shutdown": ("The sunset flickers, as if someone were turning it off.", "夕陽閃了一下，像是有人要把它關掉。", "夕阳闪了一下，像是有人要把它关掉。"),
+    "hazard.light_eater": ("Every sound stops. Then the dark comes in.", "聲音先消失，然後黑暗湧了進來。", "声音先消失，然后黑暗涌了进来。"),
+    "hazard.steel_beast": ("Your light has been seen. The ground shakes in rhythm.", "你的光被看見了。地面有節奏地震動。", "你的光被看见了。地面有节奏地震动。"),
+    "hazard.furniture": ("That chair was not there before.", "那張椅子剛剛不在那裡。", "那张椅子刚刚不在那里。"),
+    "hazard.small_talk": ("Through the floor, someone is talking about the coffee machine.", "地板底下有人在聊壞掉的咖啡機。", "地板底下有人在聊坏掉的咖啡机。"),
+    "hazard.silk_car": ("Headlights. Get off the road.", "車燈。離開馬路。", "车灯。离开马路。"),
+    "hazard.fog_lungs": ("The fog is settling in your lungs.", "霧積在你的肺裡了。", "雾积在你的肺里了。"),
+    "hazard.stars_reject": ("The stars have formed a shape. It is turning towards you.", "星辰排成了一個形狀。它正在轉向你。", "星辰排成了一个形状。它正在转向你。"),
+    "hazard.blizzard": ("A blizzard is coming. Find a building.", "暴風雪要來了。快找一棟樓躲進去。", "暴风雪要来了。快找一栋楼躲进去。"),
+    "hazard.thin_ledge": ("The ground here is as thin as paper. Step back.", "這裡的地薄得像紙。往後退。", "这里的地薄得像纸。往后退。"),
     "hazard.room_sign": ("The sign says you are on floor -01.1.", "牌子上寫著：你在 -01.1 樓。", "牌子上写着：你在 -01.1 楼。"),
     "flight.wait": ("Flight to Level %s is not boarding yet. Please wait %s s.", "前往 Level %s 的航班尚未開始登機，請再等候 %s 秒。"),
     "matrix.sit": ("You sit down. It is very quiet.", "你坐了下來。非常安靜。"),

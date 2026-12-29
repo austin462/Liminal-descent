@@ -6,8 +6,7 @@
       "how": "special",
       "to": "backrooms:level_291",
       "desc": "在深水區一直往下潛",
-      "trigger": "low:50",
-      "weight": 4
+      "trigger": "low:50"
     },
     {
       "how": "special",
@@ -19,7 +18,7 @@
       "how": "special",
       "to": "backrooms:level_39",
       "desc": "在淺水區睡著",
-      "weight": 2.0,
+      "weight": 0.5,
       "trigger": "kneel:minecraft.sand"
     }
   ]

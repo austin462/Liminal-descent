@@ -1,12 +1,12 @@
 {
   "dimension": "backrooms:level_666",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "other",
+      "how": "special",
       "to": "backrooms:level_60",
-      "desc": "Level 60",
-      "weight": 3
+      "desc": "山魔王儀式：跪在寫著「歡迎來到地獄」的墊子上，活著把它做完",
+      "trigger": "kneel:hell_mat"
     }
   ]
 }

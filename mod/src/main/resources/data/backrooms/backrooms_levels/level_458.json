@@ -6,15 +6,13 @@
       "how": "special",
       "to": "backrooms:level_255",
       "desc": "天花板滴著藍色油漆的走廊盡頭",
-      "trigger": "touch:blue_drip_door",
-      "weight": 4
+      "trigger": "touch:blue_drip_door"
     },
     {
       "how": "special",
       "to": "backrooms:level_189",
       "desc": "上了鎖、刻著「已有人」的廁所門",
-      "trigger": "touch:occupied_door",
-      "weight": 4
+      "trigger": "touch:occupied_door"
     },
     {
       "how": "special",
@@ -26,8 +24,7 @@
       "how": "special",
       "to": "backrooms:level_64",
       "desc": "走進完全黑暗的儲藏室深處",
-      "trigger": "in:lightless_storage",
-      "weight": 4
+      "trigger": "in:lightless_storage"
     }
   ]
 }

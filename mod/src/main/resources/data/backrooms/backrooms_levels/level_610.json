@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_610",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "整面牆都是開關，只有一個是對的。仔細看，它有一點不一樣",
+      "trigger": "use:right_switch"
+    }
+  ]
 }

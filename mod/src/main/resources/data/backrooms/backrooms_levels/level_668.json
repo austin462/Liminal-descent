@@ -1,5 +1,12 @@
 {
   "dimension": "backrooms:level_668",
-  "_note": "由 Wiki 自動整理（佔位層級）",
-  "exits": []
+  "_note": "照 Wiki 手動整理",
+  "exits": [
+    {
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "驗光機的視孔裡，小路盡頭那顆有顏色的熱氣球",
+      "trigger": "on:minecraft.bamboo_mosaic"
+    }
+  ]
 }

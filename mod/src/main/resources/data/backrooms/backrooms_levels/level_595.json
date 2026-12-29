@@ -6,8 +6,7 @@
       "how": "door",
       "to": "backrooms:level_103",
       "desc": "大壩側面的防水門",
-      "style": "metal",
-      "weight": 4
+      "style": "metal"
     },
     {
       "how": "door",
@@ -19,14 +18,13 @@
       "how": "special",
       "to": "backrooms:level_39",
       "desc": "沿著森林裡的泥路一直走",
-      "trigger": "walk:minecraft.mud:90",
-      "weight": 4
+      "trigger": "walk:minecraft.mud:90"
     },
     {
       "how": "special",
       "to": "backrooms:level_422",
       "desc": "潛進湖裡",
-      "weight": 1.6,
+      "weight": 0.4,
       "trigger": "low:80"
     },
     {
@@ -39,15 +37,13 @@
       "how": "special",
       "to": "backrooms:level_365",
       "desc": "小島上的鏡子",
-      "trigger": "in:faint_mirror",
-      "weight": 4
+      "trigger": "in:faint_mirror"
     },
     {
       "how": "special",
       "to": "backrooms:anywhere",
       "desc": "走進森林盡頭的藍色通道",
-      "trigger": "low:8",
-      "weight": 4
+      "trigger": "low:8"
     }
   ]
 }

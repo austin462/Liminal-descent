@@ -2579,15 +2579,15 @@
 	task.1965F61135863F51.title: "抵达 Level 600"
 	quest.22296D8C4FC061A1.title: "Level 601「终点」"
 	quest.22296D8C4FC061A1.quest_subtitle: "M.E.G. 层级档案"
-	quest.22296D8C4FC061A1.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "终点被认为是一个“陷阱层级”，该层级将创造离开后室的错觉。层级的布局由一个看似无尽的现代图书馆组成，中心的主区域饰有金属字母，拼出“终点就快到了the end is near”一行字。进入此层级的流浪者将身处几乎完全寂静的环境，某些区域的测量值为-6.2 dB。层级的中心区域几乎和其他地方一样安静，尽管里面的计算机终端嗡嗡作响。建议留在这里不要探索，以免产生孤立感。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.22296D8C4FC061A1.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "终点被认为是一个“陷阱层级”，该层级将创造离开后室的错觉。层级的布局由一个看似无尽的现代图书馆组成，中心的主区域饰有金属字母，拼出“终点就快到了the end is near”一行字。进入此层级的流浪者将身处几乎完全寂静的环境，某些区域的测量值为-6.2 dB。层级的中心区域几乎和其他地方一样安静，尽管里面的计算机终端嗡嗡作响。建议留在这里不要探索，以免产生孤立感。", "", "&c终点近了。&r没有尽头的图书馆，架子全是空的，安静到不对劲。", "", "&a&l纪录过的走法&r", "・伪现实：书架中间长出一间你认得的房间。那扇门有时候是真的", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.7B69DF320304E931.title: "抵达 Level 601"
 	quest.25BE3D120C9A9EEC.title: "Level 602「夷原」"
 	quest.25BE3D120C9A9EEC.quest_subtitle: "M.E.G. 层级档案"
-	quest.25BE3D120C9A9EEC.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l潜在异常实体&r", "", "Level 602，最初名为PA462，为一片带有城镇及远处山峰之幻景，长度无限的盐原。及此刻落笔时，据信该层级仅有的实在部分就是这片盐床、浓重而闷热的空气与蔚蓝的天空。这种遥远的地貌与非自然特征要么是一种热力幻景（一种幻觉），要么是一种来自非欧效应的永久的遥不可及感。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.25BE3D120C9A9EEC.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l潜在异常实体&r", "", "Level 602，最初名为PA462，为一片带有城镇及远处山峰之幻景，长度无限的盐原。及此刻落笔时，据信该层级仅有的实在部分就是这片盐床、浓重而闷热的空气与蔚蓝的天空。这种遥远的地貌与非自然特征要么是一种热力幻景（一种幻觉），要么是一种来自非欧效应的永久的遥不可及感。", "", "看不到边的盐滩。远方有城镇，走到了就不见。", "", "&a&l纪录过的走法&r", "・盐滩上唯一一块岩石，顶上有一扇活板门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.0A3490F8F1FFC437.title: "抵达 Level 602"
 	quest.0FA6C0749402EEE5.title: "Level 603「𩽾𩾌鱼」"
 	quest.0FA6C0749402EEE5.quest_subtitle: "M.E.G. 层级档案"
-	quest.0FA6C0749402EEE5.quest_desc: ["{image:backrooms:textures/card/784909e08dfd.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l无实体威胁&r", "", "Level 603是一个大型景区，主要由在大多数西方国家出现的多种地理环境与人造物构成。该层级错落有致的乡村景观囊括了山脉、山谷和平原，分布着着农牧场、森林、带河流的草原和将它们分隔开的交错道路。该层级的景观缺乏物理变化，展现出无可比拟的单调，仅仅拥有大量地理地标，如河流、果园、山谷或山脉，紧邻数百条横穿层级的高架电缆线路。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0FA6C0749402EEE5.quest_desc: ["{image:backrooms:textures/card/784909e08dfd.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l无实体威胁&r", "", "Level 603是一个大型景区，主要由在大多数西方国家出现的多种地理环境与人造物构成。该层级错落有致的乡村景观囊括了山脉、山谷和平原，分布着着农牧场、森林、带河流的草原和将它们分隔开的交错道路。该层级的景观缺乏物理变化，展现出无可比拟的单调，仅仅拥有大量地理地标，如河流、果园、山谷或山脉，紧邻数百条横穿层级的高架电缆线路。", "", "所有电线都通往同一个地方。&c你也是。&r记得带水。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.4755F5D829E5E2D6.title: "抵达 Level 603"
 	quest.2D1B1D3ED7C1D9F8.title: "Level 604「沼泽精华」"
 	quest.2D1B1D3ED7C1D9F8.quest_subtitle: "M.E.G. 层级档案"
@@ -2595,43 +2595,43 @@
 	task.00D55DC17110476D.title: "抵达 Level 604"
 	quest.50701A051805D0BF.title: "Level 605「流浪者的喘歇处」"
 	quest.50701A051805D0BF.quest_subtitle: "M.E.G. 层级档案"
-	quest.50701A051805D0BF.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "取自一段录像的静止画面，呈现出Level 605的外部景象。在此地被唤作Level 605的休歇站，实则为一座小型服务站。其与一条四车道高速公路径直相邻，二者由路上一处简易岔口衔接，岔道蜿蜒延展，直通向加油泵与主楼。主楼前方的加油泵，尺寸规格专为普通民用轿车量身定制，然仅有寥寥数辆静停于前。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.50701A051805D0BF.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "取自一段录像的静止画面，呈现出Level 605的外部景象。在此地被唤作Level 605的休歇站，实则为一座小型服务站。其与一条四车道高速公路径直相邻，二者由路上一处简易岔口衔接，岔道蜿蜒延展，直通向加油泵与主楼。主楼前方的加油泵，尺寸规格专为普通民用轿车量身定制，然仅有寥寥数辆静停于前。", "", "黑沙漠里唯一亮著灯的休歇站。东西可以拿，记得走柜台。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.602AF3047C4CB4D3.title: "抵达 Level 605"
 	quest.32C7F4144FF99089.title: "Level 606「伪层级」"
 	quest.32C7F4144FF99089.quest_subtitle: "M.E.G. 层级档案"
-	quest.32C7F4144FF99089.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "伪层级是一个反虚空，是被物质（mass）填满的，纯粹虚空的反面事物。填满这个反虚空的物质大多是黑色的，其中一部分带有其他颜色的斑点。在这个反虚空内，呼吸与移动是可以进行的，填充该层级的物质能够轻松推开，并作为氧气的替代物品以用于呼吸。但是，这些物质仅仅是轻到足够被推开，而没有轻到无法站立在其上面。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.32C7F4144FF99089.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "伪层级是一个反虚空，是被物质（mass）填满的，纯粹虚空的反面事物。填满这个反虚空的物质大多是黑色的，其中一部分带有其他颜色的斑点。在这个反虚空内，呼吸与移动是可以进行的，填充该层级的物质能够轻松推开，并作为氧气的替代物品以用于呼吸。但是，这些物质仅仅是轻到足够被推开，而没有轻到无法站立在其上面。", "", "这一页什么都没有写。", "", "&a&l纪录过的走法&r", "・一直往黑暗里走。关于这里的纪录，都是在 Level 0 到 Level 8 的尸体身上找到的", "・一直往黑暗里走", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.207CC53C5D05309E.title: "抵达 Level 606"
 	quest.0CD221A545CE6B50.title: "Level 607「限制通行」"
 	quest.0CD221A545CE6B50.quest_subtitle: "M.E.G. 层级档案"
-	quest.0CD221A545CE6B50.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l潜在异常实体&r", "", "Level 607是一座山峦繁多而有植被生长的层级，与Level 76和Level 77接壤。它是由据信为一实体组织所运作的一处大型综合体的所在。而则它们不准人类进入，且这些建筑位于一数值未知，但离边界围栏距离长远处。此时还未获取到额外的信息。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0CD221A545CE6B50.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l潜在异常实体&r", "", "Level 607是一座山峦繁多而有植被生长的层级，与Level 76和Level 77接壤。它是由据信为一实体组织所运作的一处大型综合体的所在。而则它们不准人类进入，且这些建筑位于一数值未知，但离边界围栏距离长远处。此时还未获取到额外的信息。", "", "围篱里面很安全。&c不要跨过去，他们的射程很远。", "", "&a&l纪录过的走法&r", "・围篱内生锈的金属拱门。所有人都说不准用它", "・围篱内生锈的金属拱门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.35B355D2700D2727.title: "抵达 Level 607"
 	quest.0C60EA4F1FF1BB84.title: "Level 608「他者尚趣之珍库」"
 	quest.0C60EA4F1FF1BB84.quest_subtitle: "M.E.G. 层级档案"
-	quest.0C60EA4F1FF1BB84.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l存在单一、无害实体&r", "", "一台先驱级机车，其编号790，名为“Hardwicke”，车身涂有原伦敦及西北铁路公司标志性的黑色。Level 608是一个室内层级，由多座大型机车圆形车库和普通机车棚组成，其建筑材料有砖块、预制板与波纹金属等。这些空间相互连接，或通过宽阔大门直接相通，或借由走廊衔接。走廊内配备各类商业设施，如男女通用的洗手间、餐饮区域，还有摆满前厅顶尖制造商所制火车模型的货架。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0C60EA4F1FF1BB84.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l存在单一、无害实体&r", "", "一台先驱级机车，其编号790，名为“Hardwicke”，车身涂有原伦敦及西北铁路公司标志性的黑色。Level 608是一个室内层级，由多座大型机车圆形车库和普通机车棚组成，其建筑材料有砖块、预制板与波纹金属等。这些空间相互连接，或通过宽阔大门直接相通，或借由走廊衔接。走廊内配备各类商业设施，如男女通用的洗手间、餐饮区域，还有摆满前厅顶尖制造商所制火车模型的货架。", "", "永无需入场费的铁路博物馆。火车头谁也推不动。", "", "&a&l纪录过的走法&r", "・圆形车库里，没有停车、发著白光的车位", "・走廊上挂著 QR 码的蓝门", "・走廊上挂著 QR 码的普通木门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.37C2492F0EC47965.title: "抵达 Level 608"
 	quest.3D87C11E8C794D9C.title: "Level 609「衰变带」"
 	quest.3D87C11E8C794D9C.quest_subtitle: "M.E.G. 层级档案"
-	quest.3D87C11E8C794D9C.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "Level 609的外观是一座建立于19世纪末20世纪初的英国宅邸，不过这里偶尔会出现无面灵，这些无面灵都穿着19世纪的女仆装。该层级有厨房、卧室、餐厅、走廊、画廊，以及佣人的房间。这些房间内存在大量的补给，可能是普通的食物或是杏仁水。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3D87C11E8C794D9C.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "Level 609的外观是一座建立于19世纪末20世纪初的英国宅邸，不过这里偶尔会出现无面灵，这些无面灵都穿着19世纪的女仆装。该层级有厨房、卧室、餐厅、走廊、画廊，以及佣人的房间。这些房间内存在大量的补给，可能是普通的食物或是杏仁水。", "", "走上三楼，再上去又是一楼。豪宅一直在烂掉。", "", "&a&l纪录过的走法&r", "・一楼餐厅里的大门", "・外墙上的门，或者打破一扇窗", "・跳进二楼地板的洞：蓝色通道", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.1222EFBCAC3E7242.title: "抵达 Level 609"
 	quest.58E04A06DF53EB36.title: "Level 610「黑白色恐惧」"
 	quest.58E04A06DF53EB36.quest_subtitle: "M.E.G. 层级档案"
-	quest.58E04A06DF53EB36.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "不到四十平方米的漆黑房间，墙上的开关越按越多，灯却没有亮。黑暗里有东西一直看着你。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.58E04A06DF53EB36.quest_desc: ["{image:backrooms:textures/card/f32934b54a21.png width:210 height:28 align:center}", "", "&#F9823E◆&r &l不安全&r", "&#F9823E◆&r &l不稳定&r", "&#F9823E◆&r &l中量实体&r", "", "不到四十平方米的漆黑房间，墙上的开关越按越多，灯却没有亮。黑暗里有东西一直看着你。", "", "关灯之后还看得到它们。找到对的开关。", "", "&a&l纪录过的走法&r", "・整面墙都是开关，只有一个是对的。仔细看，它有一点不一样", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.2488E186888699E8.title: "抵达 Level 610"
 	quest.12300317CFD49085.title: "Level 611「迷宫，生物，怪物」"
 	quest.12300317CFD49085.quest_subtitle: "M.E.G. 层级档案"
-	quest.12300317CFD49085.quest_desc: ["{image:backrooms:textures/card/1dec735f3460.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l高度敌视&r", "&#CCCCCC◆&r &l在劫难逃&r", "&#CCCCCC◆&r &l危机四伏&r", "", "Level 611 是一个近期发现且各部位紧密连结的建筑网络。该结构由肮脏污秽的过道和房间组成，流浪者可以联想到各式各样迥异的建筑类型和审美风格，诸如检修室、下水道、精神疗养所、医院等。每条过道在设计层面都展现出差异巨大、缺乏一致性且无法辨认的时代特征，这些过道的建筑装修也互不相同。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.12300317CFD49085.quest_desc: ["{image:backrooms:textures/card/1dec735f3460.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l高度敌视&r", "&#CCCCCC◆&r &l在劫难逃&r", "&#CCCCCC◆&r &l危机四伏&r", "", "Level 611 是一个近期发现且各部位紧密连结的建筑网络。该结构由肮脏污秽的过道和房间组成，流浪者可以联想到各式各样迥异的建筑类型和审美风格，诸如检修室、下水道、精神疗养所、医院等。每条过道在设计层面都展现出差异巨大、缺乏一致性且无法辨认的时代特征，这些过道的建筑装修也互不相同。", "", "&c别滑倒。&r这里每一寸都糊著来源不明的东西。", "", "&a&l纪录过的走法&r", "・不稳定的地方会发出一圈光。走进去", "・不稳定的地方会发出一圈光", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.2563E4CC5C960090.title: "抵达 Level 611"
 	quest.04E56D832EF51777.title: "Level 612「记忆的记忆的记忆」"
 	quest.04E56D832EF51777.quest_subtitle: "M.E.G. 层级档案"
-	quest.04E56D832EF51777.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "昏暗天空下的荒漠，有人世代居住。走得足够远，会看到许多半埋在地面、风格各异的门。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.04E56D832EF51777.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "昏暗天空下的荒漠，有人世代居住。走得足够远，会看到许多半埋在地面、风格各异的门。", "", "有人在这里出生、长大、变老。他把这里叫作家。", "", "&a&l纪录过的走法&r", "・半埋在黑沙里、深棕色的高门", "・雕著花的樱桃木门", "・其他半埋在沙里的门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.5B07ABFAD7B9F0EB.title: "抵达 Level 612"
 	quest.6ADB2F7F47DCC4F7.title: "Level 613「无间地狱」"
 	quest.6ADB2F7F47DCC4F7.quest_subtitle: "M.E.G. 层级档案"
-	quest.6ADB2F7F47DCC4F7.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "浑浊的水漫至小腿上段，离膝盖仅寸许，晃荡着泛起涟漪。水色浑沌，腿一没入便全然隐去，唯有每往前挪一步，将腿费力拔起时，才重新显形——脚掌劈开泥浆的阻滞，硬生生开出一条路来。一旦触到空气，泥浆便簌簌滑落，却仍有几分眷恋的碎痕，黏在皮肤上不肯离去。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.6ADB2F7F47DCC4F7.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "浑浊的水漫至小腿上段，离膝盖仅寸许，晃荡着泛起涟漪。水色浑沌，腿一没入便全然隐去，唯有每往前挪一步，将腿费力拔起时，才重新显形——脚掌劈开泥浆的阻滞，硬生生开出一条路来。一旦触到空气，泥浆便簌簌滑落，却仍有几分眷恋的碎痕，黏在皮肤上不肯离去。", "", "水到小腿，蝉声没有来源。它正在向你介绍自己。", "", "&a&l纪录过的走法&r", "・跪进淤泥里，让沼泽托住你", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.78728902E538F2FC.title: "抵达 Level 613"
 	quest.6DA77AFA285E7EFE.title: "Level 614「间歇泉之地」"
 	quest.6DA77AFA285E7EFE.quest_subtitle: "M.E.G. 层级档案"
-	quest.6DA77AFA285E7EFE.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "Level 614 的外观表现为森林与草原交错的复合地貌，地表形态复杂多变；Level 614 的整体规模尚未探明。层级内最为显著的特征是频繁喷发的间歇泉。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.6DA77AFA285E7EFE.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "Level 614 的外观表现为森林与草原交错的复合地貌，地表形态复杂多变；Level 614 的整体规模尚未探明。层级内最为显著的特征是频繁喷发的间歇泉。", "", "湖、瀑布、小木屋，漂亮得像假的。只有石碑附近没有人敢去。", "", "&a&l纪录过的走法&r", "・中央山丘上那块让人不敢靠近的石碑：走进它的正中央", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.5682A4357D735D95.title: "抵达 Level 614"
 	quest.46B1404C7BE91168.title: "Level 615（尚无记录）"
 	quest.46B1404C7BE91168.quest_subtitle: "M.E.G. 层级档案"
@@ -2659,7 +2659,7 @@
 	task.6CCA9163B7F6F310.title: "抵达 Level 620"
 	quest.1CEDE408E7C3EC3B.title: "Level 621"
 	quest.1CEDE408E7C3EC3B.quest_subtitle: "M.E.G. 层级档案"
-	quest.1CEDE408E7C3EC3B.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "该层级的建筑类似于一栋写字楼或是相近的工作场所，但其楼层设计较为特殊。该层级内存在一条螺旋上升的方形走廊，走廊两侧偶尔会有通向死路的支线。除去该层级入口的那扇门，剩余所有的门窗都是喷涂上去的，并无实际作用。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1CEDE408E7C3EC3B.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "该层级的建筑类似于一栋写字楼或是相近的工作场所，但其楼层设计较为特殊。该层级内存在一条螺旋上升的方形走廊，走廊两侧偶尔会有通向死路的支线。除去该层级入口的那扇门，剩余所有的门窗都是喷涂上去的，并无实际作用。", "", "一直往内盘的走廊，门全是喷上去的。&c不要在这里切出。", "", "&a&l纪录过的走法&r", "・起点的那扇门。其他门全都是喷上去的", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.09D2E1565DBA740C.title: "抵达 Level 621"
 	quest.727B7FC5D3EE243B.title: "Level 622（尚无记录）"
 	quest.727B7FC5D3EE243B.quest_subtitle: "M.E.G. 层级档案"
@@ -2679,7 +2679,7 @@
 	task.197B84AF034B2C75.title: "抵达 Level 625"
 	quest.57CFF64A03E0F0AF.title: "Level 626「父亲之眼」"
 	quest.57CFF64A03E0F0AF.quest_subtitle: "M.E.G. 层级档案"
-	quest.57CFF64A03E0F0AF.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "Level 626 是后室的第627层并且是 永恒资料库一个在建数据库所在地。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.57CFF64A03E0F0AF.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "Level 626 是后室的第627层并且是 永恒资料库一个在建数据库所在地。", "", "父亲在看。&c被灰光扫到的东西会散成原子。", "", "&a&l纪录过的走法&r", "・穿过围墙东南边的圆洞，把自己整个沉进黑色的海里十秒", "・塔顶的机器：把你的全名交给它", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.017996B3895A31ED.title: "抵达 Level 626"
 	quest.7812BD09AA74C76D.title: "Level 627（尚无记录）"
 	quest.7812BD09AA74C76D.quest_subtitle: "M.E.G. 层级档案"
@@ -2687,7 +2687,7 @@
 	task.147391A7941992D2.title: "抵达 Level 627"
 	quest.3D684AADAE1B7A8C.title: "Level 628「岛屿」"
 	quest.3D684AADAE1B7A8C.quest_subtitle: "M.E.G. 层级档案"
-	quest.3D684AADAE1B7A8C.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "Level 628是一个多板块层级，而层级内的危险系数也会随地块发生变化。层级的每个板块都是以板块独有的特殊方式衔接和分离的。层级的各板块稳定程度各不相同，但都有宜居性质，宜居的程度也不尽相同。在层级的某些部分中是不宜居住的，但这些地区也成功被M.E.G.控制用以阻止流浪者冒险进入。目前仍在对层级的各个部分进行研究以解释其奇异特性。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3D684AADAE1B7A8C.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "Level 628是一个多板块层级，而层级内的危险系数也会随地块发生变化。层级的每个板块都是以板块独有的特殊方式衔接和分离的。层级的各板块稳定程度各不相同，但都有宜居性质，宜居的程度也不尽相同。在层级的某些部分中是不宜居住的，但这些地区也成功被M.E.G.控制用以阻止流浪者冒险进入。目前仍在对层级的各个部分进行研究以解释其奇异特性。", "", "紫色的沙、大得过分的月亮、一棵棕榈树。很难想起来要走。", "", "&a&l纪录过的走法&r", "・登上船，睡一觉", "・从小岛走进大海，走过浅滩就回不去了", "・在沙滩上睡著", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.25A7BC74E7C1F3BE.title: "抵达 Level 628"
 	quest.798F1BBD2C280DB0.title: "Level 629（尚无记录）"
 	quest.798F1BBD2C280DB0.quest_subtitle: "M.E.G. 层级档案"
@@ -2715,7 +2715,7 @@
 	task.6115CD84CAB874C0.title: "抵达 Level 634"
 	quest.271F01DA0C74DB15.title: "Level 635「黑光群岛」"
 	quest.271F01DA0C74DB15.quest_subtitle: "M.E.G. 层级档案"
-	quest.271F01DA0C74DB15.quest_desc: ["{image:backrooms:textures/card/a23803379fab.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l中量实体&r", "", "Level 635 由 36 块约五英里宽的浮岛组成，它们的周围环绕着数不清的小岛。这些岛屿坐落在一个描绘夜间多云环境的，深蓝色天空盒的内部，上方到处漂浮着各种拥有颜色的未知行星和卫星。层级的照明情况和被黑光灯照射相似。该层级的环境处于凉爽的 10.5℃ 到 20℃（51℉ 到 68℉）之间，还能在风暴周期不活跃时给人一种宜居的感觉。该层级的五大群系已被本文记载。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.271F01DA0C74DB15.quest_desc: ["{image:backrooms:textures/card/a23803379fab.png width:210 height:28 align:center}", "", "&#F5B23D◆&r &l不安全&r", "&#F5B23D◆&r &l稳定&r", "&#F5B23D◆&r &l中量实体&r", "", "Level 635 由 36 块约五英里宽的浮岛组成，它们的周围环绕着数不清的小岛。这些岛屿坐落在一个描绘夜间多云环境的，深蓝色天空盒的内部，上方到处漂浮着各种拥有颜色的未知行星和卫星。层级的照明情况和被黑光灯照射相似。该层级的环境处于凉爽的 10.5℃ 到 20℃（51℉ 到 68℉）之间，还能在风暴周期不活跃时给人一种宜居的感觉。该层级的五大群系已被本文记载。", "", "漂在蓝黑色天空里的三十六座岛。有人把东西一件一件变成雕像。", "", "&a&l纪录过的走法&r", "・跳进飘在岛外的油画", "・打破石英柱，把自己埋进碎屑里", "・&c掉进岛和岛之间的天空", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.3E6E80080C7371DD.title: "抵达 Level 635"
 	quest.24A65966A6808530.title: "Level 636（尚无记录）"
 	quest.24A65966A6808530.quest_subtitle: "M.E.G. 层级档案"
@@ -2727,7 +2727,7 @@
 	task.42DFA9B33A0DF690.title: "抵达 Level 637"
 	quest.73049EBAD9E3F5A0.title: "Level 638「疗方」"
 	quest.73049EBAD9E3F5A0.quest_subtitle: "M.E.G. 层级档案"
-	quest.73049EBAD9E3F5A0.quest_desc: ["{image:backrooms:textures/card/75623729d5a2.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l求死不得&r", "&#CCA036◆&r &l无路可出&r", "&#CCA036◆&r &l与世长绝&r", "", "你站在屋顶上，俯视身下的雾气。冷雨又轻又细，嘶嘶地落在你脸上，像风中绵软的流弹。细密的雨落在你饱经摧残的皮肤上，令人精神一振。你就着墙上的排水口冲洗自己，总算有了副你自己觉得还算能见人的模样。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.73049EBAD9E3F5A0.quest_desc: ["{image:backrooms:textures/card/75623729d5a2.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l求死不得&r", "&#CCA036◆&r &l无路可出&r", "&#CCA036◆&r &l与世长绝&r", "", "你站在屋顶上，俯视身下的雾气。冷雨又轻又细，嘶嘶地落在你脸上，像风中绵软的流弹。细密的雨落在你饱经摧残的皮肤上，令人精神一振。你就着墙上的排水口冲洗自己，总算有了副你自己觉得还算能见人的模样。", "", "没有出口，只有冷雨和雾。口袋里还有一张照片。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.27CBF53EF1AEBFD7.title: "抵达 Level 638"
 	quest.66DDFD9E0AB4BB61.title: "Level 639（尚无记录）"
 	quest.66DDFD9E0AB4BB61.quest_subtitle: "M.E.G. 层级档案"
@@ -2751,7 +2751,7 @@
 	task.3980F30CC3EED4A1.title: "抵达 Level 643"
 	quest.2A6F9318B25DCC29.title: "Level 644「试图触及到你」"
 	quest.2A6F9318B25DCC29.quest_subtitle: "M.E.G. 层级档案"
-	quest.2A6F9318B25DCC29.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "存于供给与通讯部全体雇员的人类集体潜意识之中。知识经由“记忆回溯”传播；经由媒介暴露。情绪反应从未被测量过，也将永远不会。为何无法将其抹除，我们不得而知。概念上呈椭圆形，地貌不规则。它从未被测量过，也将永远不会。其中是否包括一具人类尸体（？）或一活物，我们不得而知。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2A6F9318B25DCC29.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "存于供给与通讯部全体雇员的人类集体潜意识之中。知识经由“记忆回溯”传播；经由媒介暴露。情绪反应从未被测量过，也将永远不会。为何无法将其抹除，我们不得而知。概念上呈椭圆形，地貌不规则。它从未被测量过，也将永远不会。其中是否包括一具人类尸体（？）或一活物，我们不得而知。", "", "这么多年，它从来没有收过花。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.5C7D85DAC647DB6F.title: "抵达 Level 644"
 	quest.5DECF5A059CB7340.title: "Level 645（尚无记录）"
 	quest.5DECF5A059CB7340.quest_subtitle: "M.E.G. 层级档案"
@@ -2767,7 +2767,7 @@
 	task.3F6FF641F68FB9C3.title: "抵达 Level 647"
 	quest.3C92942BA9BF1223.title: "Level 648「面具之城传说」"
 	quest.3C92942BA9BF1223.quest_subtitle: "M.E.G. 层级档案"
-	quest.3C92942BA9BF1223.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "沙漠。天空总是多云。几棵孤零零的树点缀着地貌，它们的树枝偶尔在风中摇曳。天气永远不会改变。温度永远不会改变。任何透过云层投射光线的东西都不会改变，但这一切都有着某种美好。这里很平静。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3C92942BA9BF1223.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "沙漠。天空总是多云。几棵孤零零的树点缀着地貌，它们的树枝偶尔在风中摇曳。天气永远不会改变。温度永远不会改变。任何透过云层投射光线的东西都不会改变，但这一切都有着某种美好。这里很平静。", "", "安静的小镇。每隔几天，天上会掉一个戴面具的人。", "", "&a&l纪录过的走法&r", "・沙地上刚好容得下一个人的坑。当地人不想冒险", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.787FC1AA76E9179E.title: "抵达 Level 648"
 	quest.59F1D00F30546F80.title: "Level 649（尚无记录）"
 	quest.59F1D00F30546F80.quest_subtitle: "M.E.G. 层级档案"
@@ -2775,7 +2775,7 @@
 	task.06CF06DA5F42E150.title: "抵达 Level 649"
 	quest.1217F8B1D82CA723.title: "Level 650「泊维塔」"
 	quest.1217F8B1D82CA723.quest_subtitle: "M.E.G. 层级档案"
-	quest.1217F8B1D82CA723.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "根据天鹅座档案馆卷轴提供的信息，我们找到了通往泊维塔的入口。不幸的是，我没有看到泊维塔，而是看到了一片我们一无所知的森林。泊维塔本应是一个繁荣的都市，是我们逃离这残酷无情生活的最终去处，一个可以度过余生的乌托邦。我想有些事情好得令人难以置信。但现在不是放弃的时候；城市一定就在这里的某个地方。这个层级与我们迄今为止找到的所有证据相符；我们可能只是切错了地方。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1217F8B1D82CA723.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "根据天鹅座档案馆卷轴提供的信息，我们找到了通往泊维塔的入口。不幸的是，我没有看到泊维塔，而是看到了一片我们一无所知的森林。泊维塔本应是一个繁荣的都市，是我们逃离这残酷无情生活的最终去处，一个可以度过余生的乌托邦。我想有些事情好得令人难以置信。但现在不是放弃的时候；城市一定就在这里的某个地方。这个层级与我们迄今为止找到的所有证据相符；我们可能只是切错了地方。", "", "找不到城市，只有森林。&c天黑以前回到屋子里。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.0ECC0A1095B31175.title: "抵达 Level 650"
 	quest.5F9CB195791D9C29.title: "Level 651（尚无记录）"
 	quest.5F9CB195791D9C29.quest_subtitle: "M.E.G. 层级档案"
@@ -2791,7 +2791,7 @@
 	task.431FACDF204FDFA2.title: "抵达 Level 653"
 	quest.49EABB14C7C25E5A.title: "Level 654「警告！ 带有管道的层级（暴露！）」"
 	quest.49EABB14C7C25E5A.quest_subtitle: "M.E.G. 层级档案"
-	quest.49EABB14C7C25E5A.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 654的外观呈现为一条蜿蜒的、通常可被用于进行地下运输的货物隧道。虽然没有记录实体遭遇，但Level 654的走廊是重复的，很难看到其走廊之间的区别。Level 654的主体部分比较关键的特征包括侧面的蓝灰拼色金属嵌板，以及两边刷过黄线的混凝土制地面。移除此类金属嵌板将暴露出一系列复杂的管道线路结构。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.49EABB14C7C25E5A.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 654的外观呈现为一条蜿蜒的、通常可被用于进行地下运输的货物隧道。虽然没有记录实体遭遇，但Level 654的走廊是重复的，很难看到其走廊之间的区别。Level 654的主体部分比较关键的特征包括侧面的蓝灰拼色金属嵌板，以及两边刷过黄线的混凝土制地面。移除此类金属嵌板将暴露出一系列复杂的管道线路结构。", "", "&e警告：带有管道的层级。&r其实满安全的。", "", "&a&l纪录过的走法&r", "・原路返回", "・地板上的裂缝", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.343AB7D3FD2DFD71.title: "抵达 Level 654"
 	quest.3FBC59CB30734F61.title: "Level 655（尚无记录）"
 	quest.3FBC59CB30734F61.quest_subtitle: "M.E.G. 层级档案"
@@ -2803,7 +2803,7 @@
 	task.3A6D6823272CD2A1.title: "抵达 Level 656"
 	quest.46D5DB82DABD0C15.title: "Level 657「小岛上只生活着一辆购物车。」"
 	quest.46D5DB82DABD0C15.quest_subtitle: "M.E.G. 层级档案"
-	quest.46D5DB82DABD0C15.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "一座小岛，岛上只有一辆长满杂草的购物车。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.46D5DB82DABD0C15.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "一座小岛，岛上只有一辆长满杂草的购物车。", "", "小岛上只生活著一辆购物车。", "", "&a&l纪录过的走法&r", "・陪它坐一会儿，再推它一把", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.49EF6959ED6AF59E.title: "抵达 Level 657"
 	quest.471EE6B4C0290080.title: "Level 658（尚无记录）"
 	quest.471EE6B4C0290080.quest_subtitle: "M.E.G. 层级档案"
@@ -2835,23 +2835,23 @@
 	task.69EAF7E20C814BB5.title: "抵达 Level 664"
 	quest.0F1DC871DB5AA48F.title: "Level 665「隔绝之路」"
 	quest.0F1DC871DB5AA48F.quest_subtitle: "M.E.G. 层级档案"
-	quest.0F1DC871DB5AA48F.quest_desc: ["{image:backrooms:textures/card/8432640d0e63.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l恶劣环境&r", "&#CCA036◆&r &l极少量实体&r", "", "Level 665 包含一座寒冷地带的城镇和一条没有尽头的道路。层级内主要是城市环境，但随着道路延伸，流浪者可能会来到更具郊区特色的区域。层级内的建筑均采用相同的瑞典现代建筑样式。尽管从未下雪，该层级却被厚厚的积雪覆盖，可能是因为这里的雪从不融化。这使得积雪保持稳定，从而一路畅通无阻。没有任何报告称在本层级遇到其他流浪者，尽管可以多人一同进入本层级。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0F1DC871DB5AA48F.quest_desc: ["{image:backrooms:textures/card/8432640d0e63.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l恶劣环境&r", "&#CCA036◆&r &l极少量实体&r", "", "Level 665 包含一座寒冷地带的城镇和一条没有尽头的道路。层级内主要是城市环境，但随着道路延伸，流浪者可能会来到更具郊区特色的区域。层级内的建筑均采用相同的瑞典现代建筑样式。尽管从未下雪，该层级却被厚厚的积雪覆盖，可能是因为这里的雪从不融化。这使得积雪保持稳定，从而一路畅通无阻。没有任何报告称在本层级遇到其他流浪者，尽管可以多人一同进入本层级。", "", "雪永远不化，每扇窗都很暖。&c不要离开马路。", "", "&a&l纪录过的走法&r", "・沿著马路走很久很久", "・雪开始消失的路段", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.02C12ADD24CF4D68.title: "抵达 Level 665"
 	quest.1C7973846D0D9619.title: "Level 666「欢迎来到地狱」"
 	quest.1C7973846D0D9619.quest_subtitle: "M.E.G. 层级档案"
-	quest.1C7973846D0D9619.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "Level 666在传统意义上是无法被描述的，因为任何走入其领域的流浪者都会有截然不同的体验。正因如此，在同一现形下无法同时存在两位流浪者，二人亦无法在另一人所处的现形中与其见面。 但在所有现形中都存在着一个共同的要素，那便是用流浪者所最惯用语言写就的“欢迎来到地狱”的字样。这些字样往往以霓虹标语、涂鸦或迎宾垫的形式出现；做到样式与其周边环境相吻合。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.1C7973846D0D9619.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "Level 666在传统意义上是无法被描述的，因为任何走入其领域的流浪者都会有截然不同的体验。正因如此，在同一现形下无法同时存在两位流浪者，二人亦无法在另一人所处的现形中与其见面。 但在所有现形中都存在着一个共同的要素，那便是用流浪者所最惯用语言写就的“欢迎来到地狱”的字样。这些字样往往以霓虹标语、涂鸦或迎宾垫的形式出现；做到样式与其周边环境相吻合。", "", "&c欢迎来到地狱。", "", "&a&l纪录过的走法&r", "・山魔王仪式：跪在写著「欢迎来到地狱」的垫子上，活著把它做完", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.4C79C5D04F3B480B.title: "抵达 Level 666"
 	quest.3799160D9624794E.title: "Level 667「森林城市B-29」"
 	quest.3799160D9624794E.quest_subtitle: "M.E.G. 层级档案"
-	quest.3799160D9624794E.quest_desc: ["{image:backrooms:textures/card/be9a43387bcb.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l精神危害&r", "", "Level C-667本体由数目不明的巨型有机玻璃质玻璃球及其内容物，还有氘氚含量极高的重水海洋构成。层级内一昼夜为24小时，昼夜平分，气候宜人，但有时会发生雷暴和重水降雨。有机玻璃球的内容物极其丰富多样，一般而言，有机玻璃球内部会存在着包括但不限于下列结构：微型城市、非托卡马克核聚变电站、体量巨大至不正常的游乐园和荒废的内容物。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3799160D9624794E.quest_desc: ["{image:backrooms:textures/card/be9a43387bcb.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l精神危害&r", "", "Level C-667本体由数目不明的巨型有机玻璃质玻璃球及其内容物，还有氘氚含量极高的重水海洋构成。层级内一昼夜为24小时，昼夜平分，气候宜人，但有时会发生雷暴和重水降雨。有机玻璃球的内容物极其丰富多样，一般而言，有机玻璃球内部会存在着包括但不限于下列结构：微型城市、非托卡马克核聚变电站、体量巨大至不正常的游乐园和荒废的内容物。", "", "漂在重水海上的玻璃球，每一颗里面都有一座城。", "", "&a&l纪录过的走法&r", "・牛排店的后厨，涂满鲜血的那面墙", "・荒废的球里，防腐层底下的紫花沙", "・四联尖塔里，门牌写著 277 的员工休息室", "・照顺序喝完三杯咖啡，然后睡著", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.6463C61C05577B67.title: "抵达 Level 667"
 	quest.738DF1558B0177BD.title: "Level 668「视 · 界Hor·eye·zon」"
 	quest.738DF1558B0177BD.quest_subtitle: "M.E.G. 层级档案"
-	quest.738DF1558B0177BD.quest_desc: ["{image:backrooms:textures/card/be9a43387bcb.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l精神危害&r", "", "从一幅名为《错误的镜子》的画切入。眼睛映出的只是世界的幻影，不是世界本身。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.738DF1558B0177BD.quest_desc: ["{image:backrooms:textures/card/be9a43387bcb.png width:210 height:28 align:center}", "", "&#CCA036◆&r &l不安全&r", "&#CCA036◆&r &l不稳定&r", "&#CCA036◆&r &l精神危害&r", "", "从一幅名为《错误的镜子》的画切入。眼睛映出的只是世界的幻影，不是世界本身。", "", "「眼睛只是一面错误的镜子。」", "", "&a&l纪录过的走法&r", "・验光机的视孔里，小路尽头那颗有颜色的热气球", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.21194B9CB9EAF799.title: "抵达 Level 668"
 	quest.0092BA4652624B36.title: "Level 669「非汝之矿道」"
 	quest.0092BA4652624B36.quest_subtitle: "M.E.G. 层级档案"
-	quest.0092BA4652624B36.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "Level 669内的典型隧道 这是我们选用的层级编号？数很大，我们应该限制能选的编号——Melody ParkerLevel 669为一个深藏于地下的幽闭层级，由漫长曲折的矿井隧道与错综复杂的洞穴组成，其分叉、相交至成千上万英里的边远之处。这些隧道呈现出显著的老化与被废弃之迹，主要表现在木柱与地面之中，其皆显露出苍白而凋零之态。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0092BA4652624B36.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "Level 669内的典型隧道 这是我们选用的层级编号？数很大，我们应该限制能选的编号——Melody ParkerLevel 669为一个深藏于地下的幽闭层级，由漫长曲折的矿井隧道与错综复杂的洞穴组成，其分叉、相交至成千上万英里的边远之处。这些隧道呈现出显著的老化与被废弃之迹，主要表现在木柱与地面之中，其皆显露出苍白而凋零之态。", "", "&c不要进来。&r几千英里的矿道，没有一条通到外面。", "", "&a&l纪录过的走法&r", "・没有任何出口的纪录", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.0F9086D2A730D980.title: "抵达 Level 669"
 	quest.66625BE8BC6B6366.title: "Level 670（尚无记录）"
 	quest.66625BE8BC6B6366.quest_subtitle: "M.E.G. 层级档案"
@@ -2879,15 +2879,15 @@
 	task.3CDC7BD1D8F9A56F.title: "抵达 Level 675"
 	quest.69F92FB2599CCDBB.title: "Level 676「释缚」"
 	quest.69F92FB2599CCDBB.quest_subtitle: "M.E.G. 层级档案"
-	quest.69F92FB2599CCDBB.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "每年须向平面 #676 进行一次运送。运送必须严格由一名信使执行。该信使由供给与通讯部在经历严苛的审查程序后选出，候选人数不得少于 372 人。中选者会明确得知：接下这项任务纯属自愿，且在预定进入平面 #676 的 24 小时前，允许退出。同时须选出一名副信使，一旦主信使丧失行动能力，即由其接替。若候选人退出，须在 24 小时内寻得替补。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.69F92FB2599CCDBB.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "每年须向平面 #676 进行一次运送。运送必须严格由一名信使执行。该信使由供给与通讯部在经历严苛的审查程序后选出，候选人数不得少于 372 人。中选者会明确得知：接下这项任务纯属自愿，且在预定进入平面 #676 的 24 小时前，允许退出。同时须选出一名副信使，一旦主信使丧失行动能力，即由其接替。若候选人退出，须在 24 小时内寻得替补。", "", "一扇门、十八级台阶、一根针。保持安静。", "", "&a&l纪录过的走法&r", "・从外面上锁的门", "・十八级台阶底下：把它缝起来。不要出声", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.2448B11A0B0EC3FA.title: "抵达 Level 676"
 	quest.3B6D1CAB8F40E7AB.title: "Level 677「重负」"
 	quest.3B6D1CAB8F40E7AB.quest_subtitle: "M.E.G. 层级档案"
-	quest.3B6D1CAB8F40E7AB.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "平面 #677为一侵入性空间。首次发现难以确定，因为遭遇它的人通常并不知道自己已经遭遇了它。平面 #677尚未被进入。其外观与效应因人而异：一口废弃的石井，有一个宽阔的敞口，深不见底。症状：心痛、不由自主地哭泣。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.3B6D1CAB8F40E7AB.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "平面 #677为一侵入性空间。首次发现难以确定，因为遭遇它的人通常并不知道自己已经遭遇了它。平面 #677尚未被进入。其外观与效应因人而异：一口废弃的石井，有一个宽阔的敞口，深不见底。症状：心痛、不由自主地哭泣。", "", "不是你走进它，是它住进了你。", "", "&a&l纪录过的走法&r", "・温柔一点。它最终会离开的", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.18DD9A7A9F7B2DC0.title: "抵达 Level 677"
 	quest.7D9C50D84899CAD0.title: "Level 678「大墓都」"
 	quest.7D9C50D84899CAD0.quest_subtitle: "M.E.G. 层级档案"
-	quest.7D9C50D84899CAD0.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l潜在异常实体&r", "", "入口处的教堂，形似二十世纪中叶的建筑，其建筑风格的来源却无从知晓。内部缺乏实用的照明，且都蒙上了一层细细的灰尘和蜘蛛网。该建筑内部的显著特征包括一座带讲台的祭坛、长椅和几扇彩色玻璃窗。由于天花板凹处悬挂的许多电灯均无法正常工作，因此透过窗户照射进来的自然光似乎是建筑内部唯一的光源。这种光照为这里的常态，因为该层级的天空盒永远投射出永恒的日落景象。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7D9C50D84899CAD0.quest_desc: ["{image:backrooms:textures/card/7b54d4c0d650.png width:210 height:28 align:center}", "", "&#CC3733◆&r &l环境危害&r", "&#CC3733◆&r &l极度不宜居&r", "&#CC3733◆&r &l潜在异常实体&r", "", "入口处的教堂，形似二十世纪中叶的建筑，其建筑风格的来源却无从知晓。内部缺乏实用的照明，且都蒙上了一层细细的灰尘和蜘蛛网。该建筑内部的显著特征包括一座带讲台的祭坛、长椅和几扇彩色玻璃窗。由于天花板凹处悬挂的许多电灯均无法正常工作，因此透过窗户照射进来的自然光似乎是建筑内部唯一的光源。这种光照为这里的常态，因为该层级的天空盒永远投射出永恒的日落景象。", "", "六百英亩的坟，大部分是在两年里挖的。", "", "&a&l纪录过的走法&r", "・铁丝网围篱的主门", "・进出教堂的时候，极小的机率", "・被困在「关机」事件里", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.18E1D6DF3F74B284.title: "抵达 Level 678"
 	quest.6703C545714C5D26.title: "Level 679（尚无记录）"
 	quest.6703C545714C5D26.quest_subtitle: "M.E.G. 层级档案"
@@ -2903,15 +2903,15 @@
 	task.01D72251CA79FD62.title: "抵达 Level 681"
 	quest.0D46B565436A5762.title: "Level 682「积疑成惑」"
 	quest.0D46B565436A5762.quest_subtitle: "M.E.G. 层级档案"
-	quest.0D46B565436A5762.quest_desc: ["{image:backrooms:textures/card/b39f62c5ffea.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l诸多危害&r", "&#FE5040◆&r &l潜在异常实体&r", "", "Level 682 是一片常绿针叶林，被永远笼罩在压抑的暮色中。尽管该层级内部处于黄昏时分，天空中却看不见太阳。唯有暗橙色的光线自四面八方倾泻入林间。Level 682 的地面覆盖着一层海绵般的地衣，犹如蓬松的地毯。它们能尽数吸收流浪者的脚步声，从而创造出一片令人窒息的死寂。只有在该层级发生异常现象时，这片死寂的气氛才会被打破。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.0D46B565436A5762.quest_desc: ["{image:backrooms:textures/card/b39f62c5ffea.png width:210 height:28 align:center}", "", "&#FE5040◆&r &l不安全&r", "&#FE5040◆&r &l诸多危害&r", "&#FE5040◆&r &l潜在异常实体&r", "", "Level 682 是一片常绿针叶林，被永远笼罩在压抑的暮色中。尽管该层级内部处于黄昏时分，天空中却看不见太阳。唯有暗橙色的光线自四面八方倾泻入林间。Level 682 的地面覆盖着一层海绵般的地衣，犹如蓬松的地毯。它们能尽数吸收流浪者的脚步声，从而创造出一片令人窒息的死寂。只有在该层级发生异常现象时，这片死寂的气氛才会被打破。", "", "三座前哨站互相怀疑。也许怪物就是这样来的。", "", "&a&l纪录过的走法&r", "・钻进灰树的树洞，再出来。听说已经失效了", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.2603A501A0C86DCF.title: "抵达 Level 682"
 	quest.4AF496E1DCF8FB96.title: "Level 683「缠魂一居室」"
 	quest.4AF496E1DCF8FB96.quest_subtitle: "M.E.G. 层级档案"
-	quest.4AF496E1DCF8FB96.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "Level 683，通俗名称为缠魂一居室，是一间日式风格的小型公寓房，主要可以分为五类房间：卧室、浴室、客厅、餐厅、厨房。据几位流浪者称，该区域很少见地没有窗户，由于缺少自然以及人造光源，整座公寓一片漆黑。混杂着霉味的寒冷空气统治了公寓，据说徘徊过久的人会因此患上头痛。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4AF496E1DCF8FB96.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "Level 683，通俗名称为缠魂一居室，是一间日式风格的小型公寓房，主要可以分为五类房间：卧室、浴室、客厅、餐厅、厨房。据几位流浪者称，该区域很少见地没有窗户，由于缺少自然以及人造光源，整座公寓一片漆黑。混杂着霉味的寒冷空气统治了公寓，据说徘徊过久的人会因此患上头痛。", "", "没有窗的小公寓。家具会动，门也会。", "", "&a&l纪录过的走法&r", "・进来的那扇门。你一没看著，它就换位置", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.440C96CE461A0C05.title: "抵达 Level 683"
 	quest.7644F66BF9409FE9.title: "Level 684「办公室」"
 	quest.7644F66BF9409FE9.quest_subtitle: "M.E.G. 层级档案"
-	quest.7644F66BF9409FE9.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l常驻出口（存疑）&r", "&#F7E375◆&r &l无环境危害&r", "&#F7E375◆&r &l无敌意实体&r", "", "首次发现时的Level 684。该层级外观已不再如此。Level 684由两部分组成：可通行的办公区域与无法通行的外部世界。办公区域为一破败的200平方米大的房间。其外观平平无奇，单调乏味——灰色的地毯、白色的石灰刷浆墙、透明的窗户还有平铺的天花面板灯。通风系统的缺失使得空气被渲染得恶臭不堪，有时还令人作呕。在房间东侧的是两部彼此紧挨的电梯——即已知切入与切出本层级的唯一路径。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.7644F66BF9409FE9.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l常驻出口（存疑）&r", "&#F7E375◆&r &l无环境危害&r", "&#F7E375◆&r &l无敌意实体&r", "", "首次发现时的Level 684。该层级外观已不再如此。Level 684由两部分组成：可通行的办公区域与无法通行的外部世界。办公区域为一破败的200平方米大的房间。其外观平平无奇，单调乏味——灰色的地毯、白色的石灰刷浆墙、透明的窗户还有平铺的天花面板灯。通风系统的缺失使得空气被渲染得恶臭不堪，有时还令人作呕。在房间东侧的是两部彼此紧挨的电梯——即已知切入与切出本层级的唯一路径。", "", "两百平方公尺的办公室。窗外的人每天准时下班。", "", "&a&l纪录过的走法&r", "・东侧两部嘎吱作响的电梯", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.2B97F796E457B343.title: "抵达 Level 684"
 	quest.78833D34EA03A069.title: "Level 685（尚无记录）"
 	quest.78833D34EA03A069.quest_subtitle: "M.E.G. 层级档案"
@@ -2927,7 +2927,7 @@
 	task.3EC63F445A717A53.title: "抵达 Level 687"
 	quest.2CD3939181487146.title: "Level 688「乱耳平静」"
 	quest.2CD3939181487146.quest_subtitle: "M.E.G. 层级档案"
-	quest.2CD3939181487146.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 688以一系列类似迷宫（但并不会引发幽闭恐惧症）的隧道、走廊及开凿于磐石之上的房间之外形呈现。更多的环境要素表明其有着一座军事碉堡的设计，但它显然不是——可能也从未——实际上并没有被用于该用途。本层级内没有实体出现，空气冷冽而清新。层级内除了一些有电力照明的房间外皆是漆黑一片，但你仍需要自己带上光源以在其中的空间找寻道路。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.2CD3939181487146.quest_desc: ["{image:backrooms:textures/card/0cd5ff1d696b.png width:210 height:28 align:center}", "", "&#F7E375◆&r &l安全&r", "&#F7E375◆&r &l稳定&r", "&#F7E375◆&r &l实体绝迹&r", "", "Level 688以一系列类似迷宫（但并不会引发幽闭恐惧症）的隧道、走廊及开凿于磐石之上的房间之外形呈现。更多的环境要素表明其有着一座军事碉堡的设计，但它显然不是——可能也从未——实际上并没有被用于该用途。本层级内没有实体出现，空气冷冽而清新。层级内除了一些有电力照明的房间外皆是漆黑一片，但你仍需要自己带上光源以在其中的空间找寻道路。", "", "潮湿、冰冷、安静。没有东西会来找你。", "", "&a&l纪录过的走法&r", "・爬上地表：海边那张黄色的床。睡一觉", "・地表岩石上的活板门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.3786A1683BBC0D1C.title: "抵达 Level 688"
 	quest.34E4B659B0F46EEA.title: "Level 689（尚无记录）"
 	quest.34E4B659B0F46EEA.quest_subtitle: "M.E.G. 层级档案"
@@ -2955,11 +2955,11 @@
 	task.269C225BBBAEAABA.title: "抵达 Level 694"
 	quest.4996BA7CFBF8D738.title: "Level 695「朦胧支路」"
 	quest.4996BA7CFBF8D738.quest_subtitle: "M.E.G. 层级档案"
-	quest.4996BA7CFBF8D738.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "Level 695表现为一个由多条平行车道构成的无限区域。该层级永远处于黄昏状态，没有任何人造光源，为身处其中的流浪者提供的照明极为有限。层级内不存在任何可用的交通工具， 因此所有进入者都只能徒步。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.4996BA7CFBF8D738.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "Level 695表现为一个由多条平行车道构成的无限区域。该层级永远处于黄昏状态，没有任何人造光源，为身处其中的流浪者提供的照明极为有限。层级内不存在任何可用的交通工具， 因此所有进入者都只能徒步。", "", "雾里有车灯。&c站在路边，不要站在路上。", "", "&a&l纪录过的走法&r", "・拦下一辆丝光体，坐进去", "・在丝光体的后座睡著", "・往下沉的那条路尽头，亮著黄灯的隧道里", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.6CF293904D1C4C94.title: "抵达 Level 695"
 	quest.66C69EF4EFA5A512.title: "Level 696「无尽大楼」"
 	quest.66C69EF4EFA5A512.quest_subtitle: "M.E.G. 层级档案"
-	quest.66C69EF4EFA5A512.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "该层级的外观为浅灰色混凝土所制成的废弃建筑。有时，你会发现墙上有棕色的污渍，这是因为该建筑十分老旧，并开始衰败。当你从阳台向外看时，你无法看见天空，只能看见其他建筑物。所有的建筑外观均一致。这些建筑物的高度是无限的，其有着无限多的地下室层，子层，字母层（A、B等）等等。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.66C69EF4EFA5A512.quest_desc: ["{image:backrooms:textures/card/8bb78ab2c9c1.png width:210 height:28 align:center}", "", "&#FFD440◆&r &l安全&r", "&#FFD440◆&r &l稳定&r", "&#FFD440◆&r &l极少量实体&r", "", "该层级的外观为浅灰色混凝土所制成的废弃建筑。有时，你会发现墙上有棕色的污渍，这是因为该建筑十分老旧，并开始衰败。当你从阳台向外看时，你无法看见天空，只能看见其他建筑物。所有的建筑外观均一致。这些建筑物的高度是无限的，其有着无限多的地下室层，子层，字母层（A、B等）等等。", "", "往外看，只看得到一模一样的楼。楼层按钮是乱的。", "", "&a&l纪录过的走法&r", "・&c死在这里：从阳台掉下去", "・按得到 -9999 层的电梯", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.71EC83999E8943A4.title: "抵达 Level 696"
 	quest.77184DE70E821E0A.title: "Level 697（尚无记录）"
 	quest.77184DE70E821E0A.quest_subtitle: "M.E.G. 层级档案"
@@ -2967,15 +2967,15 @@
 	task.62301160A732A817.title: "抵达 Level 697"
 	quest.483C178BDAD144F4.title: "Level 698「广袤无垠」"
 	quest.483C178BDAD144F4.quest_subtitle: "M.E.G. 层级档案"
-	quest.483C178BDAD144F4.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "广袤无垠是一处无月的天空，其中恒河沙数的星辰点缀着这片土地。你所站立的“地面”是镜子，倒映着你上方与周身的天空，让你出现了你正站立在虚空本身之中的幻觉。星辰排斥你在这里的存在，你为何还在此处？", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.483C178BDAD144F4.quest_desc: ["{image:backrooms:textures/card/c02c2e3ecd94.png width:210 height:28 align:center}", "", "&#CCCCCC◆&r &l性质未解明&r", "&#CCCCCC◆&r &l信息未知&r", "&#CCCCCC◆&r &l未探明实体&r", "", "广袤无垠是一处无月的天空，其中恒河沙数的星辰点缀着这片土地。你所站立的“地面”是镜子，倒映着你上方与周身的天空，让你出现了你正站立在虚空本身之中的幻觉。星辰排斥你在这里的存在，你为何还在此处？", "", "星辰排斥你在这里的存在。你为何还在此处？", "", "&a&l纪录过的走法&r", "・捏住飘过来的塑胶小土星", "・固定在一堵「墙」上的金属门", "・太空站，气闸永远朝著你", "・虚空里的消防逃生门", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.61F6FA69F31722B7.title: "抵达 Level 698"
 	quest.488B93F88717F485.title: "Level 699「凝冻态」"
 	quest.488B93F88717F485.quest_subtitle: "M.E.G. 层级档案"
-	quest.488B93F88717F485.quest_desc: ["{image:backrooms:textures/card/dae03a3495e3.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不稳定&r", "&#CC3333◆&r &l非实体危害&r", "", "Level 699是一片永久冻土，其温度从未高于-2°C（28.4° F）。其中的天气通常都是浓雾夹云，但暴风雪亦非鲜见。这些雪暴对于破坏内部结构，并迫使流浪者们升级他们的庇护所而言已足够强力。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.488B93F88717F485.quest_desc: ["{image:backrooms:textures/card/dae03a3495e3.png width:210 height:28 align:center}", "", "&#CC3333◆&r &l不安全&r", "&#CC3333◆&r &l不稳定&r", "&#CC3333◆&r &l非实体危害&r", "", "Level 699是一片永久冻土，其温度从未高于-2°C（28.4° F）。其中的天气通常都是浓雾夹云，但暴风雪亦非鲜见。这些雪暴对于破坏内部结构，并迫使流浪者们升级他们的庇护所而言已足够强力。", "", "走了几百公里，还是同一座城。&c先找地方避雪。", "", "&a&l纪录过的走法&r", "・门口亮著红灯的那一栋，420 号城市", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.1B1CADE069C8CE64.title: "抵达 Level 699"
 	quest.5A844D56AD36525D.title: "Level 700「此地风光不亦旖旎？」"
 	quest.5A844D56AD36525D.quest_subtitle: "M.E.G. 层级档案"
-	quest.5A844D56AD36525D.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "一处峭壁之上，脚下的地面脆薄如纸。", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
+	quest.5A844D56AD36525D.quest_desc: ["{image:backrooms:textures/card/4b035527777b.png width:210 height:28 align:center}", "", "&#CCB994◆&r &l页面没有写等级&r", "&#CCB994◆&r &l安全、稳定、实体都要自己判断&r", "", "一处峭壁之上，脚下的地面脆薄如纸。", "", "风景很好。先坐一下，然后转身往回走。", "", "&a&l纪录过的走法&r", "・转身，离开崖边，一直走", "", "&8整理自后室 Wiki（CC BY-SA 3.0）&r"]
 	task.12DEEEE774723356.title: "抵达 Level 700"
 	quest.2897215AACA90A00.title: "Level 701「狄乌斯之野」"
 	quest.2897215AACA90A00.quest_subtitle: "M.E.G. 层级档案"

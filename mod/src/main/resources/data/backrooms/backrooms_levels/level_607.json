@@ -1,20 +1,18 @@
 {
   "dimension": "backrooms:level_607",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
       "how": "door",
       "to": "backrooms:level_76",
-      "desc": "Level 607仅能自Level 76和Level 77处通过一扇正处锈蚀中…",
-      "style": "metal",
-      "weight": 3
+      "desc": "圍籬內生鏽的金屬拱門。所有人都說不准用它",
+      "style": "rusty"
     },
     {
       "how": "door",
       "to": "backrooms:level_77",
-      "desc": "Level 607仅能自Level 76和Level 77处通过一扇正处锈蚀中…",
-      "style": "metal",
-      "weight": 3
+      "desc": "圍籬內生鏽的金屬拱門",
+      "style": "rusty"
     }
   ]
 }

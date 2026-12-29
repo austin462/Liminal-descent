@@ -1,13 +1,12 @@
 {
   "dimension": "backrooms:level_602",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "door",
+      "how": "special",
       "to": "backrooms:level_688",
-      "desc": "Level 602仅能通过Level 688表面岩石处的一扇活板门到达",
-      "style": "metal",
-      "weight": 3
+      "desc": "鹽灘上唯一一塊岩石，頂上有一扇活板門",
+      "trigger": "on:rust_hatch"
     }
   ]
 }

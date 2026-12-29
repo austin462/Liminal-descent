@@ -12,7 +12,7 @@
 	quests: [
 		{
 			id: "5A844D56AD36525D"
-			icon: { id: "minecraft:light_gray_concrete" }
+			icon: { id: "backrooms:bridge_steel" }
 			shape: "circle"
 			x: 0.0d
 			y: 0.0d

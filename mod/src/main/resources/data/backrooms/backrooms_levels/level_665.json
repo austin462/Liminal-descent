@@ -1,12 +1,18 @@
 {
   "dimension": "backrooms:level_665",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "threshold",
+      "how": "special",
       "to": "backrooms:level_129",
-      "desc": "在 Level 665 中长时间行走可能会抵达 Level 129",
-      "weight": 3
+      "desc": "沿著馬路走很久很久",
+      "trigger": "far:900"
+    },
+    {
+      "how": "special",
+      "to": "backrooms:level_172",
+      "desc": "雪開始消失的路段",
+      "trigger": "walk:wet_asphalt:20"
     }
   ]
 }

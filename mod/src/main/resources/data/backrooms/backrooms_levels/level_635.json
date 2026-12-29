@@ -1,18 +1,25 @@
 {
   "dimension": "backrooms:level_635",
-  "_note": "由 Wiki 自動整理（佔位層級）",
+  "_note": "照 Wiki 手動整理",
   "exits": [
     {
-      "how": "noclip",
-      "to": "backrooms:level_48",
-      "desc": "流浪者可以打破石英柱子，然后把自己埋在尘土里，这样就会切出到 Level 48…",
-      "weight": 3
+      "how": "special",
+      "to": "backrooms:anywhere",
+      "desc": "跳進飄在島外的油畫",
+      "trigger": "in:isle_painting"
     },
     {
-      "how": "noclip",
+      "how": "special",
+      "to": "backrooms:level_48",
+      "desc": "打破石英柱，把自己埋進碎屑裡",
+      "weight": 0.6,
+      "trigger": "kneel:noct_quartz"
+    },
+    {
+      "how": "special",
       "to": "backrooms:level_9",
-      "desc": "掉进岛屿之间的天空盒中会将流浪者传送到 Level 9 内某栋房屋的楼顶",
-      "weight": 3
+      "desc": "&c掉進島和島之間的天空",
+      "trigger": "fall"
     }
   ]
 }

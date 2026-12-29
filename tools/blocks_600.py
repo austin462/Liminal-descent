@@ -55,7 +55,7 @@ BLOCKS_600 = [
     # 695
     ("silk_car_light", "cube", 14, "Headlights in the Fog", "霧裡的車燈", "雾里的车灯", Q("core", (190, 180, 150), (255, 255, 236))), ("silk_car_body", "wade", 3, "Silken Vehicle", "絲光體", "丝光体", Q("gloss", (150, 156, 172), (226, 232, 246))), ("graffiti_tile", "cube", 0, "Stained Tunnel Tile", "滿是汙漬的隧道磚", "满是污渍的隧道砖", Q("smear", (188, 158, 92), (110, 80, 44))),
     # 696
-    ("ruin_concrete", "cube", 0, "Pale Ruined Concrete", "淺灰色的廢墟混凝土", "浅灰色的废墟混凝土", Q("blot", (156, 154, 150), (122, 106, 86))), ("ruin_teal", "cube", 0, "Peeling Teal Plaster", "剝落的青色灰泥", "剥落的青色灰泥", Q("blot", (150, 138, 128), (96, 158, 150))), *[(f"floor_label_{k}", "cube", 6, f"Floor {t}", f"樓層 {t}", f"楼层 {t}", None) for k, t in enumerate(("A", "B1", "B2", "C", "77", "404", "-9", "13"))],
+    ("ruin_concrete", "cube", 0, "Pale Ruined Concrete", "淺灰色的廢墟混凝土", "浅灰色的废墟混凝土", Q("blot", (152, 150, 146), (138, 133, 126))), ("ruin_teal", "cube", 0, "Peeling Teal Plaster", "剝落的青色灰泥", "剥落的青色灰泥", Q("blot", (150, 138, 128), (96, 158, 150))), *[(f"floor_label_{k}", "cube", 6, f"Floor {t}", f"樓層 {t}", f"楼层 {t}", None) for k, t in enumerate(("A", "B1", "B2", "C", "77", "404", "-9", "13"))],
     # 698
     ("void_mirror", "cube", 0, "Cold Mirror Ground", "冰冷的鏡面", "冰冷的镜面", Q("speck", (8, 8, 18), (60, 64, 96))), *[(f"far_star_{k}", "cube", 15, "Star That Does Not Want You", "排斥你的星辰", "排斥你的星辰", Q("core", c, d)) for k, c, d in (("pink", (200, 20, 100), (255, 120, 190)), ("green", (16, 170, 100), (120, 255, 190)), ("violet", (140, 40, 190), (226, 140, 255)), ("red", (200, 40, 20), (255, 140, 90)), ("amber", (190, 130, 20), (255, 220, 120)))], ("plastic_saturn", "cube", 12, "Little Plastic Saturn", "塑膠小土星", "塑料小土星", Q("slats", (222, 184, 116), (184, 140, 84))),
     # 700
