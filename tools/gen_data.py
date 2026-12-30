@@ -450,6 +450,7 @@ adv("root", None, f"{NS}:yellow_wallpaper", to(f"{NS}:level_0"),
     background=f"{NS}:textures/block/yellow_wallpaper.png")
 adv("almond_water", "root", f"{NS}:almond_water",
     {"drink": {"trigger": "minecraft:consume_item", "conditions": {"item": {"items": f"{NS}:almond_water"}}}})
+adv("safe_haven", "root", f"{NS}:home_key", to(f"{NS}:home"), "goal")
 adv("level_1", "root", f"{NS}:fluorescent_light", to(f"{NS}:level_1"))
 adv("level_2", "level_1", f"{NS}:rusty_pipes", to(f"{NS}:level_2"))
 for lvl, parent, icon in [("level_3", "level_2", "minecraft:iron_block"), ("level_4", "level_2", f"{NS}:office_carpet"),
@@ -912,6 +913,7 @@ MSG = {
     "noclip_key.ready": ("This place is loosening its grip. Hold [%s] to noclip out.", "這裡快抓不住你了。按住 [%s] 可以切出。", "这里快抓不住你了。按住 [%s] 可以切出。"),
     "noclip_key.wait": ("This place still has hold of you. %s to go.", "這裡還抓著你不放。還要 %s。", "这里还抓着你不放。还要 %s。"),
     "noclip_key.pushing": ("You are slipping out of here…", "你正在從這裡滑出去……", "你正在从这里滑出去……"),
+    "noclip_key.off": ("Noclipping on purpose is turned off (quest book: Game Settings).", "主動切出已經關掉了（任務書的「遊戲設定」可以打開）。", "主动切出已经关掉了（任务书的「游戏设定」可以打开）。"),
     "noclip_key.not_here": ("You can't noclip out of here.", "這裡切不出去。", "这里切不出去。"),
     "push.solid": ("This wall is solid. Look for one that flickers black and buzzes.", "這面牆是實心的。找那種會閃黑、會嗡嗡響的牆。"),
     "push.none": ("Nothing gives way. This level has other ways out.", "牆紋絲不動。這一層得找別的出路。", "墙纹丝不动。这一层得找别的出路。"),
@@ -921,7 +923,7 @@ MSG = {
     "home.unlocked": ("There is a key in your pocket. It was not there a moment ago. (Fifteen levels: hold use on the House Key to go home.)", "你的口袋裡多了一把鑰匙，剛才還沒有的。（走過 15 層：按住右鍵使用家門鑰匙，就能回家）"),
     "home.restock": ("The pantry has been refilled. You live alone.", "食物櫃又滿了。你是一個人住的。"),
     "home.rested": ("You slept. Really slept.", "你睡著了。真的睡著了。"),
-    "home.lost": ("You kept half of what you carried. The rest is still lying in %s, at %s, %s, %s.", "你只保住了身上一半的東西。其餘的還躺在 %s（%s, %s, %s）。"),
+    "home.lost": ("You kept part of what you carried. The rest is still lying in %s, at %s, %s, %s.", "你只保住了身上的一部分東西。其餘的還躺在 %s（%s, %s, %s）。"),
     "home.warn": ("One page of the handbook is circled in red: \"Die in here and you drop %s%% of what you carry.\"", "手冊有一頁被紅筆圈了起來：「死在這裡，身上的東西會掉 %s%%。」"),
     "home.warn2": ("What you drop stays where you died. Don't carry everything valuable at once.", "掉的東西會留在你死掉的地方，可以回去撿。貴重的別全帶在身上。"),
     "home.home": ("You are home.", "你回到家了。"),
@@ -1342,6 +1344,8 @@ ADV = {
              ("後室", "如果你不小心，切出了現實……"), ("后室", "如果你不小心，切出了现实……")),
     "almond_water": (("Almond Water", "Drink almond water to steady your mind."),
                      ("杏仁水", "喝下杏仁水，穩住理智。"), ("杏仁水", "喝下杏仁水，稳住理智。")),
+    "safe_haven": (("Safe Haven?", "Step into the home behind the green door."),
+                   ("避風港？", "走進鑰匙打開的那個家。"), ("避风港？", "走进钥匙打开的那个家。")),
     "level_1": (("Habitable Zone", "Find an exit out of Level 0."),
                 ("適居地帶", "找到 Level 0 的出口。"), ("宜居地带", "找到 Level 0 的出口。")),
     "level_2": (("Pipe Dreams", "Go deeper."), ("管道夢境", "再往深處走。"), ("管道梦境", "再往深处走。")),
@@ -1409,8 +1413,11 @@ for idx, lang in enumerate(["en_us", "zh_tw", "zh_cn"]):
     L[f"{NS}.no_light"] = ("The light dies the moment you set it down.", "光源一放下就失去了作用。", "光源一放下就失去了作用。")[idx]
     L[f"{NS}.woke_up"] = ("You wake up on damp carpet. You are still in the Backrooms.", "你在潮濕的地毯上醒來。你還在後室裡。", "你在潮湿的地毯上醒来。你还在后室里。")[idx]
     L[f"subtitles.{NS}.entity.breath"] = ("Something breathes", "有東西在呼吸", "有东西在呼吸")[idx]
-    L[f"key.{NS}.noclip"] = ("Noclip out (hold; after 5 minutes in a level)", "主動切出（在一層待滿 5 分鐘後，按住）", "主动切出（在一层待满 5 分钟后，按住）")[idx]
-    L["gamerule.backroomsNoclipDelay"] = ("Backrooms: seconds in a level before you can noclip out with the key", "後室：在一層待滿幾秒後才能按鍵切出", "后室：在一层待满几秒后才能按键切出")[idx]
+    L[f"key.{NS}.noclip"] = ("Noclip out (hold; after staying long enough)", "主動切出（在一層待夠久後，按住）", "主动切出（在一层待够久后，按住）")[idx]
+    L["gamerule.backroomsEntityRate"] = ("Backrooms: hostile entity rate (percent)", "後室：敵對實體出現的頻率（百分比）", "后室：敌对实体出现的频率（百分比）")[idx]
+    L["gamerule.backroomsEntityDamage"] = ("Backrooms: entity damage (percent)", "後室：實體的傷害（百分比）", "后室：实体的伤害（百分比）")[idx]
+    L["gamerule.backroomsSanityLoss"] = ("Backrooms: sanity loss (percent)", "後室：理智流失的速度（百分比）", "后室：理智流失的速度（百分比）")[idx]
+    L["gamerule.backroomsNoclipDelay"] = ("Backrooms: seconds in a level before you can noclip out with the key (-1 = off)", "後室：在一層待滿幾秒後才能按鍵切出（-1 = 關閉）", "后室：在一层待满几秒后才能按键切出（-1 = 关闭）")[idx]
     L[f"key.{NS}.zoom"] = ("Zoom (hold; scroll to adjust)", "放大鏡（按住，滾輪調整倍率）", "放大镜（按住，滚轮调整倍率）")[idx]
     L[f"key.categories.{NS}"] = ("Backrooms", "後室", "后室")[idx]
     L[f"{NS}.door.locked"] = ("It's locked.", "門鎖住了。", "门锁住了。")[idx]

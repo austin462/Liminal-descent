@@ -31,7 +31,7 @@ Level 0 以外的層會偶爾發生只有你自己看得到的怪事（遠處的
 
 其他事件：Level 74 八分鐘後全場觀眾同時消失、Level 31 教練催你離開、Level 79 機器每六分鐘敲一次、Level 93 待越久越可能火山爆發、Level 20 霓虹區越深越冷。測試用：`/backrooms stay <秒數>`。
 
-**回家**（`Home.java`）：走過 15 個不同的層，口袋裡會多出一把`家門鑰匙`（丟了可以再做：鐵錠×2、電池、杏仁水）。在後室按住右鍵五秒，回到一個單獨的維度：41×41 的院子和一棟兩層的木屋，外面圍著畫了天空、挖不動的牆。裡面有食物、工具、藥、種子、菜園、工作台和能睡的床，食物櫃吃完每小時補一次。在家再用一次鑰匙、或走進牆上的綠門，回到剛才離開的地方；冷卻三分鐘，被 boss 追時不能用。房子由 `tools/build_home.py` 產生（結構檔 `structure/home.nbt`）。測試用：`/backrooms home`。
+**回家**（`Home.java`）：走過 15 個不同的層，口袋裡會多出一把`家門鑰匙`（丟了可以再做：鐵錠×2、電池、杏仁水）。在後室按住右鍵五秒，回到一個單獨的維度：74×65 的空間，一棟兩層的木屋和院子，北邊一小片樹林，東邊一整片可以自己蓋東西的平地，外面圍著畫了天空、挖不動的牆。第一次走進去會拿到進度「避風港？」。裡面有食物、工具、藥、種子、菜園、工作台和能睡的床，食物櫃吃完每小時補一次。在家再用一次鑰匙、或走進牆上的綠門，回到剛才離開的地方；冷卻三分鐘，被 boss 追時不能用。房子由 `tools/build_home.py` 產生（結構檔 `structure/home.nbt`），東邊和北邊由 `tools/build_home_ext.py` 產生（`home_ext.nbt`；舊存檔的家下次回去時自動接上）。測試用：`/backrooms home`。
 
 **主線（beta）**：走過兩個不同的層之後，附近會掉下一張撕下來的紙。之後是兩條交錯的線：在**研究桌**研究撿到的東西，做出出口定位器、閃光器、現實錨、折疊門框；用它們找到其餘的紙，知道後室意志是什麼，最後面對它。沒有武器。紙頁收在手冊第四頁，下一步永遠寫在手冊第二頁和任務書的「主線」。不撿第一張紙就不會開始。設計理由與數字：[docs/story-beta.md](docs/story-beta.md)。測試用：`/backrooms story next`。
 
@@ -177,7 +177,8 @@ Level 51–100 在 `tools/levels_51_100.py`、`tools/blocks3.py`（方塊），�
 - 動態光源：Sodium Dynamic Lights*（拿著火把、燈籠會照亮周圍）
 - 腳步聲：The Sound of Walking*（依地面材質發出不同腳步聲）
 - 第一人稱：First-person Model*＋Not Enough Animations*（低頭看得到自己的身體）。它的開關鍵預設不綁定（原本的 F6 太容易誤按，按到手就變回原版）
-- 主動切出：在同一層待滿 5 分鐘後，按住 G 三秒（按鍵可改；時間用 `/gamerule backroomsNoclipDelay 秒數` 調整）。目的地照這一層的切出記錄，沒有記錄就從它的其他出口裡挑
+- 遊戲設定：任務書的「遊戲設定」那一頁可以直接調死亡掉落、怪物數量、怪物傷害、理智流失、主動切出（跟著存檔走，也可以用 `/gamerule backrooms…` 設任意數字）
+- 主動切出：在同一層待滿 5 分鐘後，按住 G 三秒（按鍵可改）。目的地照這一層的切出記錄，沒有記錄就從它的其他出口裡挑
 - 放大鏡：按住 C，滾輪調整倍率（Backrooms Core 內建，手感照 Zoomify；Zoomify 本身在 1.21.1 只有 Fabric 版）
 - Mouse Tweaks：背包拖曳與滾輪搬物品
 - 預設設定：第一次啟動時套用一次（音樂關閉、介面 3x、走路晃動關閉、亮度最高、視距 12……），之後不會蓋掉你自己改的設定
@@ -210,8 +211,8 @@ Sodium 固定在 0.8.13，因為 Iris 只支援這版；Sodium Extra 與 Reese's
 - `mod/`：模組原始碼（Java，NeoForge 21.1）
 - `pack/`：模組包（packwiz 格式）
 - `tools/`：貼圖、音效、JSON 產生器（全部程式生成，沒有外部素材）
-- `Liminal-Descent-0.2.0-beta.4.zip`：匯出的模組包（CurseForge 格式），可直接匯入 CurseForge App / Prism / HMCL / PCL2
-- `Liminal-Descent-0.2.0-beta.4.mrpack`：同一個模組包的 Modrinth 格式，可匯入 Modrinth App / Prism
+- `Liminal-Descent-0.2.0-beta.5.zip`：匯出的模組包（CurseForge 格式），可直接匯入 CurseForge App / Prism / HMCL / PCL2
+- `Liminal-Descent-0.2.0-beta.5.mrpack`：同一個模組包的 Modrinth 格式，可匯入 Modrinth App / Prism
 
 ## 建置
 

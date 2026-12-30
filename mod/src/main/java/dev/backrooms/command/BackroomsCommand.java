@@ -171,6 +171,10 @@ public final class BackroomsCommand {
                     dev.backrooms.Matrix.skip(c.getSource().getPlayerOrException(), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "seconds"));
                     return 1;
                 })))
+                .then(Commands.literal("option").requires(s -> s.hasPermission(2)).then(Commands.argument("key", com.mojang.brigadier.arguments.StringArgumentType.word())
+                        .suggests((c, b) -> net.minecraft.commands.SharedSuggestionProvider.suggest(dev.backrooms.Options.keys(), b))
+                        .then(Commands.argument("value", com.mojang.brigadier.arguments.IntegerArgumentType.integer(-1, 36000)).executes(c ->
+                                dev.backrooms.Options.set(c.getSource().getServer(), com.mojang.brigadier.arguments.StringArgumentType.getString(c, "key"), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "value")) ? 1 : 0))))
                 .then(Commands.literal("stay").requires(s -> s.hasPermission(2)).then(Commands.argument("seconds", com.mojang.brigadier.arguments.IntegerArgumentType.integer(0, 36000)).executes(c -> {
                     dev.backrooms.Stages.skip(c.getSource().getPlayerOrException(), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "seconds"));
                     dev.backrooms.Hazards.skip(c.getSource().getPlayerOrException(), com.mojang.brigadier.arguments.IntegerArgumentType.getInteger(c, "seconds"));

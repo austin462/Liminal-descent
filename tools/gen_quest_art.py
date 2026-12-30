@@ -3,7 +3,9 @@
 import os
 import random
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFont
+
+from options_def import OPTIONS
 
 RES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "mod", "src", "main", "resources", "assets")
 ART = os.path.join(RES, "backrooms", "textures", "gui", "quests")
@@ -20,6 +22,36 @@ GRID["y"] = GRID["height"] / 2 - 30 / UNIT
 # FTB 的座標含任務間距（1.75），圖片大小不含（1.5），所以圖要放大 7/6 才對得上
 GRID["width"] = round(GRID["width"] * 7 / 6, 4)
 GRID["height"] = round(GRID["height"] * 7 / 6, 4)
+
+
+# 遊戲設定：左邊一欄字，右邊每排五個選項
+OPT_L, OPT_T, OPT_R = 250, 40, 104                         # 字的寬度、上面說明的高度、一排的高度
+OPT_W, OPT_H = OPT_L + 5 * CELL_W, OPT_T + len(OPTIONS) * OPT_R
+OPT = {"dx": 1.5, "dy": OPT_R / UNIT}
+OPT["width"], OPT["height"] = round(OPT_W / UNIT * 7 / 6, 4), round(OPT_H / UNIT * 7 / 6, 4)
+OPT["x"], OPT["y"] = round((OPT_W / 2 - OPT_L - 36) / UNIT, 4), round((OPT_H / 2 - OPT_T - 30) / UNIT, 4)
+
+
+def options():
+    im = Image.new("RGBA", (OPT_W, OPT_H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.fontmode = "1"
+    big, small = (ImageFont.truetype("/usr/share/fonts/opentype/unifont/unifont.otf", s) for s in (32, 16))
+    gold, dim = (214, 192, 120, 255), (160, 144, 100, 255)
+    d.text((8, 6), "點圖示打勾，馬上生效。亮著的是現在的設定。", font=small, fill=gold)
+    d.text((8, 23), "Tick one to apply it. The lit one is in use.", font=small, fill=dim)
+    for r, (_, _, _, (zh, en), default, values, _, _) in enumerate(OPTIONS):
+        y = OPT_T + r * OPT_R
+        d.text((8, y + 8), zh, font=big, fill=gold)
+        d.text((8, y + 42), en, font=small, fill=dim)
+        for i, (v, label) in enumerate(values):
+            cx = OPT_L + i * CELL_W + 36
+            d.rectangle((cx - 29, y + 1, cx + 28, y + 58), fill=(18, 14, 7, 110), outline=(150, 128, 70, 150), width=2)
+            d.text((cx - d.textlength(label, font=small) // 2, y + 61), label, font=small, fill=gold)
+            if v == default:
+                s = "預設"
+                d.text((cx - d.textlength(s, font=small) // 2, y + 78), s, font=small, fill=dim)
+    return im
 
 
 def wallpaper():
@@ -97,6 +129,7 @@ def main():
     panel().save(os.path.join(ART, "panel.png"))
     for start in range(0, 1000, COLS * ROWS):
         grid(start).save(os.path.join(ART, f"archive_{start:03d}.png"), optimize=True)
+    options().save(os.path.join(ART, "options.png"), optimize=True)
     os.makedirs(os.path.join(RES, "ftbquests"), exist_ok=True)
     with open(os.path.join(RES, "ftbquests", "ftb_quests_theme.txt"), "w", encoding="utf-8") as f:
         f.write(THEME)

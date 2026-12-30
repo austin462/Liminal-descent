@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "backrooms:home_key"
+    },
+    "title": {
+      "translate": "advancements.backrooms.safe_haven.title"
+    },
+    "description": {
+      "translate": "advancements.backrooms.safe_haven.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "go": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "backrooms:home"
+      }
+    }
+  },
+  "parent": "backrooms:root"
+}

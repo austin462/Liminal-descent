@@ -31,7 +31,8 @@ public final class SelfNoclip {
 
     static void rules() { DELAY = GameRules.register("backroomsNoclipDelay", GameRules.Category.PLAYER, GameRules.IntegerValue.create(300)); }
 
-    private static int delay(ServerPlayer p) { return Math.max(0, p.level().getGameRules().getInt(DELAY)); }
+    /** 負數＝關掉。 */
+    private static int delay(ServerPlayer p) { return p.level().getGameRules().getInt(DELAY); }
 
     private static CompoundTag stay(ServerPlayer p) {
         CompoundTag t = p.getPersistentData().getCompound(STAY);
@@ -69,6 +70,7 @@ public final class SelfNoclip {
         int n = gap < 0 || gap > 25 ? 1 : h.n + 1;
         HOLDS.put(p.getUUID(), new Hold(p.tickCount, n));
         if (!Levels.isBackrooms(p.level().dimension())) { if (n == 1) say(p, "not_here"); return; }
+        if (delay(p) < 0) { if (n == 1) say(p, "off"); return; }
         int left = delay(p) - stay(p).getInt("secs");
         if (left > 0) {
             say(p, "wait", String.format(java.util.Locale.ROOT, "%d:%02d", left / 60, left % 60));

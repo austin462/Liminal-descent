@@ -38,7 +38,9 @@ public final class EntitySpawner {
         if (p.tickCount % 200 != 37 || p.isSpectator() || !(p.level() instanceof ServerLevel level) || !level.dimension().location().getNamespace().equals("backrooms")) return;
         RandomSource r = p.getRandom();
         if (r.nextFloat() < 0.038f) spawn(p, level, false);
-        float pace = pace(level);
+        float rate0 = dev.backrooms.Options.factor(level, dev.backrooms.Options.SPAWN);
+        if (rate0 <= 0) return;                                  // 玩家把敵對實體關掉了
+        float pace = pace(level) / rate0;
         // 「實體橫行」的層（例如 Level 26 的派對）：剛到半分鐘就會遇到第一次
         int secs = Stages.secs(p), quiet = Stages.quiet(p);
         if (pace <= 1 && secs >= 25 && quiet >= secs && spawn(p, level, true) != null) return;
@@ -60,6 +62,7 @@ public final class EntitySpawner {
         RandomSource r = p.getRandom();
         float pace = pace(level);
         int cap = !hostile ? PEACEFUL_CAP : pace <= 1f ? 3 : pace <= 2.5f ? 2 : 1;
+        if (hostile && dev.backrooms.Options.factor(level, dev.backrooms.Options.SPAWN) >= 2) cap++;
         if (level.getEntitiesOfClass(BackroomsEntity.class, p.getBoundingBox().inflate(64), e -> e.isAlive() && e.def().hostile() == hostile).size() >= cap) return null;
         // 有的只在暗處、有的太大站不下：換一種再試
         for (int attempt = 0; attempt < 4; attempt++) {

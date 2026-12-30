@@ -1,0 +1,264 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	images: [{ x: 0.3958d, y: 4.375d, width: 14.8264d, height: 13.6111d, rotation: 0.0d, image: "backrooms:textures/gui/quests/options.png", order: -1 }]
+	filename: "options"
+	group: ""
+	icon: { id: "minecraft:comparator" }
+	id: "5B58F302BD3BF14E"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			id: "11455024634041EE"
+			icon: { id: "minecraft:skeleton_skull" }
+			shape: "circle"
+			x: 0.0d
+			y: 0.0d
+			disable_toast: true
+			tasks: [{ id: "6F4C1504BA3A3A4C", type: "checkmark" }]
+			rewards: [{ id: "640640A305EDBFB1", type: "command", auto: "invisible", command: "/backrooms option death 0", permission_level: 2, silent: true }]
+		}
+		{
+			id: "44819BC441BE48AC"
+			icon: { id: "minecraft:skeleton_skull" }
+			shape: "circle"
+			x: 1.5d
+			y: 0.0d
+			disable_toast: true
+			tasks: [{ id: "76A7963FADC02157", type: "checkmark" }]
+			rewards: [{ id: "29235171FCAE7DC2", type: "command", auto: "invisible", command: "/backrooms option death 25", permission_level: 2, silent: true }]
+		}
+		{
+			id: "3E5A39B6EF695AEB"
+			icon: { id: "minecraft:skeleton_skull" }
+			shape: "hexagon"
+			x: 3.0d
+			y: 0.0d
+			disable_toast: true
+			tasks: [{ id: "7C7095005482DD1D", type: "checkmark" }]
+			rewards: [{ id: "62E71B3626DB332A", type: "command", auto: "invisible", command: "/backrooms option death 50", permission_level: 2, silent: true }]
+		}
+		{
+			id: "52C682E2A2678A1D"
+			icon: { id: "minecraft:skeleton_skull" }
+			shape: "circle"
+			x: 4.5d
+			y: 0.0d
+			disable_toast: true
+			tasks: [{ id: "71659B66814C5E75", type: "checkmark" }]
+			rewards: [{ id: "1BD380F54F2AEC53", type: "command", auto: "invisible", command: "/backrooms option death 75", permission_level: 2, silent: true }]
+		}
+		{
+			id: "6A2885FAE973ED03"
+			icon: { id: "minecraft:skeleton_skull" }
+			shape: "circle"
+			x: 6.0d
+			y: 0.0d
+			disable_toast: true
+			tasks: [{ id: "2C6329DD5A72C31C", type: "checkmark" }]
+			rewards: [{ id: "69CCE72AD1CBA285", type: "command", auto: "invisible", command: "/backrooms option death 100", permission_level: 2, silent: true }]
+		}
+		{
+			id: "5E79B489C52E2318"
+			icon: { id: "minecraft:zombie_head" }
+			shape: "circle"
+			x: 0.0d
+			y: 2.1666666666666665d
+			disable_toast: true
+			tasks: [{ id: "274E665AED2A3DA7", type: "checkmark" }]
+			rewards: [{ id: "6851BCA2DCE86173", type: "command", auto: "invisible", command: "/backrooms option spawn 0", permission_level: 2, silent: true }]
+		}
+		{
+			id: "55E3A6F805A44399"
+			icon: { id: "minecraft:zombie_head" }
+			shape: "circle"
+			x: 1.5d
+			y: 2.1666666666666665d
+			disable_toast: true
+			tasks: [{ id: "0475845D095F8985", type: "checkmark" }]
+			rewards: [{ id: "4C36B459475A5399", type: "command", auto: "invisible", command: "/backrooms option spawn 50", permission_level: 2, silent: true }]
+		}
+		{
+			id: "506F586223F5BF18"
+			icon: { id: "minecraft:zombie_head" }
+			shape: "hexagon"
+			x: 3.0d
+			y: 2.1666666666666665d
+			disable_toast: true
+			tasks: [{ id: "79AD3E8EF24140C3", type: "checkmark" }]
+			rewards: [{ id: "3B97128DA21274A2", type: "command", auto: "invisible", command: "/backrooms option spawn 100", permission_level: 2, silent: true }]
+		}
+		{
+			id: "30D51B36F7C99C44"
+			icon: { id: "minecraft:zombie_head" }
+			shape: "circle"
+			x: 4.5d
+			y: 2.1666666666666665d
+			disable_toast: true
+			tasks: [{ id: "5091C27A631DBA1E", type: "checkmark" }]
+			rewards: [{ id: "569D21E90FB2C8CD", type: "command", auto: "invisible", command: "/backrooms option spawn 200", permission_level: 2, silent: true }]
+		}
+		{
+			id: "78241D0FDBA8D2E3"
+			icon: { id: "minecraft:zombie_head" }
+			shape: "circle"
+			x: 6.0d
+			y: 2.1666666666666665d
+			disable_toast: true
+			tasks: [{ id: "38042D13CF138E17", type: "checkmark" }]
+			rewards: [{ id: "5C9BDB911503EBFD", type: "command", auto: "invisible", command: "/backrooms option spawn 300", permission_level: 2, silent: true }]
+		}
+		{
+			id: "181569AA757B1272"
+			icon: { id: "minecraft:iron_sword" }
+			shape: "circle"
+			x: 0.0d
+			y: 4.333333333333333d
+			disable_toast: true
+			tasks: [{ id: "39FDE942D88C72DC", type: "checkmark" }]
+			rewards: [{ id: "6A08EBE18B78CBEF", type: "command", auto: "invisible", command: "/backrooms option damage 25", permission_level: 2, silent: true }]
+		}
+		{
+			id: "610910493BE5A726"
+			icon: { id: "minecraft:iron_sword" }
+			shape: "circle"
+			x: 1.5d
+			y: 4.333333333333333d
+			disable_toast: true
+			tasks: [{ id: "11638432634349B9", type: "checkmark" }]
+			rewards: [{ id: "515D148FCBAB251B", type: "command", auto: "invisible", command: "/backrooms option damage 50", permission_level: 2, silent: true }]
+		}
+		{
+			id: "170109198962E5A8"
+			icon: { id: "minecraft:iron_sword" }
+			shape: "hexagon"
+			x: 3.0d
+			y: 4.333333333333333d
+			disable_toast: true
+			tasks: [{ id: "4B953D1C47F072B7", type: "checkmark" }]
+			rewards: [{ id: "59261C1DA7ABC2B3", type: "command", auto: "invisible", command: "/backrooms option damage 100", permission_level: 2, silent: true }]
+		}
+		{
+			id: "2F6F658D468A2392"
+			icon: { id: "minecraft:iron_sword" }
+			shape: "circle"
+			x: 4.5d
+			y: 4.333333333333333d
+			disable_toast: true
+			tasks: [{ id: "69E614F97A30CB07", type: "checkmark" }]
+			rewards: [{ id: "05A8F4BF55B1922F", type: "command", auto: "invisible", command: "/backrooms option damage 150", permission_level: 2, silent: true }]
+		}
+		{
+			id: "3134D782EDC07D24"
+			icon: { id: "minecraft:iron_sword" }
+			shape: "circle"
+			x: 6.0d
+			y: 4.333333333333333d
+			disable_toast: true
+			tasks: [{ id: "4AB8F82DF71152A7", type: "checkmark" }]
+			rewards: [{ id: "146457C11FEFAFE1", type: "command", auto: "invisible", command: "/backrooms option damage 200", permission_level: 2, silent: true }]
+		}
+		{
+			id: "00A0C1AAE97296E1"
+			icon: { id: "minecraft:ender_eye" }
+			shape: "circle"
+			x: 0.0d
+			y: 6.5d
+			disable_toast: true
+			tasks: [{ id: "0A1C12A83EE55912", type: "checkmark" }]
+			rewards: [{ id: "3BF69672E2843B06", type: "command", auto: "invisible", command: "/backrooms option sanity 0", permission_level: 2, silent: true }]
+		}
+		{
+			id: "3755A13C55E40A50"
+			icon: { id: "minecraft:ender_eye" }
+			shape: "circle"
+			x: 1.5d
+			y: 6.5d
+			disable_toast: true
+			tasks: [{ id: "18CCEEB859356437", type: "checkmark" }]
+			rewards: [{ id: "1C485D83A526FC80", type: "command", auto: "invisible", command: "/backrooms option sanity 50", permission_level: 2, silent: true }]
+		}
+		{
+			id: "0E0048B34CD6D52E"
+			icon: { id: "minecraft:ender_eye" }
+			shape: "hexagon"
+			x: 3.0d
+			y: 6.5d
+			disable_toast: true
+			tasks: [{ id: "046D7C8AD735C523", type: "checkmark" }]
+			rewards: [{ id: "016EFA439E1BDA4E", type: "command", auto: "invisible", command: "/backrooms option sanity 100", permission_level: 2, silent: true }]
+		}
+		{
+			id: "4675A9CAC32DB85D"
+			icon: { id: "minecraft:ender_eye" }
+			shape: "circle"
+			x: 4.5d
+			y: 6.5d
+			disable_toast: true
+			tasks: [{ id: "7E3EA54C8B722932", type: "checkmark" }]
+			rewards: [{ id: "7D5C075D4523A376", type: "command", auto: "invisible", command: "/backrooms option sanity 150", permission_level: 2, silent: true }]
+		}
+		{
+			id: "2634E7465A9DCAAA"
+			icon: { id: "minecraft:ender_eye" }
+			shape: "circle"
+			x: 6.0d
+			y: 6.5d
+			disable_toast: true
+			tasks: [{ id: "04F370D93F9FF525", type: "checkmark" }]
+			rewards: [{ id: "46412A4F3CBCDC71", type: "command", auto: "invisible", command: "/backrooms option sanity 200", permission_level: 2, silent: true }]
+		}
+		{
+			id: "1FF34228482970AA"
+			icon: { id: "minecraft:ender_pearl" }
+			shape: "circle"
+			x: 0.0d
+			y: 8.666666666666666d
+			disable_toast: true
+			tasks: [{ id: "513D83F87D44027D", type: "checkmark" }]
+			rewards: [{ id: "41E9A1CF936C89B6", type: "command", auto: "invisible", command: "/backrooms option noclip 60", permission_level: 2, silent: true }]
+		}
+		{
+			id: "19A85138285780D1"
+			icon: { id: "minecraft:ender_pearl" }
+			shape: "circle"
+			x: 1.5d
+			y: 8.666666666666666d
+			disable_toast: true
+			tasks: [{ id: "572F82B1940EC6CF", type: "checkmark" }]
+			rewards: [{ id: "1E8548FB62256E4E", type: "command", auto: "invisible", command: "/backrooms option noclip 180", permission_level: 2, silent: true }]
+		}
+		{
+			id: "6B891590232F9527"
+			icon: { id: "minecraft:ender_pearl" }
+			shape: "hexagon"
+			x: 3.0d
+			y: 8.666666666666666d
+			disable_toast: true
+			tasks: [{ id: "4EA7401BAF222517", type: "checkmark" }]
+			rewards: [{ id: "0A619586D23E2A8E", type: "command", auto: "invisible", command: "/backrooms option noclip 300", permission_level: 2, silent: true }]
+		}
+		{
+			id: "7304DF6F37B50BBD"
+			icon: { id: "minecraft:ender_pearl" }
+			shape: "circle"
+			x: 4.5d
+			y: 8.666666666666666d
+			disable_toast: true
+			tasks: [{ id: "040E8E2A2E8A480E", type: "checkmark" }]
+			rewards: [{ id: "73739349FB55DC0B", type: "command", auto: "invisible", command: "/backrooms option noclip 600", permission_level: 2, silent: true }]
+		}
+		{
+			id: "60358FAF1CF68351"
+			icon: { id: "minecraft:ender_pearl" }
+			shape: "circle"
+			x: 6.0d
+			y: 8.666666666666666d
+			disable_toast: true
+			tasks: [{ id: "06B8CF828C0525EC", type: "checkmark" }]
+			rewards: [{ id: "26670FA71BB2A2DD", type: "command", auto: "invisible", command: "/backrooms option noclip -1", permission_level: 2, silent: true }]
+		}
+	]
+}

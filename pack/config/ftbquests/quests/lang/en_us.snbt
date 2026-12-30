@@ -1,6 +1,7 @@
 {
 	chapter.6AE053D1C17CDAE0.title: "Object Archive"
 	chapter.42B91E5BDCC4CC4C.title: "Materials"
+	chapter.5B58F302BD3BF14E.title: "Game Settings"
 	chapter.1CE4EAE5C8575E5D.title: "Start Here"
 	chapter.609884E26D277373.title: "Main Story"
 	chapter.551A90B77D68A751.title: "M.E.G. Wanderer Handbook"
@@ -25,6 +26,86 @@
 	chapter.44FD061AE719A886.title: "Level 850–899"
 	chapter.629AAC5C225EC5B8.title: "Level 900–949"
 	chapter.39C70D2762670147.title: "Level 950–999"
+	quest.11455024634041EE.title: "Items lost on death: 0%"
+	quest.11455024634041EE.quest_desc: ["How much of what you carry is left where you die. The backpack itself, keys and story items never drop.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.6F4C1504BA3A3A4C.title: "Apply"
+	quest.44819BC441BE48AC.title: "Items lost on death: 25%"
+	quest.44819BC441BE48AC.quest_desc: ["How much of what you carry is left where you die. The backpack itself, keys and story items never drop.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.76A7963FADC02157.title: "Apply"
+	quest.3E5A39B6EF695AEB.title: "Items lost on death: 50%"
+	quest.3E5A39B6EF695AEB.quest_desc: ["How much of what you carry is left where you die. The backpack itself, keys and story items never drop.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.7C7095005482DD1D.title: "Apply"
+	quest.3E5A39B6EF695AEB.quest_subtitle: "Default"
+	quest.52C682E2A2678A1D.title: "Items lost on death: 75%"
+	quest.52C682E2A2678A1D.quest_desc: ["How much of what you carry is left where you die. The backpack itself, keys and story items never drop.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.71659B66814C5E75.title: "Apply"
+	quest.6A2885FAE973ED03.title: "Items lost on death: 100%"
+	quest.6A2885FAE973ED03.quest_desc: ["How much of what you carry is left where you die. The backpack itself, keys and story items never drop.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.2C6329DD5A72C31C.title: "Apply"
+	quest.5E79B489C52E2318.title: "Hostile entities: 0%"
+	quest.5E79B489C52E2318.quest_desc: ["How often hostile entities appear. 100% follows the wiki; at 0% no new ones come. Bosses that live on a level are not affected.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.274E665AED2A3DA7.title: "Apply"
+	quest.55E3A6F805A44399.title: "Hostile entities: 50%"
+	quest.55E3A6F805A44399.quest_desc: ["How often hostile entities appear. 100% follows the wiki; at 0% no new ones come. Bosses that live on a level are not affected.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.0475845D095F8985.title: "Apply"
+	quest.506F586223F5BF18.title: "Hostile entities: 100%"
+	quest.506F586223F5BF18.quest_desc: ["How often hostile entities appear. 100% follows the wiki; at 0% no new ones come. Bosses that live on a level are not affected.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.79AD3E8EF24140C3.title: "Apply"
+	quest.506F586223F5BF18.quest_subtitle: "Default"
+	quest.30D51B36F7C99C44.title: "Hostile entities: 200%"
+	quest.30D51B36F7C99C44.quest_desc: ["How often hostile entities appear. 100% follows the wiki; at 0% no new ones come. Bosses that live on a level are not affected.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.5091C27A631DBA1E.title: "Apply"
+	quest.78241D0FDBA8D2E3.title: "Hostile entities: 300%"
+	quest.78241D0FDBA8D2E3.quest_desc: ["How often hostile entities appear. 100% follows the wiki; at 0% no new ones come. Bosses that live on a level are not affected.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.38042D13CF138E17.title: "Apply"
+	quest.181569AA757B1272.title: "Entity damage: 25%"
+	quest.181569AA757B1272.quest_desc: ["How hard entities and bosses hit you.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.39FDE942D88C72DC.title: "Apply"
+	quest.610910493BE5A726.title: "Entity damage: 50%"
+	quest.610910493BE5A726.quest_desc: ["How hard entities and bosses hit you.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.11638432634349B9.title: "Apply"
+	quest.170109198962E5A8.title: "Entity damage: 100%"
+	quest.170109198962E5A8.quest_desc: ["How hard entities and bosses hit you.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.4B953D1C47F072B7.title: "Apply"
+	quest.170109198962E5A8.quest_subtitle: "Default"
+	quest.2F6F658D468A2392.title: "Entity damage: 150%"
+	quest.2F6F658D468A2392.quest_desc: ["How hard entities and bosses hit you.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.69E614F97A30CB07.title: "Apply"
+	quest.3134D782EDC07D24.title: "Entity damage: 200%"
+	quest.3134D782EDC07D24.quest_desc: ["How hard entities and bosses hit you.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.4AB8F82DF71152A7.title: "Apply"
+	quest.00A0C1AAE97296E1.title: "Sanity loss: 0%"
+	quest.00A0C1AAE97296E1.quest_desc: ["How fast you lose sanity, darkness and scares included. At 0% you never lose any.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.0A1C12A83EE55912.title: "Apply"
+	quest.3755A13C55E40A50.title: "Sanity loss: 50%"
+	quest.3755A13C55E40A50.quest_desc: ["How fast you lose sanity, darkness and scares included. At 0% you never lose any.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.18CCEEB859356437.title: "Apply"
+	quest.0E0048B34CD6D52E.title: "Sanity loss: 100%"
+	quest.0E0048B34CD6D52E.quest_desc: ["How fast you lose sanity, darkness and scares included. At 0% you never lose any.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.046D7C8AD735C523.title: "Apply"
+	quest.0E0048B34CD6D52E.quest_subtitle: "Default"
+	quest.4675A9CAC32DB85D.title: "Sanity loss: 150%"
+	quest.4675A9CAC32DB85D.quest_desc: ["How fast you lose sanity, darkness and scares included. At 0% you never lose any.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.7E3EA54C8B722932.title: "Apply"
+	quest.2634E7465A9DCAAA.title: "Sanity loss: 200%"
+	quest.2634E7465A9DCAAA.quest_desc: ["How fast you lose sanity, darkness and scares included. At 0% you never lose any.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.04F370D93F9FF525.title: "Apply"
+	quest.1FF34228482970AA.title: "Noclip key: 1 min"
+	quest.1FF34228482970AA.quest_desc: ["How long you must stay on a level before holding G pushes you out. Turn it off and you have to find the real exits.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.513D83F87D44027D.title: "Apply"
+	quest.19A85138285780D1.title: "Noclip key: 3 min"
+	quest.19A85138285780D1.quest_desc: ["How long you must stay on a level before holding G pushes you out. Turn it off and you have to find the real exits.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.572F82B1940EC6CF.title: "Apply"
+	quest.6B891590232F9527.title: "Noclip key: 5 min"
+	quest.6B891590232F9527.quest_desc: ["How long you must stay on a level before holding G pushes you out. Turn it off and you have to find the real exits.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.4EA7401BAF222517.title: "Apply"
+	quest.6B891590232F9527.quest_subtitle: "Default"
+	quest.7304DF6F37B50BBD.title: "Noclip key: 10 min"
+	quest.7304DF6F37B50BBD.quest_desc: ["How long you must stay on a level before holding G pushes you out. Turn it off and you have to find the real exits.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.040E8E2A2E8A480E.title: "Apply"
+	quest.60358FAF1CF68351.title: "Noclip key: OFF"
+	quest.60358FAF1CF68351.quest_desc: ["How long you must stay on a level before holding G pushes you out. Turn it off and you have to find the real exits.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
+	task.06B8CF828C0525EC.title: "Apply"
 	quest.234BF76DC230C876.title: "Someone Was Here Before You"
 	quest.234BF76DC230C876.quest_subtitle: "Pick up the first page."
 	quest.234BF76DC230C876.quest_desc: ["After you have seen &etwo different levels&r you will hear paper fall nearby. Look for a faint sparkle on the floor.", "", "You may ignore it. If you do, this story will leave you alone.", "", "&8Page two of your handbook always shows the next step.&r"]
@@ -109,10 +190,10 @@
 	quest.1C8173197815B01E.quest_subtitle: "See 15 different levels."
 	quest.1C8173197815B01E.quest_desc: ["You will notice it on the fifteenth.", "&eHold right-click for five seconds&r to use it. Don't ask whose it is."]
 	task.61F04308DCA96A5D.title: "See 15 different levels."
-	quest.26416ECD31192142.title: "Home"
-	quest.26416ECD31192142.quest_subtitle: "Somewhere you can always return to."
-	quest.26416ECD31192142.quest_desc: ["From here on, nobody can tell you what comes next.", "Every new level is a page. &6Keep writing.&r"]
-	task.227FFF9E8E0131F8.title: "Somewhere you can always return to."
+	quest.26416ECD31192142.title: "Safe Haven?"
+	quest.26416ECD31192142.quest_subtitle: "Step into the home the key opens."
+	quest.26416ECD31192142.quest_desc: ["Nothing hunts you here. The house is yours, and the wide flat ground to the east is for building.", "But who keeps refilling the pantry?", "", "From here on, nobody can tell you what comes next.", "Every new level is a page. &6Keep writing.&r"]
+	task.227FFF9E8E0131F8.title: "Step into the home the key opens."
 	quest.39A84A42C383DD67.title: "This Is the Backrooms"
 	quest.39A84A42C383DD67.quest_subtitle: "A place with no ending."
 	quest.39A84A42C383DD67.quest_desc: ["This modpack tries to stay true to the &6Backrooms Wiki&r: what each level looks like, how you get in and how you leave.", "There is no credits screen, and &cno door back to reality&r. Some levels have a master; you do not have to win. See 'Their Masters'.", "", "Walk slowly and look closely. All you can do is survive and record the places you see.", "", "These entries are reference only. More appear the farther you go."]
@@ -135,7 +216,7 @@
 	task.09DEC92E409D12BF.title: "Read it"
 	quest.77D3C2A9B04B925C.title: "Three Kinds of Exits"
 	quest.77D3C2A9B04B925C.quest_subtitle: "Doors, thresholds, noclips."
-	quest.77D3C2A9B04B925C.quest_desc: ["&eDoors&r: &etouch a door&r and you go through, no button needed. Its &elooks&r decide where it leads. Doors this level has no record of are locked.", "&eSmooth thresholds&r: a hallway slowly turns into somewhere else, its materials and lights changing bit by bit. Walk to the end and you are in the next level.", "&eNoclips&r: thin walls &eflicker black, shed crumbs and hum&r (within twelve blocks, every three seconds). Follow the sound, then &ehold W into it for five seconds&r. After three seconds the screen tells you: if it is solid, try another wall; if it is giving way, keep pushing. You can also fall through the floor, or get outside the structure (in Level 7, diving to the bottom). They only lead where this level's records say; if there are none, you just wake up elsewhere in the same level.", "&eNoclipping on purpose&r: after &efive minutes&r in one level, &ehold G for three seconds&r to push yourself out (you can rebind it in Controls). It follows this level's noclip records; with none, you land where one of its other exits leads. Changing levels or dying restarts the clock."]
+	quest.77D3C2A9B04B925C.quest_desc: ["&eDoors&r: &etouch a door&r and you go through, no button needed. Its &elooks&r decide where it leads. Doors this level has no record of are locked.", "&eSmooth thresholds&r: a hallway slowly turns into somewhere else, its materials and lights changing bit by bit. Walk to the end and you are in the next level.", "&eNoclips&r: thin walls &eflicker black, shed crumbs and hum&r (within twelve blocks, every three seconds). Follow the sound, then &ehold W into it for five seconds&r. After three seconds the screen tells you: if it is solid, try another wall; if it is giving way, keep pushing. You can also fall through the floor, or get outside the structure (in Level 7, diving to the bottom). They only lead where this level's records say; if there are none, you just wake up elsewhere in the same level.", "&eNoclipping on purpose&r: after &efive minutes&r in one level, &ehold G for three seconds&r to push yourself out (rebind it in Controls; change the wait on the Game Settings page). It follows this level's noclip records; with none, you land where one of its other exits leads. Changing levels or dying restarts the clock."]
 	task.5DEF1776941FAF0C.title: "Read it"
 	quest.37B03550F1D3705B.title: "Home"
 	quest.37B03550F1D3705B.quest_subtitle: "Somewhere you can always go back to."

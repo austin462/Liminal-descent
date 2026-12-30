@@ -59,6 +59,8 @@ public final class CommonEvents {
         dev.backrooms.entity.EntitySpawner.tick(player);
         if (player.isAlive()) dev.backrooms.story.Story.tick(player);
 
+        if (player.tickCount % 20 == 5) Options.second(player);
+
         // 掉出地板 → 不會死，而是切出到別的層
         // Level 0 的洞底下就是虛空，掉得快，早一點接住（不然會先摔死）
         int bottom = player.level().getMinBuildHeight() + (here == Levels.LEVEL_0 || here == Levels.LEVEL_15 ? 7 : 2);
@@ -144,6 +146,8 @@ public final class CommonEvents {
     /** 主世界被卡在牆裡窒息時，有機率切出進入後室。 */
     @SubscribeEvent
     public static void onDamage(LivingIncomingDamageEvent event) {
+        if (event.getEntity() instanceof ServerPlayer hurt && event.getSource().getEntity() instanceof dev.backrooms.entity.BackroomsEntity)
+            event.setAmount(event.getAmount() * Options.factor(hurt.level(), Options.DAMAGE));
         if (event.getEntity() instanceof ServerPlayer player
                 && event.getSource().is(DamageTypes.IN_WALL)
                 && player.level().dimension() == Level.OVERWORLD
@@ -234,7 +238,7 @@ public final class CommonEvents {
 
     @SubscribeEvent
     public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
-        if (event.getEntity() instanceof ServerPlayer p) { Lobby.forget(p); Dread.forget(p); Matrix.forget(p); ThinWalls.forget(p); SelfNoclip.forget(p); Stages.forgetPlayer(p); dev.backrooms.story.Story.forget(p); }
+        if (event.getEntity() instanceof ServerPlayer p) { Lobby.forget(p); Dread.forget(p); Matrix.forget(p); ThinWalls.forget(p); SelfNoclip.forget(p); Options.forget(p); Stages.forgetPlayer(p); dev.backrooms.story.Story.forget(p); }
     }
 
     @SubscribeEvent

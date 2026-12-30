@@ -14,7 +14,7 @@ public final class Sanity {
         PacketDistributor.sendToPlayer(p, new SanityPayload(c));
     }
 
-    public static void add(ServerPlayer p, float d) { set(p, get(p) + d); }
+    public static void add(ServerPlayer p, float d) { set(p, get(p) + (d < 0 ? d * Options.factor(p.level(), Options.SANITY) : d)); }
 
     private Sanity() {}
 }

@@ -18,6 +18,7 @@ from opencc import OpenCC
 
 import cards
 import gen_quest_art
+from options_def import OPTIONS
 from story_def import QUESTS as STORY
 from objects_def import M, O, PLACES, RECIPES, SHOPS
 
@@ -73,8 +74,8 @@ START = [
         "口袋裡多了一把鑰匙", "走過 15 個不同的層。", ["第十五層的時候，你會發現它。", "&e按住右鍵五秒&r就能用。先別問它是誰的。"],
         "A Key in Your Pocket", "See 15 different levels.", ["You will notice it on the fifteenth.", "&eHold right-click for five seconds&r to use it. Don't ask whose it is."])),
     ("home", 13, 0, 2, "minecraft:red_bed", DIM("backrooms:home"), ["key"], 100, text(
-        "家", "你一直可以回來的地方。", ["從這裡開始，沒有人能告訴你下一步了。", "每一個新的層都是手冊的一頁。&6寫下去。&r"],
-        "Home", "Somewhere you can always return to.", ["From here on, nobody can tell you what comes next.", "Every new level is a page. &6Keep writing.&r"])),
+        "避風港？", "走進鑰匙打開的那個家。", ["這裡沒有東西會追你。房子可以住，東邊那一大片平地可以自己蓋。", "不過，是誰把食物櫃補滿的？", "", "從這裡開始，沒有人能告訴你下一步了。", "每一個新的層都是手冊的一頁。&6寫下去。&r"],
+        "Safe Haven?", "Step into the home the key opens.", ["Nothing hunts you here. The house is yours, and the wide flat ground to the east is for building.", "But who keeps refilling the pantry?", "", "From here on, nobody can tell you what comes next.", "Every new level is a page. &6Keep writing.&r"])),
 ]
 # 參考資料什麼時候出現：做完第一章的哪一件事
 HB_AFTER = {"welcome": "enter", "entering": "enter", "controls": "enter", "sanity": "enter", "exits": "enter", "records": "enter", "supplies": "enter",
@@ -137,12 +138,12 @@ HANDBOOK = [
             "&e門&r：&e碰到&r就會進去，不用按任何鍵。門的&e外觀&r決定它通往哪裡；這一層沒有記錄的門是鎖著的。",
             "&e平滑閾界&r：走廊會越走越像另一個地方——材質、燈光一點一點換掉。走到底就無縫進入下一層。",
             "&e切出&r：薄弱的牆會&e閃一下黑、掉碎屑、發出低沉的嗡鳴&r（十二格內，每三秒一次），循著聲音找到它，面對它&e按住 W 五秒&r就會穿過去。推三秒後畫面會告訴你：「實心」就換一面牆，「牆在往後退」就繼續推。也可以掉出地板或跑到結構外面（Level 7 是潛到海底）。只會去這一層記錄過的地方；沒有記錄的話，你只會在同一層的別處醒來。",
-            "&e主動切出&r：在同一層待滿&e五分鐘&r後，&e按住 G 三秒&r就能把自己推出去（按鍵可以在設定裡改）。這一層有切出記錄就照記錄走，沒有的話會落到這一層其他出口通往的地方。換層或死掉，時間重新算。"],
+            "&e主動切出&r：在同一層待滿&e五分鐘&r後，&e按住 G 三秒&r就能把自己推出去（按鍵可以在控制設定裡改，要等多久在「遊戲設定」那一頁調）。這一層有切出記錄就照記錄走，沒有的話會落到這一層其他出口通往的地方。換層或死掉，時間重新算。"],
         "Three Kinds of Exits", "Doors, thresholds, noclips.", [
             "&eDoors&r: &etouch a door&r and you go through, no button needed. Its &elooks&r decide where it leads. Doors this level has no record of are locked.",
             "&eSmooth thresholds&r: a hallway slowly turns into somewhere else, its materials and lights changing bit by bit. Walk to the end and you are in the next level.",
             "&eNoclips&r: thin walls &eflicker black, shed crumbs and hum&r (within twelve blocks, every three seconds). Follow the sound, then &ehold W into it for five seconds&r. After three seconds the screen tells you: if it is solid, try another wall; if it is giving way, keep pushing. You can also fall through the floor, or get outside the structure (in Level 7, diving to the bottom). They only lead where this level's records say; if there are none, you just wake up elsewhere in the same level.",
-            "&eNoclipping on purpose&r: after &efive minutes&r in one level, &ehold G for three seconds&r to push yourself out (you can rebind it in Controls). It follows this level's noclip records; with none, you land where one of its other exits leads. Changing levels or dying restarts the clock."])),
+            "&eNoclipping on purpose&r: after &efive minutes&r in one level, &ehold G for three seconds&r to push yourself out (rebind it in Controls; change the wait on the Game Settings page). It follows this level's noclip records; with none, you land where one of its other exits leads. Changing levels or dying restarts the clock."])),
     ("home", 7.5, 0, "backrooms:home_key", text(
         "家", "一個你可以一直回去的地方。", [
             "&e走過 15 個不同的層&r之後，你的口袋裡會多出一把&e家門鑰匙&r。在後室任何一層&e按住右鍵五秒&r，就會回到家：一棟只屬於你的房子，和一個被牆圍起來的院子。牆挖不動。",
@@ -480,10 +481,10 @@ def snbt_str(s):
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
-def chapter_file(fname, cid, icon, order, quests, group="", quiet=False, image=None):
+def chapter_file(fname, cid, icon, order, quests, group="", quiet=False, image=None, box=None):
     images = ""
     if image:
-        g = gen_quest_art.GRID
+        g = box or gen_quest_art.GRID
         images = f'\timages: [{{ x: {g["x"]}d, y: {g["y"]}d, width: {g["width"]}d, height: {g["height"]}d, rotation: 0.0d, image: "{image}", order: -1 }}]\n'
     if quiet:
         images = "\tdisable_toast: true\n" + images
@@ -509,8 +510,8 @@ GIFTS = {"st:welcome": [("minecraft:bread", 16), ("minecraft:torch", 32), ("back
          "st:enter": [("backrooms:almond_water", 3)]}
 
 
-def quest_snbt(key, x, y, icon, task, shape, extra=(), xp=0):
-    rs = [f'{{ id: "{qid("reward:" + key)}", type: "xp", xp: {xp} }}'] if xp else []
+def quest_snbt(key, x, y, icon, task, shape, extra=(), xp=0, rewards=()):
+    rs = list(rewards) + ([f'{{ id: "{qid("reward:" + key)}", type: "xp", xp: {xp} }}'] if xp else [])
     rs += [f'{{ id: "{qid(f"reward:{key}:{i}")}", type: "item", item: {{ count: 1, id: "{i}" }}, count: {n} }}' for i, n in GIFTS.get(key, [])]
     reward = "\t\t\trewards: [" + (", ".join(rs) or " ") + "]"
     lines = [f'\t\t\tid: "{qid("quest:" + key)}"', f'\t\t\ticon: {{ id: "{icon}" }}', f'\t\t\tshape: "{shape}"',
@@ -643,6 +644,19 @@ def main():
                                  "circle", ["\t\t\tinvisible: true", "\t\t\tdisable_toast: true"]))
         chapter_file(f"archive_{start:03d}", page_id(start), PAGE_ICON[start // PER_PAGE % len(PAGE_ICON)], start // PER_PAGE, ar, GROUP, True, f"backrooms:textures/gui/quests/archive_{start:03d}.png")
 
+    # 遊戲設定：每個選項一個任務，打勾就執行指令；哪一個亮著由模組的 Options.java 管
+    op_id, ids = qid("chapter:options"), {}
+    g = gen_quest_art.OPT
+    ops = []
+    for r, (key, _, icon, _, default, values, _, _) in enumerate(OPTIONS):
+        ids[key] = {str(v): qid(f"quest:op:{key}:{v}") for v, _ in values}
+        for i, (v, _) in enumerate(values):
+            k = f"op:{key}:{v}"
+            ops.append(quest_snbt(k, i * g["dx"], r * g["dy"], icon, f'{{ id: "{qid("task:" + k)}", type: "checkmark" }}', "hexagon" if v == default else "circle", ["\t\t\tdisable_toast: true"],
+                                  rewards=[f'{{ id: "{qid("reward:" + k)}", type: "command", auto: "invisible", command: "/backrooms option {key} {v}", permission_level: 2, silent: true }}']))
+    chapter_file("options", op_id, "minecraft:comparator", 5, ops, quiet=True, image="backrooms:textures/gui/quests/options.png", box=g)
+    json.dump(ids, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "mod", "src", "main", "resources", "backrooms_options.json"), "w"), indent=1)
+
     objs, mats = object_quests()
     ob_id, mt_id = qid("chapter:objects"), qid("chapter:materials")
     for fname, cid, icon, order, qs, cols in (("objects", ob_id, "backrooms:object_99", 3, objs, 12), ("materials", mt_id, "backrooms:object_82", 4, mats, 7)):
@@ -651,11 +665,24 @@ def main():
     for lang in ("zh_tw", "zh_cn", "en_us"):
         out = [f"\tchapter.{ob_id}.title: {snbt_str({'zh_tw': '物品檔案（Object）', 'zh_cn': '物品档案（Object）', 'en_us': 'Object Archive'}[lang])}",
                f"\tchapter.{mt_id}.title: {snbt_str({'zh_tw': '材料與其他', 'zh_cn': '材料与其他', 'en_us': 'Materials'}[lang])}",
+               f"\tchapter.{op_id}.title: {snbt_str({'zh_tw': '遊戲設定', 'zh_cn': '游戏设定', 'en_us': 'Game Settings'}[lang])}",
                f"\tchapter.{st_id}.title: {snbt_str({'zh_tw': '從這裡開始', 'zh_cn': '从这里开始', 'en_us': 'Start Here'}[lang])}",
                f"\tchapter.{mn_id}.title: {snbt_str({'zh_tw': '主線', 'zh_cn': '主线', 'en_us': 'Main Story'}[lang])}",
                f"\tchapter.{hb_id}.title: {snbt_str({'zh_tw': 'M.E.G. 流浪者手冊', 'zh_cn': 'M.E.G. 流浪者手册', 'en_us': 'M.E.G. Wanderer Handbook'}[lang])}",
                f"\tchapter_group.{GROUP}.title: {snbt_str({'zh_tw': '層級檔案', 'zh_cn': '层级档案', 'en_us': 'Level Archive'}[lang])}"]
         out += [f'\tchapter.{page_id(s)}.title: "Level {s}–{s + PER_PAGE - 1}"' for s in range(0, 1000, PER_PAGE)]
+        for key, _, _, (zn, en_), default, values, zd, ed in OPTIONS:
+            for v, label in values:
+                k = f"op:{key}:{v}"
+                q, d = qid("quest:" + k), v == default
+                zl = {"OFF": "關閉"}.get(label, label.replace(" min", " 分鐘"))
+                el = label
+                t, sub_, desc, tick = {"en_us": (f"{en_}: {el}", "Default" if d else "", [ed, "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."], "Apply")}.get(lang) or \
+                    tuple((T2S if lang == "zh_cn" else str)(s) if isinstance(s, str) else [(T2S if lang == "zh_cn" else str)(x) for x in s]
+                          for s in (f"{zn}：{zl}", "預設" if d else "", [zd, "", "把任務打勾，馬上生效。亮著的是現在的設定，想改回來就勾別的。"], "套用"))
+                out += [f"\tquest.{q}.title: {snbt_str(t)}", f"\tquest.{q}.quest_desc: [" + ", ".join(snbt_str(l) for l in desc) + "]", f"\ttask.{qid('task:' + k)}.title: {snbt_str(tick)}"]
+                if sub_:
+                    out.append(f"\tquest.{q}.quest_subtitle: {snbt_str(sub_)}")
         for k, *_, zh, en in STORY:
             title, sub, desc = text(*zh, *en)[lang]
             q = qid("quest:mn:" + k)

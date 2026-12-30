@@ -137,6 +137,10 @@ file = "config/ftbquests/quests/chapters/objects.snbt"
 hash = "58ac898e1de6d4eac6fd838cdd110a0ba57b2251dfe7c19961f3bea497242bb8"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/options.snbt"
+hash = "948dd44f0509ca2cc97004b314c920581d9603c559c073209081bedf155d48dd"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/start.snbt"
 hash = "9c244384463a1fbface9f6aec556b2fd803e32b33853782c08d919c85e55e750"
 
@@ -146,15 +150,15 @@ hash = "3dd7e7595a7e75428b8465f0118765f776f3d53557d61e06e8638902327336d7"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "7c93355b895b89a80d36917d5807b0db90fb682daa8a045850864e1254a686c3"
+hash = "b975ebcceba4a039b490555b4716ce3b98c63cde4646c2a0f480c75e99bf4894"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "a339258aadcfcb03a7aacee8f1e8f4732da09adfe424a381a512ad4cc34a0153"
+hash = "1300f9463110e4ee6ebbf6a3a384aa9332c1ea8e56db96188462313d8aa5e455"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_tw.snbt"
-hash = "cd82462b9713183464097d141243af525d2cff5f5bcde2041040950314e8b160"
+hash = "dfc2a4dcdf4a9562470dbe13d4a7f3b96a36bf110a8d9e50394a63a9d2d3286c"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -183,8 +187,8 @@ hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
 
 [[files]]
-file = "mods/backrooms-core-0.2.0-beta.4.jar"
-hash = "467eae9f9b9b0ad1a6d16928c3eab28d5e355756bcc8d7b87f3ca50643f4e20e"
+file = "mods/backrooms-core-0.2.0-beta.5.jar"
+hash = "05c36ef354bcdfca89c142f37fa29b3d48d9e5f3272995e7bd090ffa48471444"
 
 [[files]]
 file = "mods/drippy-loading-screen.pw.toml"

@@ -89,12 +89,24 @@ public final class Home {
             d.putInt(ROOM, n);
             d.putLong(ROOM + "_time", l.getGameTime());
         }
-        return center(d.getInt(ROOM));
+        BlockPos c = center(d.getInt(ROOM));
+        extend(l, c);
+        return c;
     }
 
     private static BlockPos center(int n) { return new BlockPos((n % 200) * STEP + 64, FLOOR, (n / 200) * STEP + 64); }
 
-    private static AABB bounds(BlockPos c) { return new AABB(c.getX() - HALF - 1, c.getY() - DEEP, c.getZ() - HALF - 1, c.getX() + HALF + 2, c.getY() + HIGH, c.getZ() + HALF + 2); }
+    /** 擴建之後：東邊到 +53、北邊到 -45（tools/build_home_ext.py）。 */
+    private static final int EAST = 53, NORTH = 45;
+
+    private static AABB bounds(BlockPos c) { return new AABB(c.getX() - HALF - 1, c.getY() - DEEP, c.getZ() - NORTH, c.getX() + EAST + 1, c.getY() + HIGH, c.getZ() + HALF + 2); }
+
+    /** 舊的東牆還在 → 把東邊的平地和北邊的樹林接上去。舊存檔的家也一樣，裡面放過的東西不會動到；牆拆掉之後就不會再做一次。 */
+    private static void extend(ServerLevel l, BlockPos c) {
+        if (!(l.getBlockState(c.offset(HALF + 1, 5, 0)).getBlock() instanceof dev.backrooms.block.HomeWallBlock)) return;
+        BlockPos at = c.offset(-MID, -DEEP, -NORTH);
+        l.getStructureManager().getOrCreate(BackroomsMod.id("home_ext")).placeInWorld(l, at, at, new StructurePlaceSettings().setKnownShape(true), l.random, 2 | 16);
+    }
 
     private static void enter(ServerPlayer p, BlockPos spot) {
         ServerLevel l = p.server.getLevel(KEY);

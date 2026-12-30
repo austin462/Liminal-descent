@@ -13,6 +13,7 @@ public class BackroomsMod {
     public BackroomsMod(IEventBus modBus) {
         Home.rules();
         SelfNoclip.rules();
+        Options.rules();
         ModBlocks.BLOCKS.register(modBus);
         ModBlocks.BLOCK_ENTITIES.register(modBus);
         ModItems.ITEMS.register(modBus);
