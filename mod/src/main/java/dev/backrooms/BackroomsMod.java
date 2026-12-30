@@ -14,6 +14,7 @@ public class BackroomsMod {
         Home.rules();
         SelfNoclip.rules();
         Options.rules();
+        dev.backrooms.story.Photos.init();
         ModBlocks.BLOCKS.register(modBus);
         ModBlocks.BLOCK_ENTITIES.register(modBus);
         ModItems.ITEMS.register(modBus);

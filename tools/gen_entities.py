@@ -339,6 +339,7 @@ def write(w, existing_levels):
         for i, nm in enumerate((en, tw, T2S(tw))):
             langs[i][f"entity.backrooms.e_{n}"] = nm
             langs[i][f"item.backrooms.e_{n}_spawn_egg"] = (f"{nm} Spawn Egg", f"{nm}生怪蛋", f"{nm}刷怪蛋")[i]
+        w(f"data/backrooms/advancement/photo/e_{n}.json", {"criteria": {"done": {"trigger": "minecraft:impossible"}}})      # 用相機拍到（Photos.java）
         w(f"assets/backrooms/models/item/e_{n}_spawn_egg.json", {"parent": "minecraft:item/template_spawn_egg"})
     print("entities: filled", fill_empty(out), "levels")
     for d in out:

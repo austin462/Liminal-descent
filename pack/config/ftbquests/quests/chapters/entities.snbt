@@ -1,0 +1,2543 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "entities"
+	group: ""
+	icon: { id: "exposure:camera" }
+	id: "76509B61B7EF2A08"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7F387D1312F25A4D"
+			icon: { id: "exposure:camera" }
+			shape: "rsquare"
+			x: 0d
+			y: 0d
+			size: 1.5d
+			min_width: 260
+			tasks: [{ id: "106B3E3959134CEC", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:story/evidence_1", criterion: "" }]
+			rewards: [{ id: "5FF229ED780B30A4", type: "item", item: { count: 1, id: "exposure:black_and_white_film" }, count: 1 }]
+		}
+		{
+			id: "078A1F0ABC72ECF8"
+			icon: { id: "exposure:black_and_white_film" }
+			shape: "rsquare"
+			x: 3d
+			y: 0d
+			size: 1.5d
+			min_width: 260
+			dependencies: ["7F387D1312F25A4D"]
+			tasks: [{ id: "046BA3EC5B139963", type: "advancement", icon: { id: "exposure:black_and_white_film" }, advancement: "backrooms:story/evidence_5", criterion: "" }]
+			rewards: [{ id: "0AEECFF3091FA1E3", type: "item", item: { count: 1, id: "exposure:black_and_white_film" }, count: 3 }, { id: "180E07F144D85B31", type: "item", item: { count: 1, id: "backrooms:battery" }, count: 2 }]
+		}
+		{
+			id: "37253BEBBB7C4110"
+			icon: { id: "minecraft:spyglass" }
+			shape: "rsquare"
+			x: 6d
+			y: 0d
+			size: 1.5d
+			min_width: 260
+			dependencies: ["078A1F0ABC72ECF8"]
+			tasks: [{ id: "58DFF1678E999573", type: "advancement", icon: { id: "minecraft:spyglass" }, advancement: "backrooms:story/evidence_15", criterion: "" }]
+			rewards: [{ id: "1455BCA8BCC42152", type: "item", item: { count: 1, id: "minecraft:spyglass" }, count: 1 }, { id: "78350010AC21F3B8", type: "item", item: { count: 1, id: "minecraft:redstone_lamp" }, count: 1 }]
+		}
+		{
+			id: "4C973FF4ACF6CC54"
+			icon: { id: "exposure:color_film" }
+			shape: "rsquare"
+			x: 9d
+			y: 0d
+			size: 1.5d
+			min_width: 260
+			dependencies: ["37253BEBBB7C4110"]
+			tasks: [{ id: "3994400D90409C50", type: "advancement", icon: { id: "exposure:color_film" }, advancement: "backrooms:story/evidence_30", criterion: "" }]
+			rewards: [{ id: "47CF41D43B2176D5", type: "item", item: { count: 1, id: "exposure:color_film" }, count: 3 }, { id: "0EA342E97877BD97", type: "item", item: { count: 1, id: "backrooms:almond_water" }, count: 4 }]
+		}
+		{
+			id: "72597B2CCFBD4E46"
+			icon: { id: "exposure:album" }
+			shape: "rsquare"
+			x: 12d
+			y: 0d
+			size: 1.5d
+			min_width: 260
+			dependencies: ["4C973FF4ACF6CC54"]
+			tasks: [{ id: "71A88511FE519466", type: "advancement", icon: { id: "exposure:album" }, advancement: "backrooms:story/evidence_60", criterion: "" }]
+			rewards: [{ id: "5FB23E9EA00C4D15", type: "item", item: { count: 1, id: "exposure:album" }, count: 1 }, { id: "182AA29044AA2BC9", type: "item", item: { count: 1, id: "exposure:high_sensitivity_color_film" }, count: 3 }]
+		}
+		{
+			id: "3EBB1DEB9E2145B4"
+			icon: { id: "exposure:photograph" }
+			shape: "rsquare"
+			x: 15d
+			y: 0d
+			size: 1.5d
+			min_width: 260
+			dependencies: ["7F387D1312F25A4D"]
+			tasks: [{ id: "584118BA872CAA0E", type: "item", item: { count: 1, id: "exposure:photograph" } }]
+			rewards: [ ]
+		}
+		{
+			id: "1839BD881614A44B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_2.png" } }
+			shape: "none"
+			x: -1.25d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1657DECE559DA43C", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_2", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "71FB6640E1A1E9B4"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_3.png" } }
+			shape: "none"
+			x: 0.0d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "66BC166611950EC2", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_3", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2E4D82CFEDF499AA"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_4.png" } }
+			shape: "none"
+			x: 1.25d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "55F342EFFCBD0B0A", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_4", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7A61498D47232511"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_5.png" } }
+			shape: "none"
+			x: 2.5d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0C71E98765263BA5", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_5", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "752AFA2B56314AD0"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_6.png" } }
+			shape: "none"
+			x: 3.75d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4F04F09A5E4B5627", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_6", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "549397206F4C9831"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_7.png" } }
+			shape: "none"
+			x: 5.0d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "35F62154067F816D", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_7", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "026B558FA943C069"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_8.png" } }
+			shape: "none"
+			x: 6.25d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2776A90B380D3FAE", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_8", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "74EB4B84EF1BE7B6"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9.png" } }
+			shape: "none"
+			x: 7.5d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1C32266041615460", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1481A2DFF0A484BA"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_10.png" } }
+			shape: "none"
+			x: 8.75d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6989568E68E01F3E", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_10", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "219484FDB0CEC058"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_11.png" } }
+			shape: "none"
+			x: 10.0d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3C9B240906E761CF", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_11", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7E8A69E391D3D31C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_12.png" } }
+			shape: "none"
+			x: 11.25d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "67234CDE5061CB1E", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_12", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2FB9B2BBEB315B8C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_13.png" } }
+			shape: "none"
+			x: 12.5d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3DC8F1B2FA28FFA2", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_13", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6B8D71499F7C512C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_14.png" } }
+			shape: "none"
+			x: 13.75d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "074C4AC2B000BE34", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_14", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "22BA663806F9306C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_15.png" } }
+			shape: "none"
+			x: 15.0d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "40035BB3FB8492D5", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_15", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "65F509A20559C38B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_16.png" } }
+			shape: "none"
+			x: 16.25d
+			y: -10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "48F60B4E2128B5FD", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_16", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "74533092387B8F62"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_17.png" } }
+			shape: "none"
+			x: -1.25d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7F44BBAF7F0E54F8", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_17", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "549CAF538BBDC52C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_18.png" } }
+			shape: "none"
+			x: 0.0d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "03B4E90E959FE049", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_18", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1740E9A19462F9F9"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_20.png" } }
+			shape: "none"
+			x: 1.25d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "536D4C907F41DAE6", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_20", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "40A2D9B6A773203F"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_22.png" } }
+			shape: "none"
+			x: 2.5d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3975999C66F279CD", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_22", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7D038698D5C763FA"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_23.png" } }
+			shape: "none"
+			x: 3.75d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6EEB59295B214645", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_23", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2BEEF013EB8AC436"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_24.png" } }
+			shape: "none"
+			x: 5.0d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "73B4CF43C4E896FF", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_24", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7ADB7159DB601F33"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_25.png" } }
+			shape: "none"
+			x: 6.25d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "12D1198FEF94B8E2", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_25", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3C8ECEE779207000"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_26.png" } }
+			shape: "none"
+			x: 7.5d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "5E28313A323B4E0B", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_26", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1BFE61DB4BA3A174"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_27.png" } }
+			shape: "none"
+			x: 8.75d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "00A63A506622379F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_27", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "32507987613262DA"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_28.png" } }
+			shape: "none"
+			x: 10.0d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "30A8DDC808FD8B53", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_28", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4D9E0036621FF7A0"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_29.png" } }
+			shape: "none"
+			x: 11.25d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "066D9D239F05D698", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_29", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "415CF133892E0C12"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_30.png" } }
+			shape: "none"
+			x: 12.5d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "43713348CEE2C8A4", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_30", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0FBD5EF9B53C0D91"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_31.png" } }
+			shape: "none"
+			x: 13.75d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "262527F8F2E90874", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_31", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "20CF9F752290B6A4"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_32.png" } }
+			shape: "none"
+			x: 15.0d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0BEDCFFBA36D8A4C", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_32", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3E9475443A378327"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_33.png" } }
+			shape: "none"
+			x: 16.25d
+			y: -8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3300A6F1F0DF1DCB", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_33", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "330FAD66E9B95FA5"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_34.png" } }
+			shape: "none"
+			x: -1.25d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "087D1182BAF15A51", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_34", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7D7F0AA302EC8340"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_35.png" } }
+			shape: "none"
+			x: 0.0d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0DBA9DFB07850726", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_35", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6A50D64161D7870E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_36.png" } }
+			shape: "none"
+			x: 1.25d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "41E0452FF2D9F317", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_36", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "07FA51DEAD0F8AC1"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_37.png" } }
+			shape: "none"
+			x: 2.5d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4A9442F22BD9531F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_37", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "20F525ECC2831335"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_38.png" } }
+			shape: "none"
+			x: 3.75d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "51855A8900CD1BFC", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_38", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "11234E5F7844774E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_39.png" } }
+			shape: "none"
+			x: 5.0d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4096CDCB8FCF8BC4", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_39", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6503E65916D5F23C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_40.png" } }
+			shape: "none"
+			x: 6.25d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "611EA9A15D1A415F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_40", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1561194400010E53"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_41.png" } }
+			shape: "none"
+			x: 7.5d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "15C6AB225C91D8C3", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_41", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4B990CE1309B6978"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_42.png" } }
+			shape: "none"
+			x: 8.75d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "09CE749B0DC9E982", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_42", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7F817B9D8514E09A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_43.png" } }
+			shape: "none"
+			x: 10.0d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "30C63CA0190289E3", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_43", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7CC6160D5AF9D497"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_44.png" } }
+			shape: "none"
+			x: 11.25d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2D9EC5D6629CCFA9", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_44", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "067F7BC7D624F423"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_45.png" } }
+			shape: "none"
+			x: 12.5d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "39767D0CC90406E6", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_45", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5E2FE99BDC13D336"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_46.png" } }
+			shape: "none"
+			x: 13.75d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3D064AE1507E6A28", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_46", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "68864CF69C858DF8"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_47.png" } }
+			shape: "none"
+			x: 15.0d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7B672D1842E11C0F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_47", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2A011DD0AF613309"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_48.png" } }
+			shape: "none"
+			x: 16.25d
+			y: -7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "27D56C7D271C2BEB", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_48", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2BF6C2EBA0AA4C05"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_49.png" } }
+			shape: "none"
+			x: -1.25d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0CD113C9DC55050B", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_49", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "59A0FD2B05EDFD0D"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_50.png" } }
+			shape: "none"
+			x: 0.0d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "5EF130784F96EA9C", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_50", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6E63568DABA543F0"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_51.png" } }
+			shape: "none"
+			x: 1.25d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1324C14677F2ED90", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_51", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0256C1B423E0C0A5"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_53.png" } }
+			shape: "none"
+			x: 2.5d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "62F9BC60E6A9337F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_53", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4FFF6BAAF7EEB911"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_54.png" } }
+			shape: "none"
+			x: 3.75d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1443D50568FC1015", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_54", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "126A8124EC20EE8F"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_56.png" } }
+			shape: "none"
+			x: 5.0d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "5B5DFF57A91A8439", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_56", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1A63AE8ACAA61C34"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_57.png" } }
+			shape: "none"
+			x: 6.25d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "18BFF9356D95BB07", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_57", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "59B4E1BBF4ADDB03"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_58.png" } }
+			shape: "none"
+			x: 7.5d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7B96FEEF004FBA94", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_58", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "59128ABCB8FF928B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_59.png" } }
+			shape: "none"
+			x: 8.75d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "78E4CFFFFFC09A9D", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_59", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "45C5CEDE31838F44"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_60.png" } }
+			shape: "none"
+			x: 10.0d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4A677CD158B4E281", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_60", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "28544374B7DF433B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_61.png" } }
+			shape: "none"
+			x: 11.25d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3C9EC625750BA453", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_61", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1C89577270DBC257"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_62.png" } }
+			shape: "none"
+			x: 12.5d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "38E4A87C6432C3FA", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_62", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "306ACE4B19A5A21E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_63.png" } }
+			shape: "none"
+			x: 13.75d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "270F0BCCC8B767E6", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_63", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7205A0571B40D98E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_66.png" } }
+			shape: "none"
+			x: 15.0d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3B68FC5D720B426F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_66", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3F9344DBB2B43A46"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_67.png" } }
+			shape: "none"
+			x: 16.25d
+			y: -6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "07E71E0E955F4187", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_67", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "718D662122EB4C50"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_68.png" } }
+			shape: "none"
+			x: -1.25d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6131F95EBDC5BD7A", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_68", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5217A2F72911D24A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_70.png" } }
+			shape: "none"
+			x: 0.0d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3400F9B51E725DE8", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_70", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5881620F1D27A5B8"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_73.png" } }
+			shape: "none"
+			x: 1.25d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1B8FBDA64F4A3C2E", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_73", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "79FF32DD5723DCBE"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_75.png" } }
+			shape: "none"
+			x: 2.5d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "664CFC74249498DA", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_75", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "40B3EEEF6D29F290"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_76.png" } }
+			shape: "none"
+			x: 3.75d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6AB64605C9003C8E", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_76", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7B6F627194877A8A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_77.png" } }
+			shape: "none"
+			x: 5.0d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "06ADF26F6267ED53", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_77", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4F9A543BE80FA758"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_78.png" } }
+			shape: "none"
+			x: 6.25d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "701FAF0912FC8C68", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_78", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "133B000BEB8F1A0D"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_79.png" } }
+			shape: "none"
+			x: 7.5d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "749CFB85BCCCAD54", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_79", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7ACECB8C72FE20D0"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_81.png" } }
+			shape: "none"
+			x: 8.75d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2FF045D03722E84F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_81", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1D178F4398BA3C8A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_83.png" } }
+			shape: "none"
+			x: 10.0d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1322AA6832661FFE", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_83", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6443BBC93D3B9339"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_84.png" } }
+			shape: "none"
+			x: 11.25d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "24954E49831C1C70", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_84", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3873BCB687A51915"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_87.png" } }
+			shape: "none"
+			x: 12.5d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "43C8A54401024ACB", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_87", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5137B05E618052BC"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_88.png" } }
+			shape: "none"
+			x: 13.75d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4F2D27FA2510F00B", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_88", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "737305BF1DD48C42"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_89.png" } }
+			shape: "none"
+			x: 15.0d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "13280A9C870E632A", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_89", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4B549D7EC8282AB8"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_90.png" } }
+			shape: "none"
+			x: 16.25d
+			y: -5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7796E44E1152D61E", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_90", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3573CD11359E9F8D"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_92.png" } }
+			shape: "none"
+			x: -1.25d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "127DF89B89ABDFB5", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_92", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "01419FBC29DD373F"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_93.png" } }
+			shape: "none"
+			x: 0.0d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "46175DCE5BAB7242", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_93", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7D464F4D48776455"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_95.png" } }
+			shape: "none"
+			x: 1.25d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "152A8566D11B6661", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_95", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6CE87DD3B3117CF3"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_96.png" } }
+			shape: "none"
+			x: 2.5d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "13EC2373B91DF6DC", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_96", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "68A97C7A543599CF"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_97.png" } }
+			shape: "none"
+			x: 3.75d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "23284BE0685FB38B", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_97", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "746C9A2FB324D499"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_99.png" } }
+			shape: "none"
+			x: 5.0d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4FFDF0E8F4995ECA", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_99", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2F2388EF741FA79B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_100.png" } }
+			shape: "none"
+			x: 6.25d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6C22DF358E2300BD", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_100", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1658D1B68E6EE529"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_101.png" } }
+			shape: "none"
+			x: 7.5d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7EA6C34D18509291", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_101", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5E0E9537C9D1F5A6"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_102.png" } }
+			shape: "none"
+			x: 8.75d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6D82894188C697C5", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_102", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "756E6E44C07C7680"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_104.png" } }
+			shape: "none"
+			x: 10.0d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6FBC16F694DFF67F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_104", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "40057AE2164643FC"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_109.png" } }
+			shape: "none"
+			x: 11.25d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1835FC1C9D6A2476", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_109", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0666438BC7CEA246"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_110.png" } }
+			shape: "none"
+			x: 12.5d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "32893A84B1E822EC", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_110", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "43336F4AADD067D8"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_111.png" } }
+			shape: "none"
+			x: 13.75d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2232FBA2D55FD801", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_111", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "26EAAAA8D3D8A340"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_112.png" } }
+			shape: "none"
+			x: 15.0d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7236D2D40AF20883", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_112", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2330C3E41A0E4E02"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_113.png" } }
+			shape: "none"
+			x: 16.25d
+			y: -3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7A4ACDEE3028569C", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_113", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5250D86C77DDA973"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_114.png" } }
+			shape: "none"
+			x: -1.25d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "5047D83D59E759F1", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_114", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "44DE9BBF359C1CCE"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_116.png" } }
+			shape: "none"
+			x: 0.0d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2B758377FE2B9499", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_116", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2925D115EC15A0EA"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_120.png" } }
+			shape: "none"
+			x: 1.25d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "17D4CE754C6664D3", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_120", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3A3C369BC8BB9573"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_121.png" } }
+			shape: "none"
+			x: 2.5d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "5181935444CDCE74", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_121", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "33D71A5984B72939"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_124.png" } }
+			shape: "none"
+			x: 3.75d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2E388D65690787A0", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_124", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7135A6ACA368E896"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_126.png" } }
+			shape: "none"
+			x: 5.0d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "679B553C9EB70143", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_126", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0112F7BE0114922D"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_131.png" } }
+			shape: "none"
+			x: 6.25d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2D441AEE48057638", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_131", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6DB7A207E828F61C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_132.png" } }
+			shape: "none"
+			x: 7.5d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0E55E79E11F28527", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_132", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "55D4B616D4CE61CC"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_133.png" } }
+			shape: "none"
+			x: 8.75d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3E53C8B43D63C031", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_133", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "570BB0D79D00DA5A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_134.png" } }
+			shape: "none"
+			x: 10.0d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2A44022C62EF4783", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_134", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "41E7F5E10B231888"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_135.png" } }
+			shape: "none"
+			x: 11.25d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "59BC3CDABB7FD1A4", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_135", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "46E0673758E9D44A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_137.png" } }
+			shape: "none"
+			x: 12.5d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "418276849224B11F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_137", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "421F34396AFAA38D"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_140.png" } }
+			shape: "none"
+			x: 13.75d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1FFF2AD9633D6610", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_140", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6717BEEA94771F0E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_141.png" } }
+			shape: "none"
+			x: 15.0d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6E0890DF356F6230", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_141", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5EB07C87BA44D19F"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_143.png" } }
+			shape: "none"
+			x: 16.25d
+			y: -2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4E9CC94B9AA88529", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_143", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "172F19517D5484EB"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_144.png" } }
+			shape: "none"
+			x: -1.25d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4E35B4F90852C029", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_144", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "568277E08613BEC5"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_150.png" } }
+			shape: "none"
+			x: 0.0d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4F1E6C7B3DE28C55", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_150", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "72B0743F4C55AD75"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_152.png" } }
+			shape: "none"
+			x: 1.25d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "00870A9985BE3073", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_152", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1013950D7E14E3C3"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_155.png" } }
+			shape: "none"
+			x: 2.5d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "384B96A7D4E0EB88", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_155", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3DA12CDED6AFFE73"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_157.png" } }
+			shape: "none"
+			x: 3.75d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0F23D4359637AD5E", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_157", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4320CAD60CC80768"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_160.png" } }
+			shape: "none"
+			x: 5.0d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "70FA11AAE41709EB", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_160", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "04A68B1CA849B866"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_164.png" } }
+			shape: "none"
+			x: 6.25d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "79C19006FC768AFE", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_164", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "61EA9613B508B900"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_166.png" } }
+			shape: "none"
+			x: 7.5d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "54DB6A6B135D2687", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_166", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6B62DCC2356E6B92"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_167.png" } }
+			shape: "none"
+			x: 8.75d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "50203878E5CCDD5F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_167", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "791545F7ECA1D0EE"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_169.png" } }
+			shape: "none"
+			x: 10.0d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "718913F27C8F13AA", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_169", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "22A6F20A3E737F41"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_173.png" } }
+			shape: "none"
+			x: 11.25d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2261179A15E49B87", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_173", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6F883C7FC2C21410"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_175.png" } }
+			shape: "none"
+			x: 12.5d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "45AF99E9CE8C9497", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_175", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "74E24CAEE6578A1A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_180.png" } }
+			shape: "none"
+			x: 13.75d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "22957F84F96518BA", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_180", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "55B50D5A8DBFD4E1"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_182.png" } }
+			shape: "none"
+			x: 15.0d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2A3BCDB98CDA69DD", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_182", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0CF5E75D64D36654"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_185.png" } }
+			shape: "none"
+			x: 16.25d
+			y: 2.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "30221AA677FD61A4", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_185", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4C7FFBD197B8B03C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_186.png" } }
+			shape: "none"
+			x: -1.25d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "29C32430B96A2DF9", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_186", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "339959904305CBD9"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_187.png" } }
+			shape: "none"
+			x: 0.0d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0B91664F594AFCD7", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_187", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6BF5D072554EE2D3"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_190.png" } }
+			shape: "none"
+			x: 1.25d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2A1386081BA64E72", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_190", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "431D9EF18E5B1347"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_192.png" } }
+			shape: "none"
+			x: 2.5d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4544DFD66A59F5E8", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_192", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "54E18F369638A87C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_196.png" } }
+			shape: "none"
+			x: 3.75d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0AB4B394C54F0DB5", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_196", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "675A53AD0F111E02"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_197.png" } }
+			shape: "none"
+			x: 5.0d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6D5513D7FFC9D582", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_197", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0255F3CBEA7F7FFB"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_198.png" } }
+			shape: "none"
+			x: 6.25d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "715C494E3FE3F53D", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_198", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "17AAD5C9B384A3F5"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_199.png" } }
+			shape: "none"
+			x: 7.5d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "64199660C6CD1851", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_199", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "35A29F258C236C42"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_200.png" } }
+			shape: "none"
+			x: 8.75d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4F1DF1A6CEB0D676", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_200", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "31E8BD508D1CE9BC"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_201.png" } }
+			shape: "none"
+			x: 10.0d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4791AE0CF7A24829", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_201", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "449F63E9074D98A1"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_202.png" } }
+			shape: "none"
+			x: 11.25d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7F4B9FD28CEB7F78", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_202", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3ABCC882B67516BC"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_204.png" } }
+			shape: "none"
+			x: 12.5d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3F2AD21F6F1C7FEC", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_204", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "71FD5584634E1935"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_207.png" } }
+			shape: "none"
+			x: 13.75d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "12766F748C860703", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_207", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "6B58125D2FC9C0F5"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_210.png" } }
+			shape: "none"
+			x: 15.0d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4FC3B962EDCFBD42", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_210", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1B531591CA8D4C9B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_215.png" } }
+			shape: "none"
+			x: 16.25d
+			y: 3.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1E5F064B838AB52E", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_215", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "05BAB7563C85443B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_216.png" } }
+			shape: "none"
+			x: -1.25d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "64DBF8339EB3C1B4", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_216", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "31507A458AC51965"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_220.png" } }
+			shape: "none"
+			x: 0.0d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0F6B88959E2B2A36", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_220", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "23C981D473C695B4"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_222.png" } }
+			shape: "none"
+			x: 1.25d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "65DDA12730B0315C", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_222", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "24068D42AF8C14B0"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_226.png" } }
+			shape: "none"
+			x: 2.5d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "056AB29B247BD58B", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_226", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7C1B95A9D2241AE6"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_227.png" } }
+			shape: "none"
+			x: 3.75d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6E4A7A4B0AEA3329", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_227", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "70DFFD26F8FB67B1"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_230.png" } }
+			shape: "none"
+			x: 5.0d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "5B50E154D4A5B5B5", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_230", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7A8D7CA911CF12B6"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_231.png" } }
+			shape: "none"
+			x: 6.25d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2651F61DF8370137", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_231", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "18B94EA0DF20BDC5"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_232.png" } }
+			shape: "none"
+			x: 7.5d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6439613E93FE6130", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_232", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "728BCA8E5A9A008E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_234.png" } }
+			shape: "none"
+			x: 8.75d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3670F585294FB58D", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_234", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3BEFEFAA880A81B4"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_250.png" } }
+			shape: "none"
+			x: 10.0d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4DF3751DC5454C8E", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_250", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4C48BF9285E33D59"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_283.png" } }
+			shape: "none"
+			x: 11.25d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "345F87CBE5F2FD10", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_283", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "58FCB698630FFD19"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_299.png" } }
+			shape: "none"
+			x: 12.5d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6961AD175E27C488", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_299", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "65D883ECA5A162BA"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_315.png" } }
+			shape: "none"
+			x: 13.75d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3378F802BE9F1239", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_315", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0661BC2582BE80C1"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_326.png" } }
+			shape: "none"
+			x: 15.0d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6158F69DFEA3FF49", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_326", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7B4DCFF55DFA1F01"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_332.png" } }
+			shape: "none"
+			x: 16.25d
+			y: 5.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7953B7E437C491F6", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_332", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1ECEDB744CC24D03"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_346.png" } }
+			shape: "none"
+			x: -1.25d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "462EA38F00F52A3A", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_346", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2212B51BBB16B971"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_365.png" } }
+			shape: "none"
+			x: 0.0d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "28C666D46A3CA56B", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_365", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5D5B7F7514C8190E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_380.png" } }
+			shape: "none"
+			x: 1.25d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0CC5EB767A2E7F78", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_380", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "084A5A1111DC9513"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_398.png" } }
+			shape: "none"
+			x: 2.5d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0D7B005395DAE9B9", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_398", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2890A6EFC85B39C0"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_440.png" } }
+			shape: "none"
+			x: 3.75d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "482FC361B711854F", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_440", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "044184F864D13CEB"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_456.png" } }
+			shape: "none"
+			x: 5.0d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "219D598C77F87F66", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_456", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5A814C9CF1727764"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_467.png" } }
+			shape: "none"
+			x: 6.25d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "364E1EC96A4289A3", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_467", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "21618E0EDD042E12"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_471.png" } }
+			shape: "none"
+			x: 7.5d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "210B6AFB97D58D94", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_471", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4B529FB9E6F681A2"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_503.png" } }
+			shape: "none"
+			x: 8.75d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "28F7D10CA8C3C4F8", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_503", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4FEE23FEF55B12FB"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_555.png" } }
+			shape: "none"
+			x: 10.0d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6DA68EF533A33088", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_555", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0E3E28CDA5AD7520"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_600.png" } }
+			shape: "none"
+			x: 11.25d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "280A3AEB7714EEF5", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_600", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7967C13456D8680F"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_700.png" } }
+			shape: "none"
+			x: 12.5d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6459C18DE39481AE", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_700", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5C2CF1CB5B4A0B07"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_740.png" } }
+			shape: "none"
+			x: 13.75d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1929B32F09966EB1", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_740", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "724D3DA4833D8514"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_776.png" } }
+			shape: "none"
+			x: 15.0d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "60C73D41D0DA8C89", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_776", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7B6E6041F4C01333"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_777.png" } }
+			shape: "none"
+			x: 16.25d
+			y: 6.25d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7BEBC6917F7871AF", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_777", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "72644E31BBF8C014"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_800.png" } }
+			shape: "none"
+			x: -1.25d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "469B655708014C41", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_800", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "05BA39D2BD8A516B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_888.png" } }
+			shape: "none"
+			x: 0.0d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "784465184CAC6540", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_888", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "7EE2D08288F9AD0E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_900.png" } }
+			shape: "none"
+			x: 1.25d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "68C3E683D2F8F56A", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_900", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "50CC8329147416A4"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_987.png" } }
+			shape: "none"
+			x: 2.5d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3DB5CCB5926818DC", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_987", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "144337BC1496BA8F"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9007.png" } }
+			shape: "none"
+			x: 3.75d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "245C350D6A172D81", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9007", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "528F7ECC4CED43DE"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9024.png" } }
+			shape: "none"
+			x: 5.0d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "224CD6B8FD963914", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9024", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "322360295BA7C2ED"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9030.png" } }
+			shape: "none"
+			x: 6.25d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2B1169D073DA5F8B", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9030", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "197FC83370027C4A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9031.png" } }
+			shape: "none"
+			x: 7.5d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "32D511B2E740AFA0", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9031", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "476B14A19F55E132"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9032.png" } }
+			shape: "none"
+			x: 8.75d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2A8AE54F20C2311C", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9032", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "579D6B4B880312C3"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9040.png" } }
+			shape: "none"
+			x: 10.0d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "7EE700F9AA5655FF", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9040", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "225457C60B3EE6F5"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9041.png" } }
+			shape: "none"
+			x: 11.25d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "45B9EE7765AB0ECD", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9041", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "35B0F3A4AEF7D0D9"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9046.png" } }
+			shape: "none"
+			x: 12.5d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "36FA9A088A8AAEAB", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9046", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "379108B038CD68F4"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9047.png" } }
+			shape: "none"
+			x: 13.75d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6FA37430BDDA5245", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9047", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0002D53901955C7F"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9057.png" } }
+			shape: "none"
+			x: 15.0d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "5E4829893AF82AAF", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9057", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3593973ED6D8378E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9061.png" } }
+			shape: "none"
+			x: 16.25d
+			y: 7.5d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "6352466299C022E8", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9061", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2502BE327084D108"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9064.png" } }
+			shape: "none"
+			x: -1.25d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0BE3481732645231", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9064", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "364DA92B5857BE39"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9065.png" } }
+			shape: "none"
+			x: 0.0d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "46931575A46F8699", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9065", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4CF27CFD2750BC91"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9077.png" } }
+			shape: "none"
+			x: 1.25d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "28CB20DB2D6899E4", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9077", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "73301A9A139E4E50"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9080.png" } }
+			shape: "none"
+			x: 2.5d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "22B7ADD78F378B62", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9080", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2C0311652E8FEA97"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9085.png" } }
+			shape: "none"
+			x: 3.75d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "09C05C292673CEB3", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9085", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "333BE93959FEC2B7"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9097.png" } }
+			shape: "none"
+			x: 5.0d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "4F664323930C8E69", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9097", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "02738DBAB8C5F5DE"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9098.png" } }
+			shape: "none"
+			x: 6.25d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "076698B8532AE8B7", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9098", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5896211E2CA7FAF8"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9099.png" } }
+			shape: "none"
+			x: 7.5d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3AD73ED629084EE9", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9099", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "78491C963DE76BF8"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9107.png" } }
+			shape: "none"
+			x: 8.75d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "32AAFD1F48EB3073", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9107", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4832EF870CA32512"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9121.png" } }
+			shape: "none"
+			x: 10.0d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "55D6CAA871D58D08", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9121", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1CADF0DB8FC0A61F"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9122.png" } }
+			shape: "none"
+			x: 11.25d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2F353A12C9338AC2", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9122", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "75B16FA419A59F77"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9132.png" } }
+			shape: "none"
+			x: 12.5d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "5610499E4991D032", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9132", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4860CE0AFAB4224A"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9144.png" } }
+			shape: "none"
+			x: 13.75d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1566E6D6639931AE", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9144", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "1AB18DB363C3075C"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9145.png" } }
+			shape: "none"
+			x: 15.0d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "2554F3A11281D8E4", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9145", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0E47D836AC4411E4"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9157.png" } }
+			shape: "none"
+			x: 16.25d
+			y: 8.75d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "28BC3B91A578E171", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9157", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "0049E8DE5C2CE31B"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9158.png" } }
+			shape: "none"
+			x: -1.25d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1F933604C7C36995", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9158", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "3ABBB1F753B47039"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9161.png" } }
+			shape: "none"
+			x: 0.0d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "273D83EA1DA7DBA2", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9161", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "4A7AFB9E8FAA7097"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9187.png" } }
+			shape: "none"
+			x: 1.25d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "589B6E36854A2560", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9187", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "56E67B8A6F1F6B32"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9202.png" } }
+			shape: "none"
+			x: 2.5d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "1078FEB0ECB64E0A", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9202", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "5885C5316136FD51"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9215.png" } }
+			shape: "none"
+			x: 3.75d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "3A6C27AE27CEC4A6", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9215", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "2F8E42A80BCD0F93"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9234.png" } }
+			shape: "none"
+			x: 5.0d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "06FB6BCEE84BD07D", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9234", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "67C6583526494C19"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9247.png" } }
+			shape: "none"
+			x: 6.25d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "44FFF962CF9ED8C2", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9247", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "140EDF1305953D34"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9253.png" } }
+			shape: "none"
+			x: 7.5d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "0B2A45EE4F2F42A4", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9253", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "247807B4FCD6156E"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9280.png" } }
+			shape: "none"
+			x: 8.75d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "69D0C7928C554A0D", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9280", criterion: "" }]
+			rewards: [ ]
+		}
+		{
+			id: "553F4E56AFB26946"
+			icon: { id: "ftbquests:custom_icon", components: { "ftbquests:icon": "backrooms:textures/gui/photo/e_9298.png" } }
+			shape: "none"
+			x: 10.0d
+			y: 10.0d
+			icon_scale: 1.5d
+			invisible: true
+			disable_toast: true
+			tasks: [{ id: "74492A1A102D2C33", type: "advancement", icon: { id: "exposure:camera" }, advancement: "backrooms:photo/e_9298", criterion: "" }]
+			rewards: [ ]
+		}
+	]
+}

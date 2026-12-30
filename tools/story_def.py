@@ -27,14 +27,18 @@ Don't just use the things you pick up. Study them. A table, a sheet of paper and
 
 我不記得自己寫過這麼多張。
 
-今天起我隨身帶著一盞很亮的燈。不是為了看東西，是因為牠們討厭突然被看見。""",
+今天起我隨身帶著相機。我記得的走廊和照片上的不一樣，錯的都是我。
+
+還有一盞很亮的燈。不是為了看東西，是因為牠們討厭突然被看見。""",
 """Day 23.
 
 The little box I built locks on to a direction. It was meant to find exits. Mostly it finds paper.
 
 I don't remember writing this many pages.
 
-From today I carry a very bright lamp. Not to see with. They hate being seen all of a sudden."""),
+From today I carry a camera. The halls I remember and the halls in the photographs differ, and it is always me who is wrong.
+
+And a very bright lamp. Not to see with. They hate being seen all of a sudden."""),
 3: ("""第 41 天。
 
 它知道我知道了。
@@ -145,7 +149,15 @@ MSG = {
     "story.desk.studied": ("Studied: %s", "研究過：%s 種"),
     "story.desk.how": ("Use the desk with an item in hand to study it. It is not used up.", "拿著後室的東西對桌子按右鍵就能研究，東西不會消失。"),
     "story.desk.locked": ("Find page %s first.", "要先找到第 %s 張紙。"),
-    "story.desk.need": ("Different things studied: %s/%s", "研究過的種類：%s/%s"),
+    "story.desk.need": ("Studied: %s/%s", "研究過的種類：%s/%s"),
+    "story.desk.studied.photos": ("Studied: %s · Evidence: %s", "研究過：%s 種・證據：%s 份"),
+    "story.desk.photos": ("Evidence: %s/%s", "證據：%s/%s"),
+    "story.goal.camera": ("Craft a camera, load film (pick it up in your inventory and right-click the camera) and take a photo. The first one of any level counts as evidence.", "做一台相機，裝上底片（在背包裡拿起底片，對相機按右鍵），拍一張。不管在哪一層，第一張都算證據。"),
+    "story.goal.photo": ("Photograph a new level or a new entity. Evidence: %s/%s. Then build the %s.", "再拍沒拍過的層級或實體。證據：%s/%s。之後就能做「%s」。"),
+    "story.photo.new": ("New evidence: %s (%s in total)", "新的證據：%s（一共 %s 份）"),
+    "story.photo.disguise": ("There is something wrong with the person in the photo. That is no person. It is: %s", "照片裡的那個人不對勁。那不是人，是%s。"),
+    "story.photo.shape": ("That is not an item. In the photo it is looking at you: %s", "那不是掉在地上的東西。照片裡，它在看你：%s。"),
+    "story.photo.blanche": ("The viewfinder shows only white. This place would rather be remembered than photographed.", "觀景窗裡只有一片白。這裡只想被記得，不想被拍下來。"),
     "story.desk.build": ("Build", "製作"),
     "story.made.locator": ("The needle turns twice, then stops. It is not pointing north.", "指針轉了兩圈，停住。它指的不是北方。"),
     "story.made.flash_unit": ("You test it once. Something in the next room stops moving.", "你試閃了一下。隔壁有什麼東西停住了。"),
@@ -206,7 +218,8 @@ MSG = {
 }
 
 # 進度（FTB 任務用，不跳通知）
-ADV = ["page_1", "page_2", "page_3", "page_4", "page_5", "desk", "locator", "flash_unit", "reality_anchor", "door_frame", "gaze", "will", "end"]
+PHOTO_MARKS = [1, 5, 15, 30, 60]      # Photos.java 的 MARKS
+ADV = [*(f"evidence_{m}" for m in PHOTO_MARKS), "page_1", "page_2", "page_3", "page_4", "page_5", "desk", "locator", "flash_unit", "reality_anchor", "door_frame", "gaze", "will", "end"]
 
 # 任務：(key, x, y, 大小, 圖示, 進度, 前置, 經驗, 繁中(標題, 副標, 內文), 英文(…))
 # 上排是技術，下排是意志，交錯卡住，最後併成一條。
@@ -221,12 +234,15 @@ QUESTS = [
     ("locator", 4, A, 1.5, "backrooms:locator", "locator", ["desk"], 40,
      ("它指的不是北方", "做出出口定位器。", ["研究 &e3&r 種東西。手電筒、電池、杏仁水都算。", "做好之後，它會指出最近的出口。以後每一層都用得到。"]),
      ("Not Pointing North", "Build the Exit Locator.", ["Study &e3&r different things. Your flashlight, a battery and almond water all count.", "It points to the nearest exit, and it will be useful on every level from now on."])),
+    ("camera", 6, A, 1.5, "exposure:camera", "evidence_1", ["locator"], 40,
+     ("照片不會配合它", "用相機拍下第一張照片。", ["相機：&e三個鐵錠、一個玻璃瓶、一顆電池、一個按鈕&r。", "底片：&e鐵粒、紙、骨粉、煤炭&r各一個。&e在背包裡拿起底片，對著相機按右鍵&r就會裝上去。", "", "拿著相機按右鍵舉起來，再按一次就是快門。", "&a每一層、每一種實體，第一次拍到都算一份證據&r，不用沖洗。後面的裝置要有證據才做得出來。", "", "拍到的實體會出現在「實體檔案」那一頁，連同應付牠的方法。"]),
+     ("Photographs Do Not Play Along", "Take your first photograph.", ["Camera: &ethree iron ingots, a glass bottle, a battery and a button&r.", "Film: &ean iron nugget, paper, bone meal and coal&r. &eIn your inventory, pick up the film and right-click the camera&r to load it.", "", "Right-click to raise the camera, and again to press the shutter.", "&aThe first photo of every level and of every kind of entity counts as one piece of evidence&r; no developing needed. The later devices need evidence.", "", "Entities you catch appear on the Entity Files page, with advice on how to deal with them."])),
     ("p2", 6, B, 1.5, "backrooms:torn_page", "page_2", ["locator"], 40,
      ("藏起來的紙", "用定位器找到第二張。", ["走過 &e4&r 層之後，定位器會喀喀作響。使用它，跟著箭頭走。"]),
      ("Hidden Paper", "Find page two with the locator.", ["Once you have seen &e4&r levels the locator starts clicking. Use it and follow the arrow."])),
-    ("flash", 8, A, 1.5, "backrooms:flash_unit", "flash_unit", ["p2"], 60,
-     ("牠們討厭被看見", "做出閃光器。", ["研究 &e5&r 種東西。", "它不會傷害任何東西，只會讓牠們停住五秒。五秒夠你走掉了。"]),
-     ("They Hate Being Seen", "Build the Flash Unit.", ["Study &e5&r different things.", "It harms nothing. It only stops them for five seconds, which is enough to walk away."])),
+    ("flash", 8, A, 1.5, "backrooms:flash_unit", "flash_unit", ["p2", "camera"], 60,
+     ("牠們討厭被看見", "做出閃光器。", ["研究 &e5&r 種東西，拍到 &e2&r 份證據。", "它不會傷害任何東西，只會讓牠們停住五秒。五秒夠你走掉了。"]),
+     ("They Hate Being Seen", "Build the Flash Unit.", ["Study &e5&r different things and take &e2&r pieces of evidence.", "It harms nothing. It only stops them for five seconds, which is enough to walk away."])),
     ("p3", 10, B, 1.5, "backrooms:torn_page", "page_3", ["flash"], 60,
      ("它知道我知道了", "找到第三張。", ["走過 &e6&r 層。", "&c讀完這一張，它就會開始注意你。&r"]),
      ("It Knows That I Know", "Find page three.", ["See &e6&r levels.", "&cOnce you have read this one, it will start to notice you.&r"])),
@@ -237,14 +253,14 @@ QUESTS = [
      ("像布被拎起來", "找到第四張。", ["走過 &e8&r 層。"]),
      ("Like Cloth Being Lifted", "Find page four.", ["See &e8&r levels."])),
     ("anchor", 16, A, 1.5, "backrooms:reality_anchor", "reality_anchor", ["p4"], 100,
-     ("釘住一小塊地方", "做出現實錨。", ["研究 &e7&r 種東西。", "開著的五分鐘裡，理智不會下降，它也看不見你。"]),
-     ("Pin Down One Small Piece", "Build the Reality Anchor.", ["Study &e7&r different things.", "For five minutes your sanity does not drain and it cannot see you."])),
+     ("釘住一小塊地方", "做出現實錨。", ["研究 &e7&r 種東西，拍到 &e5&r 份證據。", "開著的五分鐘裡，理智不會下降，它也看不見你。"]),
+     ("Pin Down One Small Piece", "Build the Reality Anchor.", ["Study &e7&r different things and take &e5&r pieces of evidence.", "For five minutes your sanity does not drain and it cannot see you."])),
     ("p5", 18, B, 1.5, "backrooms:torn_page", "page_5", ["anchor"], 100,
      ("有點眼熟的字跡", "找到第五張。", ["走過 &e10&r 層。"]),
      ("Familiar Handwriting", "Find page five.", ["See &e10&r levels."])),
     ("frame", 20, A, 1.5, "backrooms:door_frame", "door_frame", ["p5"], 120,
-     ("一個空的框", "做出折疊門框。", ["研究 &e9&r 種東西。這是最後一件。"]),
-     ("An Empty Frame", "Build the Folding Door Frame.", ["Study &e9&r different things. This is the last device."])),
+     ("一個空的框", "做出折疊門框。", ["研究 &e9&r 種東西，拍到 &e8&r 份證據。這是最後一件。"]),
+     ("An Empty Frame", "Build the Folding Door Frame.", ["Study &e9&r different things and take &e8&r pieces of evidence. This is the last device."])),
     ("will", 22, MID, 2.5, "backrooms:red_wallpaper", "will", ["frame", "p5"], 200,
      ("後室意志", "讓它閉上眼睛。", ["準備好：食物、滿電的&e閃光器&r和&e現實錨&r、&e出口定位器&r。", "", "- 站在根旁邊三秒，拔掉四條根。", "- 眼睛張開時停下來，或躲到柱子後面。", "- 地板變紅就離開。", "", "&a倒下不會死，也不會掉東西。&r隨時可以再來。"]),
      ("The Will of the Backrooms", "Make it close its eye.", ["Bring food, a charged &eFlash Unit&r and &eReality Anchor&r, and the &eExit Locator&r.", "", "- Stand beside a root for three seconds to pull it out. There are four.", "- When the eye opens, stand still or hide behind a pillar.", "- When the floor turns red, leave it.", "", "&aFalling does not kill you or cost you items.&r Try as often as you like."])),
@@ -254,8 +270,29 @@ QUESTS = [
 ]
 
 
+def camera(w, NS):
+    """Exposure 的配方改成後室找得到的材料（原本要火藥、乾海帶、青金石、釀造台藥水）。模組的載入順序在 neoforge.mods.toml。"""
+    I = lambda i: {"tag": i[1:]} if i[0] == "#" else {"item": i}
+    def rec(name, *items):
+        w(f"data/exposure/recipe/{name}.json", {"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [I(i) for i in items], "result": {"id": f"exposure:{name}", "count": 1}})
+    w("data/exposure/recipe/camera.json", {"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": [" B ", "IGI", " IE"],
+      "key": {"B": I("#minecraft:buttons"), "I": I("#c:ingots/iron"), "G": I("minecraft:glass_bottle"), "E": I(f"{NS}:battery")}, "result": {"id": "exposure:camera", "count": 1}})
+    rec("black_and_white_film", "#c:nuggets/iron", "minecraft:paper", "minecraft:bone_meal", "#minecraft:coals")
+    rec("color_film", "exposure:black_and_white_film", "minecraft:redstone", "minecraft:copper_ingot", "minecraft:sugar")
+    rec("high_sensitivity_black_and_white_film", "exposure:black_and_white_film", f"{NS}:battery")
+    rec("high_sensitivity_color_film", "exposure:color_film", f"{NS}:battery")
+    rec("album", "minecraft:book", "minecraft:paper", "minecraft:string")
+    water = {"type": "neoforge:components", "items": "minecraft:potion", "components": {"minecraft:potion_contents": {"potion": "minecraft:water"}}}
+    wash = [water, I(f"{NS}:almond_water")]                              # 沒有水的時候，杏仁水也能沖
+    w("data/exposure/recipe/black_and_white_film_developing.json", {"type": "exposure:film_developing", "film": I("#exposure:black_and_white_film_rolls"), "ingredients": [wash], "result": {"id": "exposure:developed_black_and_white_film"}})
+    w("data/exposure/recipe/color_film_developing.json", {"type": "exposure:film_developing", "film": I("#exposure:color_film_rolls"), "ingredients": [wash, I("minecraft:redstone")], "result": {"id": "exposure:developed_color_film"}})
+    for dye, items in {"black": ["#minecraft:coals"], "cyan": ["minecraft:copper_ingot", "minecraft:lapis_lazuli"], "magenta": ["minecraft:redstone"], "yellow": ["minecraft:sugar", "minecraft:glowstone_dust"]}.items():
+        w(f"data/exposure/tags/item/{dye}_printing_dyes.json", {"replace": False, "values": items})
+
+
 def write(w, NS):
     """資料檔：配方、進度、模型。貼圖在 gen_object_textures.py（STORY）。"""
+    camera(w, NS)
     w(f"data/{NS}/recipe/research_desk.json", {"type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" P ", "###", "# #"],
       "key": {"P": {"item": "minecraft:paper"}, "#": {"tag": "minecraft:planks"}}, "result": {"id": f"{NS}:research_desk", "count": 1}})
     w(f"data/{NS}/loot_table/blocks/research_desk.json", {"type": "minecraft:block", "pools": [{"rolls": 1, "entries": [{"type": "minecraft:item", "name": f"{NS}:research_desk"}],

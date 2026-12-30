@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="backrooms"
-version="0.2.0-beta.5"
+version="0.2.0-beta.6"
 displayName="Backrooms Core"
 logoFile="backrooms_logo.png"
 authors="Backrooms Modpack"
@@ -35,5 +35,13 @@ config = "backrooms.mixins.json"
     modId="ftbquests"
     type="optional"
     versionRange="[2101,)"
+    ordering="AFTER"
+    side="BOTH"
+
+# 相機的配方、染料改成後室找得到的材料，所以排在它後面載入
+[[dependencies.backrooms]]
+    modId="exposure"
+    type="optional"
+    versionRange="[1.9,)"
     ordering="AFTER"
     side="BOTH"

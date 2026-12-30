@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " B ",
+    "IGI",
+    " IE"
+  ],
+  "key": {
+    "B": {
+      "tag": "minecraft:buttons"
+    },
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "G": {
+      "item": "minecraft:glass_bottle"
+    },
+    "E": {
+      "item": "backrooms:battery"
+    }
+  },
+  "result": {
+    "id": "exposure:camera",
+    "count": 1
+  }
+}

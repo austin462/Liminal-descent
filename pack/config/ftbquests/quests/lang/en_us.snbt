@@ -1,4 +1,5 @@
 {
+	chapter.76509B61B7EF2A08.title: "Entity Files"
 	chapter.6AE053D1C17CDAE0.title: "Object Archive"
 	chapter.42B91E5BDCC4CC4C.title: "Materials"
 	chapter.5B58F302BD3BF14E.title: "Game Settings"
@@ -106,6 +107,850 @@
 	quest.60358FAF1CF68351.title: "Noclip key: OFF"
 	quest.60358FAF1CF68351.quest_desc: ["How long you must stay on a level before holding G pushes you out. Turn it off and you have to find the real exits.", "", "Tick the task and it applies at once. The lit option is the current setting. Tick another one to change it back."]
 	task.06B8CF828C0525EC.title: "Apply"
+	quest.7F387D1312F25A4D.title: "First Evidence"
+	quest.7F387D1312F25A4D.quest_subtitle: "Take any photo."
+	quest.7F387D1312F25A4D.quest_desc: ["The first photo of &aevery level and every kind of entity&r counts as evidence. The film does not have to be developed.", "", "- To load film, pick it up in your inventory and right-click the camera. Or &esneak + right-click&r with the camera to open it, also for a lens, a filter or a flash (redstone lamp).", "- Scroll to zoom while the camera is raised.", "- Things too far away, behind walls or under the ground do not show.", "- Entities in disguise cannot fool a camera. If someone looks wrong, take a photo."]
+	task.106B3E3959134CEC.title: "Take any photo."
+	quest.078A1F0ABC72ECF8.title: "M.E.G. Received Them"
+	quest.078A1F0ABC72ECF8.quest_subtitle: "Five pieces of evidence."
+	quest.078A1F0ABC72ECF8.quest_desc: ["\"Keep going. The film is on us.\""]
+	task.046BA3EC5B139963.title: "Five pieces of evidence."
+	quest.37253BEBBB7C4110.title: "Long Lens"
+	quest.37253BEBBB7C4110.quest_subtitle: "Fifteen pieces of evidence."
+	quest.37253BEBBB7C4110.quest_desc: ["\"Some things are best taken from afar. Spyglass enclosed; fit it to the camera as a lens.\""]
+	task.58DFF1678E999573.title: "Fifteen pieces of evidence."
+	quest.4C973FF4ACF6CC54.title: "The Backrooms in Colour"
+	quest.4C973FF4ACF6CC54.quest_subtitle: "Thirty pieces of evidence."
+	quest.4C973FF4ACF6CC54.quest_desc: ["\"Someone here says it is all one shade of yellow. Prove them wrong.\""]
+	task.3994400D90409C50.title: "Thirty pieces of evidence."
+	quest.72597B2CCFBD4E46.title: "A Whole Book of It"
+	quest.72597B2CCFBD4E46.quest_subtitle: "Sixty pieces of evidence."
+	quest.72597B2CCFBD4E46.quest_desc: ["\"We printed a second copy. It has your name on the cover.\""]
+	task.71A88511FE519466.title: "Sixty pieces of evidence."
+	quest.3EBB1DEB9E2145B4.title: "Print a Photo"
+	quest.3EBB1DEB9E2145B4.quest_subtitle: "Only if you want one on your wall."
+	quest.3EBB1DEB9E2145B4.quest_desc: ["The story does not need this.", "", "- Craft used film with &ea bottle of water or almond water&r to develop it (add redstone for colour film).", "- Build a &eLightroom&r and put in the film, paper and dyes. Coal works as black; colour also needs copper ingots, redstone and sugar.", "- Hang the photo in a frame or keep it in an album."]
+	task.584118BA872CAA0E.title: "Only if you want one on your wall."
+	quest.1839BD881614A44B.title: "The Window"
+	quest.1839BD881614A44B.quest_subtitle: "Entity 2"
+	quest.1839BD881614A44B.quest_desc: ["&6&lWhen you meet it&r", "- Does not move, but standing next to it hurts.", "- Calls to you with a human voice from out of sight. Do not go to it.", "- Pulls you in when you are near. Sneaking resists most of it.", "", "&a&lFound on&r", "- Level 58, 73, 102, 111, 114, 117, 145, 188, 201, 283 and 5 more"]
+	task.1657DECE559DA43C.title: "Photographed"
+	quest.71FB6640E1A1E9B4.title: "Smiler"
+	quest.71FB6640E1A1E9B4.quest_subtitle: "Entity 3"
+	quest.71FB6640E1A1E9B4.quest_desc: ["&6&lWhen you meet it&r", "- Keeps to the dark. Stare at it and it stays still; running and lit lamps draw it in.", "- Drawn to light: throw a lit flashlight away and it goes after that.", "- Its hits darken your sight.", "", "&a&lFound on&r", "- Level 0, 1, 2, 3, 6, 8, 9, 21, 22, 23 and 337 more"]
+	task.66BC166611950EC2.title: "Photographed"
+	quest.2E4D82CFEDF499AA.title: "Deathmoth"
+	quest.2E4D82CFEDF499AA.quest_subtitle: "Entity 4"
+	quest.2E4D82CFEDF499AA.quest_desc: ["&6&lWhen you meet it&r", "- Comes as a small group. Fall back to a narrow spot and face them one by one.", "- Drawn to light: throw a lit flashlight away and it goes after that.", "- Some of them are docile and never attack.", "- Its hits poison you.", "", "&a&lFound on&r", "- Level 2, 3, 5, 8, 9, 17, 19, 20, 23, 28 and 115 more"]
+	task.55F342EFFCBD0B0A.title: "Photographed"
+	quest.7A61498D47232511.title: "Clump"
+	quest.7A61498D47232511.quest_subtitle: "Entity 5"
+	quest.7A61498D47232511.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Long arms. It can drag you in from several blocks away.", "- Climbs walls, so high ground will not help.", "", "&a&lFound on&r", "- Level 1, 2, 3, 6, 10, 18, 20, 21, 23, 24 and 209 more"]
+	task.0C71E98765263BA5.title: "Photographed"
+	quest.752AFA2B56314AD0.title: "Duller"
+	quest.752AFA2B56314AD0.quest_subtitle: "Entity 6"
+	quest.752AFA2B56314AD0.quest_desc: ["&6&lWhen you meet it&r", "- Face it and back away and it gives ground. Turn and run and it is on you.", "- Reaches through walls. Do not walk along them.", "", "&a&lFound on&r", "- Level 1, 3, 4, 19, 21, 28, 33, 43, 58, 73 and 86 more"]
+	task.4F04F09A5E4B5627.title: "Photographed"
+	quest.549397206F4C9831.title: "Jerry"
+	quest.549397206F4C9831.quest_subtitle: "Entity 7"
+	quest.549397206F4C9831.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Do not look it in the eye.", "", "&a&lFound on&r", "- Level 9, 158, 216, 224, 276, 611, 667, 731"]
+	task.35F62154067F816D.title: "Photographed"
+	quest.026B558FA943C069.title: "Hound"
+	quest.026B558FA943C069.quest_subtitle: "Entity 8"
+	quest.026B558FA943C069.quest_desc: ["&6&lWhen you meet it&r", "- Face it and back away and it gives ground. Turn and run and it is on you.", "- Howls when it spots you and calls its own kind.", "", "&a&lFound on&r", "- Level 1, 2, 3, 4, 5, 9, 10, 11, 14, 18 and 410 more"]
+	task.2776A90B380D3FAE.title: "Photographed"
+	quest.74EB4B84EF1BE7B6.title: "Faceling"
+	quest.74EB4B84EF1BE7B6.quest_subtitle: "Entity 9"
+	quest.74EB4B84EF1BE7B6.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Hit one and all of them join in.", "", "&a&lFound on&r", "- Level 2, 3, 6, 10, 11, 14, 18, 19, 20, 24 and 730 more"]
+	task.1C32266041615460.title: "Photographed"
+	quest.1481A2DFF0A484BA.title: "Skin-Stealer"
+	quest.1481A2DFF0A484BA.quest_subtitle: "Entity 10"
+	quest.1481A2DFF0A484BA.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Goes about in disguise. &eA camera is not fooled by it.&r", "- Calls to you with a human voice from out of sight. Do not go to it.", "", "&a&lFound on&r", "- Level 1, 2, 3, 5, 9, 20, 21, 33, 34, 40 and 207 more"]
+	task.6989568E68E01F3E.title: "Photographed"
+	quest.219484FDB0CEC058.title: "Burster"
+	quest.219484FDB0CEC058.quest_subtitle: "Entity 11"
+	quest.219484FDB0CEC058.quest_desc: ["&6&lWhen you meet it&r", "- Swells and bursts when it gets close. Run the moment it starts to swell.", "- Only notices you up close.", "- Its hits poison you.", "", "&a&lFound on&r", "- Level 3, 21, 51, 82"]
+	task.3C9B240906E761CF.title: "Photographed"
+	quest.7E8A69E391D3D31C.title: "Dunk"
+	quest.7E8A69E391D3D31C.quest_subtitle: "Entity 12"
+	quest.7E8A69E391D3D31C.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Feed it any food and it becomes a friend.", "- Fights hostile entities.", "- Follows you around.", "", "&a&lFound on&r", "- Level 8, 277, 859"]
+	task.67234CDE5061CB1E.title: "Photographed"
+	quest.2FB9B2BBEB315B8C.title: "Transporter"
+	quest.2FB9B2BBEB315B8C.quest_subtitle: "Entity 13"
+	quest.2FB9B2BBEB315B8C.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Gets faster the longer it chases. Lose it early.", "- Moves through walls. Rooms will not save you.", "- Its hits teleport you.", "", "&a&lFound on&r", "- Level 9, 129, 386"]
+	task.3DC8F1B2FA28FFA2.title: "Photographed"
+	quest.6B8D71499F7C512C.title: "Reviook"
+	quest.6B8D71499F7C512C.quest_subtitle: "Entity 14"
+	quest.6B8D71499F7C512C.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Follows you underground; look for crumbs rising from the floor. Do not stand still for long.", "", "&a&lFound on&r", "- Level 170, 197, 223"]
+	task.074C4AC2B000BE34.title: "Photographed"
+	quest.22BA663806F9306C.title: "Wretch"
+	quest.22BA663806F9306C.quest_subtitle: "Entity 15"
+	quest.22BA663806F9306C.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Some are slow, some fast; the higher the cry, the faster it runs.", "- Its hits make you hungry.", "", "&a&lFound on&r", "- Level 1, 2, 3, 8, 9, 21, 40, 43, 52, 58 and 182 more"]
+	task.40035BB3FB8492D5.title: "Photographed"
+	quest.65F509A20559C38B.title: "Nguithr'xurh"
+	quest.65F509A20559C38B.quest_subtitle: "Entity 16"
+	quest.65F509A20559C38B.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Spits web that pins you for a few seconds.", "- Climbs walls, so high ground will not help.", "- Its hits slow you.", "", "&a&lFound on&r", "- Level 1, 2, 5, 8, 20, 77, 116, 173, 197, 544"]
+	task.48F60B4E2128B5FD.title: "Photographed"
+	quest.74533092387B8F62.title: "Crawler"
+	quest.74533092387B8F62.quest_subtitle: "Entity 17"
+	quest.74533092387B8F62.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Its hits leave you weak and starving.", "- Its hits poison you.", "", "&a&lFound on&r", "- Level 1, 129, 173, 197, 216, 218, 276, 386, 444, 998"]
+	task.7F44BBAF7F0E54F8.title: "Photographed"
+	quest.549CAF538BBDC52C.title: "The Beast of Level 5"
+	quest.549CAF538BBDC52C.quest_subtitle: "Entity 18"
+	quest.549CAF538BBDC52C.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 5"]
+	task.03B4E90E959FE049.title: "Photographed"
+	quest.1740E9A19462F9F9.title: "Scit"
+	quest.1740E9A19462F9F9.quest_subtitle: "Entity 20"
+	quest.1740E9A19462F9F9.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "", "&a&lFound on&r", "- Level 8, 444, 544"]
+	task.536D4C907F41DAE6.title: "Photographed"
+	quest.40A2D9B6A773203F.title: "Warning Kite"
+	quest.40A2D9B6A773203F.quest_subtitle: "Entity 22"
+	quest.40A2D9B6A773203F.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- When it grows restless, danger is near.", "- Follows you around.", "", "&a&lFound on&r", "- Level 9, 129, 302, 571, 705"]
+	task.3975999C66F279CD.title: "Photographed"
+	quest.7D038698D5C763FA.title: "Kicking Horse on Broken Hill"
+	quest.7D038698D5C763FA.quest_subtitle: "Entity 23"
+	quest.7D038698D5C763FA.quest_desc: ["&6&lWhen you meet it&r", "- Shy; it hides when it sees you. Keep your distance and zoom in for the photo.", "- Pushes everything away, sometimes through a wall.", "", "&a&lFound on&r", "- Level 11"]
+	task.6EEB59295B214645.title: "Photographed"
+	quest.2BEEF013EB8AC436.title: "Death Rat"
+	quest.2BEEF013EB8AC436.quest_subtitle: "Entity 24"
+	quest.2BEEF013EB8AC436.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Hit one and all of them join in.", "- Climbs walls, so high ground will not help.", "", "&a&lFound on&r", "- Level 2, 5, 8, 9, 14, 22, 23, 32, 33, 34 and 109 more"]
+	task.73B4CF43C4E896FF.title: "Photographed"
+	quest.7ADB7159DB601F33.title: "Plague Goblin"
+	quest.7ADB7159DB601F33.quest_subtitle: "Entity 25"
+	quest.7ADB7159DB601F33.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Runs when alone; bold in pairs.", "- Picks up whatever lies on the floor. Beat it to get things back.", "- Hit one and all of them join in.", "", "&a&lFound on&r", "- Level 1, 148, 220, 540, 859, 998"]
+	task.12D1198FEF94B8E2.title: "Photographed"
+	quest.3C8ECEE779207000.title: "Samantha"
+	quest.3C8ECEE779207000.quest_subtitle: "Entity 26"
+	quest.3C8ECEE779207000.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Pet it with an empty hand to regain a little sanity. It may scratch.", "- Follows you around.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 3, 5"]
+	task.5E28313A323B4E0B.title: "Photographed"
+	quest.1BFE61DB4BA3A174.title: "Athenian Duck"
+	quest.1BFE61DB4BA3A174.quest_subtitle: "Entity 27"
+	quest.1BFE61DB4BA3A174.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Feed it bread and it becomes a friend.", "", "&a&lFound on&r", "- Level 107, 302"]
+	task.00A63A506622379F.title: "Photographed"
+	quest.32507987613262DA.title: "The Spokeslady"
+	quest.32507987613262DA.quest_subtitle: "Entity 28"
+	quest.32507987613262DA.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Gives you one thing a day.", "- Right-click and it leads you to an exit.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 1, 5, 11"]
+	task.30A8DDC808FD8B53.title: "Photographed"
+	quest.4D9E0036621FF7A0.title: "Blub Cat"
+	quest.4D9E0036621FF7A0.quest_subtitle: "Entity 29"
+	quest.4D9E0036621FF7A0.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Eats food left on the floor.", "- Feed it any food and it becomes a friend.", "- Pet it with an empty hand to regain a little sanity.", "", "&a&lFound on&r", "- Level 859"]
+	task.066D9D239F05D698.title: "Photographed"
+	quest.415CF133892E0C12.title: "Mother"
+	quest.415CF133892E0C12.quest_subtitle: "Entity 30"
+	quest.415CF133892E0C12.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Calls to you with a human voice from out of sight. Do not go to it.", "- Its hits cost sanity.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.43713348CEE2C8A4.title: "Photographed"
+	quest.0FBD5EF9B53C0D91.title: "Camo Crawler"
+	quest.0FBD5EF9B53C0D91.quest_subtitle: "Entity 31"
+	quest.0FBD5EF9B53C0D91.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Hunts by sound. Sneaking is silent, and a thrown item leads it away.", "- Climbs walls, so high ground will not help.", "", "&a&lFound on&r", "- Level 8, 51, 73, 540"]
+	task.262527F8F2E90874.title: "Photographed"
+	quest.20CF9F752290B6A4.title: "Animation"
+	quest.20CF9F752290B6A4.quest_subtitle: "Entity 32"
+	quest.20CF9F752290B6A4.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Moves in jerks. Go while it is frozen.", "", "&a&lFound on&r", "- Level 82, 94, 158"]
+	task.0BEDCFFBA36D8A4C.title: "Photographed"
+	quest.3E9475443A378327.title: "THE KING"
+	quest.3E9475443A378327.quest_subtitle: "Entity 33"
+	quest.3E9475443A378327.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Takes a lot of punishment.", "- Throws things at you.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 113, 158, 216, 444"]
+	task.3300A6F1F0DF1DCB.title: "Photographed"
+	quest.330FAD66E9B95FA5.title: "Dollface"
+	quest.330FAD66E9B95FA5.quest_subtitle: "Entity 34"
+	quest.330FAD66E9B95FA5.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Feed it almond water and it becomes a friend.", "- Calls to you with a human voice from out of sight. Do not go to it.", "", "&a&lFound on&r", "- Level 190, 321, 571"]
+	task.087D1182BAF15A51.title: "Photographed"
+	quest.7D7F0AA302EC8340.title: "Light Guide"
+	quest.7D7F0AA302EC8340.quest_subtitle: "Entity 35"
+	quest.7D7F0AA302EC8340.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Ordinary hits barely hurt it.", "- Right-click and it leads you to a chest.", "- Offers to lead the way when it sees you.", "", "&a&lFound on&r", "- Level 8, 16, 113, 118, 302, 598, 853, 906"]
+	task.0DBA9DFB07850726.title: "Photographed"
+	quest.6A50D64161D7870E.title: "Cannibal Cuisine"
+	quest.6A50D64161D7870E.quest_subtitle: "Entity 36"
+	quest.6A50D64161D7870E.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- Trades for almond water, iron ingots or gold nuggets, and a little of your sanity.", "- Calls to you with a human voice from out of sight. Do not go to it.", "", "&a&lFound on&r", "- Level 2"]
+	task.41E0452FF2D9F317.title: "Photographed"
+	quest.07FA51DEAD0F8AC1.title: "Curabitur Bird"
+	quest.07FA51DEAD0F8AC1.quest_subtitle: "Entity 37"
+	quest.07FA51DEAD0F8AC1.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Hunts other entities too, not only you.", "", "&a&lFound on&r", "- Level 8, 23, 45, 294, 571, 859"]
+	task.4A9442F22BD9531F.title: "Photographed"
+	quest.20F525ECC2831335.title: "Humanoid"
+	quest.20F525ECC2831335.quest_subtitle: "Entity 38"
+	quest.20F525ECC2831335.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Hunts other entities too, not only you.", "", "&a&lFound on&r", "- Level 1, 5"]
+	task.51855A8900CD1BFC.title: "Photographed"
+	quest.11234E5F7844774E.title: "Organigun"
+	quest.11234E5F7844774E.quest_subtitle: "Entity 39"
+	quest.11234E5F7844774E.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- You can pick it up and use it, but it bites into your hand first.", "", "&a&lFound on&r", "- Level 188, 248, 544"]
+	task.4096CDCB8FCF8BC4.title: "Photographed"
+	quest.6503E65916D5F23C.title: "Reverse Defecation Bird"
+	quest.6503E65916D5F23C.quest_subtitle: "Entity 40"
+	quest.6503E65916D5F23C.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "", "&a&lFound on&r", "- Level 216"]
+	task.611EA9A15D1A415F.title: "Photographed"
+	quest.1561194400010E53.title: "The Artist"
+	quest.1561194400010E53.quest_subtitle: "Entity 41"
+	quest.1561194400010E53.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Gives you one thing a day.", "- Right-click and it leads you to an exit.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 57"]
+	task.15C6AB225C91D8C3.title: "Photographed"
+	quest.4B990CE1309B6978.title: "The Memory Wyrm"
+	quest.4B990CE1309B6978.quest_subtitle: "Entity 42"
+	quest.4B990CE1309B6978.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Follows you underground; look for crumbs rising from the floor. Do not stand still for long.", "- Ordinary hits barely hurt it.", "- Its hits make you forget: you lose one level.", "- Its hits cost sanity.", "", "&a&lFound on&r", "- Level 30, 789"]
+	task.09CE749B0DC9E982.title: "Photographed"
+	quest.7F817B9D8514E09A.title: "Dracolith"
+	quest.7F817B9D8514E09A.quest_subtitle: "Entity 43"
+	quest.7F817B9D8514E09A.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- Do not look it in the eye.", "- Appears in front of you when you are not looking.", "- Ordinary hits barely hurt it.", "", "&a&lFound on&r", "- Level 107, 628"]
+	task.30C63CA0190289E3.title: "Photographed"
+	quest.7CC6160D5AF9D497.title: "Gossip Beacon"
+	quest.7CC6160D5AF9D497.quest_subtitle: "Entity 44"
+	quest.7CC6160D5AF9D497.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- Your sanity drains near it.", "", "&a&lFound on&r", "- Level 8"]
+	task.2D9EC5D6629CCFA9.title: "Photographed"
+	quest.067F7BC7D624F423.title: "Chupavida"
+	quest.067F7BC7D624F423.quest_subtitle: "Entity 45"
+	quest.067F7BC7D624F423.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Goes about in disguise. &eA camera is not fooled by it.&r", "- Burning hot. Stand too close and you catch fire.", "- Its hits set you on fire.", "", "&a&lFound on&r", "- Level 910, 998"]
+	task.39767D0CC90406E6.title: "Photographed"
+	quest.5E2FE99BDC13D336.title: "Lucky Crane"
+	quest.5E2FE99BDC13D336.quest_subtitle: "Entity 46"
+	quest.5E2FE99BDC13D336.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Hit one and all of them join in.", "- Your sanity recovers beside it.", "", "&a&lFound on&r", "- Level 11, 44, 777"]
+	task.3D064AE1507E6A28.title: "Photographed"
+	quest.68864CF69C858DF8.title: "Teddy"
+	quest.68864CF69C858DF8.quest_subtitle: "Entity 47"
+	quest.68864CF69C858DF8.quest_desc: ["&6&lWhen you meet it&r", "- Does not move while watched and closes in when you look away. Keep looking and walk backwards.", "- Its hits slow you.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.7B672D1842E11C0F.title: "Photographed"
+	quest.2A011DD0AF613309.title: "Livingshed"
+	quest.2A011DD0AF613309.quest_subtitle: "Entity 48"
+	quest.2A011DD0AF613309.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Spits web that pins you for a few seconds.", "- Its hits poison you.", "", "&a&lFound on&r", "- Level 11"]
+	task.27D56C7D271C2BEB.title: "Photographed"
+	quest.2BF6C2EBA0AA4C05.title: "Corpus Vitis"
+	quest.2BF6C2EBA0AA4C05.quest_subtitle: "Entity 49"
+	quest.2BF6C2EBA0AA4C05.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Rooted to the spot; it cannot chase you.", "", "&a&lFound on&r", "- Level 204, 544"]
+	task.0CD113C9DC55050B.title: "Photographed"
+	quest.59A0FD2B05EDFD0D.title: "The Numbed Man"
+	quest.59A0FD2B05EDFD0D.quest_subtitle: "Entity 50"
+	quest.59A0FD2B05EDFD0D.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Moves through walls. Rooms will not save you.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.5EF130784F96EA9C.title: "Photographed"
+	quest.6E63568DABA543F0.title: "Predation from the Midnight Zone"
+	quest.6E63568DABA543F0.quest_subtitle: "Entity 51"
+	quest.6E63568DABA543F0.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Pulls you in when you are near. Sneaking resists most of it.", "", "&a&lFound on&r", "- Level 17, 38, 102, 117, 520, 701, 920"]
+	task.1324C14677F2ED90.title: "Photographed"
+	quest.0256C1B423E0C0A5.title: "Crevice Creature"
+	quest.0256C1B423E0C0A5.quest_subtitle: "Entity 53"
+	quest.0256C1B423E0C0A5.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Hunts by sound. Sneaking is silent, and a thrown item leads it away.", "", "&a&lFound on&r", "- Level 101"]
+	task.62F9BC60E6A9337F.title: "Photographed"
+	quest.4FFF6BAAF7EEB911.title: "Grawlix"
+	quest.4FFF6BAAF7EEB911.quest_subtitle: "Entity 54"
+	quest.4FFF6BAAF7EEB911.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Follows you around.", "- Your sanity recovers beside it.", "", "&a&lFound on&r", "- Level 5, 11, 158"]
+	task.1443D50568FC1015.title: "Photographed"
+	quest.126A8124EC20EE8F.title: "Killer Christmas Tree"
+	quest.126A8124EC20EE8F.quest_subtitle: "Entity 56"
+	quest.126A8124EC20EE8F.quest_desc: ["&6&lWhen you meet it&r", "- Does not move while watched and closes in when you look away. Keep looking and walk backwards.", "- Pulls you in when you are near. Sneaking resists most of it.", "- Calls to you with a human voice from out of sight. Do not go to it.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.5B5DFF57A91A8439.title: "Photographed"
+	quest.1A63AE8ACAA61C34.title: "Leech Adder"
+	quest.1A63AE8ACAA61C34.quest_subtitle: "Entity 57"
+	quest.1A63AE8ACAA61C34.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Do not look it in the eye.", "- Its hits wither you.", "", "&a&lFound on&r", "- Level 148"]
+	task.18BFF9356D95BB07.title: "Photographed"
+	quest.59B4E1BBF4ADDB03.title: "Adym"
+	quest.59B4E1BBF4ADDB03.quest_subtitle: "Entity 58"
+	quest.59B4E1BBF4ADDB03.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Wants to play. Winning pays; losing hurts.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 11, 205"]
+	task.7B96FEEF004FBA94.title: "Photographed"
+	quest.59128ABCB8FF928B.title: "Snagsturt"
+	quest.59128ABCB8FF928B.quest_subtitle: "Entity 59"
+	quest.59128ABCB8FF928B.quest_desc: ["&6&lWhen you meet it&r", "- Shy; it hides when it sees you. Keep your distance and zoom in for the photo.", "- Hit one and all of them join in.", "", "&a&lFound on&r", "- Level 9"]
+	task.78E4CFFFFFC09A9D.title: "Photographed"
+	quest.45C5CEDE31838F44.title: "Scramby"
+	quest.45C5CEDE31838F44.quest_subtitle: "Entity 60"
+	quest.45C5CEDE31838F44.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Climbs walls, so high ground will not help.", "- Its hits cost sanity.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.4A677CD158B4E281.title: "Photographed"
+	quest.28544374B7DF433B.title: "Coconut Snare"
+	quest.28544374B7DF433B.quest_subtitle: "Entity 61"
+	quest.28544374B7DF433B.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "", "&a&lFound on&r", "- Level 149, 422"]
+	task.3C9EC625750BA453.title: "Photographed"
+	quest.1C89577270DBC257.title: "Legger"
+	quest.1C89577270DBC257.quest_subtitle: "Entity 62"
+	quest.1C89577270DBC257.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Calls to you with a human voice from out of sight. Do not go to it.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.38E4A87C6432C3FA.title: "Photographed"
+	quest.306ACE4B19A5A21E.title: "The Mangled"
+	quest.306ACE4B19A5A21E.quest_subtitle: "Entity 63"
+	quest.306ACE4B19A5A21E.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Moves through walls. Rooms will not save you.", "", "&a&lFound on&r", "- Level 9, 777, 901"]
+	task.270F0BCCC8B767E6.title: "Photographed"
+	quest.7205A0571B40D98E.title: "Shocker Ghoul"
+	quest.7205A0571B40D98E.quest_subtitle: "Entity 66"
+	quest.7205A0571B40D98E.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Drains flashlights nearby.", "- Its hits shock you.", "", "&a&lFound on&r", "- Level 89"]
+	task.3B68FC5D720B426F.title: "Photographed"
+	quest.3F9344DBB2B43A46.title: "Partygoer"
+	quest.3F9344DBB2B43A46.quest_subtitle: "Entity 67"
+	quest.3F9344DBB2B43A46.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Long arms. It can drag you in from several blocks away.", "- Wants to turn you into one of its own.", "", "&a&lFound on&r", "- Level 26, 113, 158, 216, 302, 321, 444, 601, 997"]
+	task.07E71E0E955F4187.title: "Photographed"
+	quest.718D662122EB4C50.title: "Partypooper"
+	quest.718D662122EB4C50.quest_subtitle: "Entity 68"
+	quest.718D662122EB4C50.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Your sanity recovers beside it.", "", "&a&lFound on&r", "- Level 158, 321"]
+	task.6131F95EBDC5BD7A.title: "Photographed"
+	quest.5217A2F72911D24A.title: "Bulb-Bug"
+	quest.5217A2F72911D24A.quest_subtitle: "Entity 70"
+	quest.5217A2F72911D24A.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "", "&a&lFound on&r", "- Level 17, 38, 102, 117, 148, 520, 609, 701, 920"]
+	task.3400F9B51E725DE8.title: "Photographed"
+	quest.5881620F1D27A5B8.title: "Abyssal Ooze"
+	quest.5881620F1D27A5B8.quest_subtitle: "Entity 73"
+	quest.5881620F1D27A5B8.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Rooted to the spot; it cannot chase you.", "- Its hits wither you.", "", "&a&lFound on&r", "- Level 216"]
+	task.1B8FBDA64F4A3C2E.title: "Photographed"
+	quest.79FF32DD5723DCBE.title: "Wrangler"
+	quest.79FF32DD5723DCBE.quest_subtitle: "Entity 75"
+	quest.79FF32DD5723DCBE.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Follows you underground; look for crumbs rising from the floor. Do not stand still for long.", "- Do not look it in the eye.", "- Its hits leave you dazed.", "", "&a&lFound on&r", "- Level 2, 5, 20, 23, 43, 44, 174, 220, 571, 998"]
+	task.664CFC74249498DA.title: "Photographed"
+	quest.40B3EEEF6D29F290.title: "What the hell is this?"
+	quest.40B3EEEF6D29F290.quest_subtitle: "Entity 76"
+	quest.40B3EEEF6D29F290.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Talk to it and sometimes you gain a small boon.", "- Follows you around.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 33, 103"]
+	task.6AB64605C9003C8E.title: "Photographed"
+	quest.7B6F627194877A8A.title: "Part-timer"
+	quest.7B6F627194877A8A.quest_subtitle: "Entity 77"
+	quest.7B6F627194877A8A.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Right-click it when hurt and it heals you.", "", "&a&lFound on&r", "- Level 11"]
+	task.06ADF26F6267ED53.title: "Photographed"
+	quest.4F9A543BE80FA758.title: "Chrono-Wisp"
+	quest.4F9A543BE80FA758.quest_subtitle: "Entity 78"
+	quest.4F9A543BE80FA758.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Touch it and you see the past.", "", "&a&lFound on&r", "- Level 158"]
+	task.701FAF0912FC8C68.title: "Photographed"
+	quest.133B000BEB8F1A0D.title: "Wanderer"
+	quest.133B000BEB8F1A0D.quest_subtitle: "Entity 79"
+	quest.133B000BEB8F1A0D.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Trades with you.", "", "&a&lFound on&r", "- Level 1, 11, 540"]
+	task.749CFB85BCCCAD54.title: "Photographed"
+	quest.7ACECB8C72FE20D0.title: "Elevator"
+	quest.7ACECB8C72FE20D0.quest_subtitle: "Entity 81"
+	quest.7ACECB8C72FE20D0.quest_desc: ["&6&lWhen you meet it&r", "- Right-click to ride. It lets you off on a random level.", "", "&a&lFound on&r", "- Level 118, 224, 275, 522"]
+	task.2FF045D03722E84F.title: "Photographed"
+	quest.1D178F4398BA3C8A.title: "The Hermit"
+	quest.1D178F4398BA3C8A.quest_subtitle: "Entity 83"
+	quest.1D178F4398BA3C8A.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Watches you for a while before it moves. Leave during that time.", "- Attacks from range. Get behind something.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 3, 5, 7, 8"]
+	task.1322AA6832661FFE.title: "Photographed"
+	quest.6443BBC93D3B9339.title: "King Rasputin Bartholemew III"
+	quest.6443BBC93D3B9339.quest_subtitle: "Entity 84"
+	quest.6443BBC93D3B9339.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Pet it with an empty hand to regain a little sanity.", "- Fights hostile entities.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 158"]
+	task.24954E49831C1C70.title: "Photographed"
+	quest.3873BCB687A51915.title: "Untitled Project"
+	quest.3873BCB687A51915.quest_subtitle: "Entity 87"
+	quest.3873BCB687A51915.quest_desc: ["&6&lWhen you meet it&r", "- Shy; it hides when it sees you. Keep your distance and zoom in for the photo.", "- Screams when it spots you; every hostile nearby comes.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.43C8A54401024ACB.title: "Photographed"
+	quest.5137B05E618052BC.title: "Robo'Vision"
+	quest.5137B05E618052BC.quest_subtitle: "Entity 88"
+	quest.5137B05E618052BC.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Right-click and it leads you to an exit.", "", "&a&lFound on&r", "- Level 17, 38, 102, 117, 520, 701, 920"]
+	task.4F2D27FA2510F00B.title: "Photographed"
+	quest.737305BF1DD48C42.title: "Tendril Frog"
+	quest.737305BF1DD48C42.quest_subtitle: "Entity 89"
+	quest.737305BF1DD48C42.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Its hits leave you weak and starving.", "- Its hits poison you.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.13280A9C870E632A.title: "Photographed"
+	quest.4B549D7EC8282AB8.title: "The Steel"
+	quest.4B549D7EC8282AB8.quest_subtitle: "Entity 90"
+	quest.4B549D7EC8282AB8.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Right-click it to float for a little while.", "- Ordinary hits barely hurt it.", "", "&a&lFound on&r", "- Level 226, 997"]
+	task.7796E44E1152D61E.title: "Photographed"
+	quest.3573CD11359E9F8D.title: "Ferren"
+	quest.3573CD11359E9F8D.quest_subtitle: "Entity 92"
+	quest.3573CD11359E9F8D.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Follows you around.", "- Pet it with an empty hand to regain a little sanity.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 1, 2, 7, 8, 29, 205, 207, 230"]
+	task.127DF89B89ABDFB5.title: "Photographed"
+	quest.01419FBC29DD373F.title: "Night Stalker Night Stocker"
+	quest.01419FBC29DD373F.quest_subtitle: "Entity 93"
+	quest.01419FBC29DD373F.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Climbs walls, so high ground will not help.", "- Calls to you with a human voice from out of sight. Do not go to it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 480"]
+	task.46175DCE5BAB7242.title: "Photographed"
+	quest.7D464F4D48776455.title: "Reality Bug"
+	quest.7D464F4D48776455.quest_subtitle: "Entity 95"
+	quest.7D464F4D48776455.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "", "&a&lFound on&r", "- Level 204, 540"]
+	task.152A8566D11B6661.title: "Photographed"
+	quest.6CE87DD3B3117CF3.title: "The Neighborhood Watch"
+	quest.6CE87DD3B3117CF3.quest_subtitle: "Entity 96"
+	quest.6CE87DD3B3117CF3.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Its eye casts a beam. Two seconds in it and it attacks; step out and you are safe.", "- Screams when it spots you; every hostile nearby comes.", "", "&a&lFound on&r", "- Level 9, 112, 113"]
+	task.13EC2373B91DF6DC.title: "Photographed"
+	quest.68A97C7A543599CF.title: "Scream Eater"
+	quest.68A97C7A543599CF.quest_subtitle: "Entity 97"
+	quest.68A97C7A543599CF.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Hunts by sound. Sneaking is silent, and a thrown item leads it away.", "", "&a&lFound on&r", "- Level 910"]
+	task.23284BE0685FB38B.title: "Photographed"
+	quest.746C9A2FB324D499.title: "The Game Master"
+	quest.746C9A2FB324D499.quest_subtitle: "Entity 99"
+	quest.746C9A2FB324D499.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Wants to play. Winning pays; losing hurts.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 158, 444"]
+	task.4FFDF0E8F4995ECA.title: "Photographed"
+	quest.2F2388EF741FA79B.title: "She Was a Bulldozer"
+	quest.2F2388EF741FA79B.quest_subtitle: "Entity 100"
+	quest.2F2388EF741FA79B.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- Changes place when nobody is looking.", "- Ordinary hits barely hurt it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 184"]
+	task.6C22DF358E2300BD.title: "Photographed"
+	quest.1658D1B68E6EE529.title: "Squire"
+	quest.1658D1B68E6EE529.quest_subtitle: "Entity 101"
+	quest.1658D1B68E6EE529.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Fights hostile entities.", "- Follows you around.", "- Takes a lot of punishment.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.7EA6C34D18509291.title: "Photographed"
+	quest.5E0E9537C9D1F5A6.title: "The Headless Hunter"
+	quest.5E0E9537C9D1F5A6.quest_subtitle: "Entity 102"
+	quest.5E0E9537C9D1F5A6.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Watches you for a while before it moves. Leave during that time.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 287"]
+	task.6D82894188C697C5.title: "Photographed"
+	quest.756E6E44C07C7680.title: "Photoshop"
+	quest.756E6E44C07C7680.quest_subtitle: "Entity 104"
+	quest.756E6E44C07C7680.quest_desc: ["&6&lWhen you meet it&r", "- Does not move, but standing next to it hurts.", "- Hand it something and it leaves you be.", "- Do not step into the black frame it draws.", "", "&a&lFound on&r", "- Level 158, 586"]
+	task.6FBC16F694DFF67F.title: "Photographed"
+	quest.40057AE2164643FC.title: "Festa!!"
+	quest.40057AE2164643FC.quest_subtitle: "Entity 109"
+	quest.40057AE2164643FC.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Fights hostile entities.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 26"]
+	task.1835FC1C9D6A2476.title: "Photographed"
+	quest.0666438BC7CEA246.title: "Carnivorous Balloon"
+	quest.0666438BC7CEA246.quest_subtitle: "Entity 110"
+	quest.0666438BC7CEA246.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Pulls you in when you are near. Sneaking resists most of it.", "- Its hits poison you.", "", "&a&lFound on&r", "- Level 26"]
+	task.32893A84B1E822EC.title: "Photographed"
+	quest.43336F4AADD067D8.title: "The Housekeeper"
+	quest.43336F4AADD067D8.quest_subtitle: "Entity 111"
+	quest.43336F4AADD067D8.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Its hits darken your sight.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 5"]
+	task.2232FBA2D55FD801.title: "Photographed"
+	quest.26EAAAA8D3D8A340.title: "Wraith"
+	quest.26EAAAA8D3D8A340.quest_subtitle: "Entity 112"
+	quest.26EAAAA8D3D8A340.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Moves through walls. Rooms will not save you.", "- Its hits wither you.", "", "&a&lFound on&r", "- Level 94"]
+	task.7236D2D40AF20883.title: "Photographed"
+	quest.2330C3E41A0E4E02.title: "Pensive Pet Rock"
+	quest.2330C3E41A0E4E02.quest_subtitle: "Entity 113"
+	quest.2330C3E41A0E4E02.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- Your sanity recovers beside it.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.7A4ACDEE3028569C.title: "Photographed"
+	quest.5250D86C77DDA973.title: "Lotka\" ✱"
+	quest.5250D86C77DDA973.quest_subtitle: "Entity 114"
+	quest.5250D86C77DDA973.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Gives you one thing a day.", "- Your sanity recovers beside it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 571"]
+	task.5047D83D59E759F1.title: "Photographed"
+	quest.44DE9BBF359C1CCE.title: "Dentist"
+	quest.44DE9BBF359C1CCE.quest_subtitle: "Entity 116"
+	quest.44DE9BBF359C1CCE.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Its hits give you a toothache: hungry and slow.", "", "&a&lFound on&r", "- Level 17, 38, 82, 102, 117, 220, 520, 701, 920"]
+	task.2B758377FE2B9499.title: "Photographed"
+	quest.2925D115EC15A0EA.title: "The Officinarum\" ⬤"
+	quest.2925D115EC15A0EA.quest_subtitle: "Entity 120"
+	quest.2925D115EC15A0EA.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Attacks from range. Get behind something.", "- Takes a lot of punishment.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.17D4CE754C6664D3.title: "Photographed"
+	quest.3A3C369BC8BB9573.title: "Bone Thief"
+	quest.3A3C369BC8BB9573.quest_subtitle: "Entity 121"
+	quest.3A3C369BC8BB9573.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Calls to you with a human voice from out of sight. Do not go to it.", "- Do not look it in the eye.", "", "&a&lFound on&r", "- Level 197, 204, 220, 705, 859"]
+	task.5181935444CDCE74.title: "Photographed"
+	quest.33D71A5984B72939.title: "Memory Merchant"
+	quest.33D71A5984B72939.quest_subtitle: "Entity 124"
+	quest.33D71A5984B72939.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 9, 227"]
+	task.2E388D65690787A0.title: "Photographed"
+	quest.7135A6ACA368E896.title: "Scarecrow"
+	quest.7135A6ACA368E896.quest_subtitle: "Entity 126"
+	quest.7135A6ACA368E896.quest_desc: ["&6&lWhen you meet it&r", "- Does not move while watched and closes in when you look away. Keep looking and walk backwards.", "- Changes place when nobody is looking.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.679B553C9EB70143.title: "Photographed"
+	quest.0112F7BE0114922D.title: "The Concierge"
+	quest.0112F7BE0114922D.quest_subtitle: "Entity 131"
+	quest.0112F7BE0114922D.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Right-click and it leads you to an exit.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 5"]
+	task.2D441AEE48057638.title: "Photographed"
+	quest.6DB7A207E828F61C.title: "TV Head"
+	quest.6DB7A207E828F61C.quest_subtitle: "Entity 132"
+	quest.6DB7A207E828F61C.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "", "&a&lFound on&r", "- Level 481"]
+	task.0E55E79E11F28527.title: "Photographed"
+	quest.55D4B616D4CE61CC.title: "The Mail Carrier"
+	quest.55D4B616D4CE61CC.quest_subtitle: "Entity 133"
+	quest.55D4B616D4CE61CC.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Follows you around.", "- Gives you one thing a day.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 11, 186, 906"]
+	task.3E53C8B43D63C031.title: "Photographed"
+	quest.570BB0D79D00DA5A.title: "Phobic Centipede"
+	quest.570BB0D79D00DA5A.quest_subtitle: "Entity 134"
+	quest.570BB0D79D00DA5A.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Calls to you with a human voice from out of sight. Do not go to it.", "- Climbs walls, so high ground will not help.", "- Its hits darken your sight.", "", "&a&lFound on&r", "- Level 148, 365"]
+	task.2A44022C62EF4783.title: "Photographed"
+	quest.41E7F5E10B231888.title: "The Bellhopper"
+	quest.41E7F5E10B231888.quest_subtitle: "Entity 135"
+	quest.41E7F5E10B231888.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Right-click and it leads you to an exit.", "", "&a&lFound on&r", "- Level 5"]
+	task.59BC3CDABB7FD1A4.title: "Photographed"
+	quest.46E0673758E9D44A.title: "The Musician"
+	quest.46E0673758E9D44A.quest_subtitle: "Entity 137"
+	quest.46E0673758E9D44A.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Its music calms hostiles nearby.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 128"]
+	task.418276849224B11F.title: "Photographed"
+	quest.421F34396AFAA38D.title: "Blanche"
+	quest.421F34396AFAA38D.quest_subtitle: "Entity 140"
+	quest.421F34396AFAA38D.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Your sanity recovers beside it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 153, 158, 216, 222, 246, 340, 731, 906"]
+	task.1FFF2AD9633D6610.title: "Photographed"
+	quest.6717BEEA94771F0E.title: "Ambassador"
+	quest.6717BEEA94771F0E.quest_subtitle: "Entity 141"
+	quest.6717BEEA94771F0E.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Calls to you with a human voice from out of sight. Do not go to it.", "- Moves through walls. Rooms will not save you.", "- Its hits teleport you.", "", "&a&lFound on&r", "- Level 598"]
+	task.6E0890DF356F6230.title: "Photographed"
+	quest.5EB07C87BA44D19F.title: "Snatcher Weed"
+	quest.5EB07C87BA44D19F.quest_subtitle: "Entity 143"
+	quest.5EB07C87BA44D19F.quest_desc: ["&6&lWhen you meet it&r", "- Does not move, but standing next to it hurts.", "- Rooted to the spot; it cannot chase you.", "- Long arms. It can drag you in from several blocks away.", "- Its hits slow you.", "", "&a&lFound on&r", "- Level 182, 540"]
+	task.4E9CC94B9AA88529.title: "Photographed"
+	quest.172F19517D5484EB.title: "Nonbeliever"
+	quest.172F19517D5484EB.quest_subtitle: "Entity 144"
+	quest.172F19517D5484EB.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Attacks from range. Get behind something.", "- Its hits slow you.", "", "&a&lFound on&r", "- Level 5, 20"]
+	task.4E35B4F90852C029.title: "Photographed"
+	quest.568277E08613BEC5.title: "Stalker"
+	quest.568277E08613BEC5.quest_subtitle: "Entity 150"
+	quest.568277E08613BEC5.quest_desc: ["&6&lWhen you meet it&r", "- Follows at a distance and never attacks, but your sanity drains near it.", "- Loses its patience if you stay in sight too long. Leave early.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.4F1E6C7B3DE28C55.title: "Photographed"
+	quest.72B0743F4C55AD75.title: "Xerox"
+	quest.72B0743F4C55AD75.quest_subtitle: "Entity 152"
+	quest.72B0743F4C55AD75.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Pretends to be an item on the floor. Look twice before you pick things up.", "- Only notices you up close.", "", "&a&lFound on&r", "- Level 204, 480"]
+	task.00870A9985BE3073.title: "Photographed"
+	quest.1013950D7E14E3C3.title: "This Meat is Gummy"
+	quest.1013950D7E14E3C3.quest_subtitle: "Entity 155"
+	quest.1013950D7E14E3C3.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- You can take a bite. It is not good.", "", "&a&lFound on&r", "- Level 300"]
+	task.384B96A7D4E0EB88.title: "Photographed"
+	quest.3DA12CDED6AFFE73.title: "Homerunner"
+	quest.3DA12CDED6AFFE73.quest_subtitle: "Entity 157"
+	quest.3DA12CDED6AFFE73.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Charges in a straight line. Sidestep; do not back up.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.0F23D4359637AD5E.title: "Photographed"
+	quest.4320CAD60CC80768.title: "Backrooms Superhero"
+	quest.4320CAD60CC80768.quest_subtitle: "Entity 160"
+	quest.4320CAD60CC80768.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Fights hostile entities.", "- Takes a lot of punishment.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.70FA11AAE41709EB.title: "Photographed"
+	quest.04A68B1CA849B866.title: "The Scarlet Eye"
+	quest.04A68B1CA849B866.quest_subtitle: "Entity 164"
+	quest.04A68B1CA849B866.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Only watches, until you are hurt or distracted.", "- Climbs walls, so high ground will not help.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.79C19006FC768AFE.title: "Photographed"
+	quest.61EA9613B508B900.title: "Rivech"
+	quest.61EA9613B508B900.quest_subtitle: "Entity 166"
+	quest.61EA9613B508B900.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Charges in a straight line. Sidestep; do not back up.", "- Takes a lot of punishment.", "", "&a&lFound on&r", "- Level 183"]
+	task.54DB6A6B135D2687.title: "Photographed"
+	quest.6B62DCC2356E6B92.title: "The Party Host"
+	quest.6B62DCC2356E6B92.quest_subtitle: "Entity 167"
+	quest.6B62DCC2356E6B92.quest_desc: ["&6&lWhen you meet it&r", "- Does not move, but standing next to it hurts.", "- Long arms. It can drag you in from several blocks away.", "- Wants to turn you into one of its own.", "", "&a&lFound on&r", "- Level 26"]
+	task.50203878E5CCDD5F.title: "Photographed"
+	quest.791545F7ECA1D0EE.title: "BOING!"
+	quest.791545F7ECA1D0EE.quest_subtitle: "Entity 169"
+	quest.791545F7ECA1D0EE.quest_desc: ["&6&lWhen you meet it&r", "- Does not move, but standing next to it hurts.", "- Its hits cover you in spores.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.718913F27C8F13AA.title: "Photographed"
+	quest.22A6F20A3E737F41.title: "Evocationary"
+	quest.22A6F20A3E737F41.quest_subtitle: "Entity 173"
+	quest.22A6F20A3E737F41.quest_desc: ["&6&lWhen you meet it&r", "- Does not move, but standing next to it hurts.", "- Pretends to be an item on the floor. Look twice before you pick things up.", "- Touch it and it takes you away.", "", "&a&lFound on&r", "- Level 153, 294"]
+	task.2261179A15E49B87.title: "Photographed"
+	quest.6F883C7FC2C21410.title: "Webmaker"
+	quest.6F883C7FC2C21410.quest_subtitle: "Entity 175"
+	quest.6F883C7FC2C21410.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Gives you one thing a day.", "- Your sanity recovers beside it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 244"]
+	task.45AF99E9CE8C9497.title: "Photographed"
+	quest.74E24CAEE6578A1A.title: "Berry"
+	quest.74E24CAEE6578A1A.quest_subtitle: "Entity 180"
+	quest.74E24CAEE6578A1A.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Pet it with an empty hand to regain a little sanity.", "- Follows you around.", "- Your sanity recovers beside it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 181"]
+	task.22957F84F96518BA.title: "Photographed"
+	quest.55B50D5A8DBFD4E1.title: "Masked Messenger"
+	quest.55B50D5A8DBFD4E1.quest_subtitle: "Entity 182"
+	quest.55B50D5A8DBFD4E1.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Gives you one thing a day.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.2A3BCDB98CDA69DD.title: "Photographed"
+	quest.0CF5E75D64D36654.title: "The Comedian"
+	quest.0CF5E75D64D36654.quest_subtitle: "Entity 185"
+	quest.0CF5E75D64D36654.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Tells jokes. They usually help.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 5"]
+	task.30221AA677FD61A4.title: "Photographed"
+	quest.4C7FFBD197B8B03C.title: "The Rockstar"
+	quest.4C7FFBD197B8B03C.quest_subtitle: "Entity 186"
+	quest.4C7FFBD197B8B03C.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- The music is loud and draws other things in.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.29C32430B96A2DF9.title: "Photographed"
+	quest.339959904305CBD9.title: "Servant"
+	quest.339959904305CBD9.quest_subtitle: "Entity 187"
+	quest.339959904305CBD9.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Howls when it spots you and calls its own kind.", "", "&a&lFound on&r", "- Level 127, 220, 598"]
+	task.0B91664F594AFCD7.title: "Photographed"
+	quest.6BF5D072554EE2D3.title: "Man in Black"
+	quest.6BF5D072554EE2D3.quest_subtitle: "Entity 190"
+	quest.6BF5D072554EE2D3.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Do not look it in the eye.", "- Its hits leave you dazed.", "", "&a&lFound on&r", "- Level 234, 246, 365, 710"]
+	task.2A1386081BA64E72.title: "Photographed"
+	quest.431D9EF18E5B1347.title: "Swindlebird"
+	quest.431D9EF18E5B1347.quest_subtitle: "Entity 192"
+	quest.431D9EF18E5B1347.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Snatches what you are holding and runs. Catch it to get it back.", "", "&a&lFound on&r", "- Level 2, 11"]
+	task.4544DFD66A59F5E8.title: "Photographed"
+	quest.54E18F369638A87C.title: "Child of the Walls\" ✱"
+	quest.54E18F369638A87C.quest_subtitle: "Entity 196"
+	quest.54E18F369638A87C.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Your sanity recovers beside it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 1"]
+	task.0AB4B394C54F0DB5.title: "Photographed"
+	quest.675A53AD0F111E02.title: "Jazzhead"
+	quest.675A53AD0F111E02.quest_subtitle: "Entity 197"
+	quest.675A53AD0F111E02.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Its music lifts your spirits.", "", "&a&lFound on&r", "- Level 204, 480"]
+	task.6D5513D7FFC9D582.title: "Photographed"
+	quest.0255F3CBEA7F7FFB.title: "The Plush Dino\" ✱"
+	quest.0255F3CBEA7F7FFB.quest_subtitle: "Entity 198"
+	quest.0255F3CBEA7F7FFB.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Right-click and it leads you to an exit.", "- Your sanity recovers beside it.", "- Pet it with an empty hand to regain a little sanity.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 18, 628"]
+	task.715C494E3FE3F53D.title: "Photographed"
+	quest.17AAD5C9B384A3F5.title: "The Game Player"
+	quest.17AAD5C9B384A3F5.quest_subtitle: "Entity 199"
+	quest.17AAD5C9B384A3F5.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Gives you one thing a day.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 107"]
+	task.64199660C6CD1851.title: "Photographed"
+	quest.35A29F258C236C42.title: "My Friend"
+	quest.35A29F258C236C42.quest_subtitle: "Entity 200"
+	quest.35A29F258C236C42.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Right-click it when hurt and it heals you.", "- Your sanity recovers beside it.", "- Follows you around.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.4F1DF1A6CEB0D676.title: "Photographed"
+	quest.31E8BD508D1CE9BC.title: "Blue-Ringed Deerling"
+	quest.31E8BD508D1CE9BC.quest_subtitle: "Entity 201"
+	quest.31E8BD508D1CE9BC.quest_desc: ["&6&lWhen you meet it&r", "- Shy; it hides when it sees you. Keep your distance and zoom in for the photo.", "- Glows when someone comes near.", "", "&a&lFound on&r", "- Level 33"]
+	task.4791AE0CF7A24829.title: "Photographed"
+	quest.449F63E9074D98A1.title: "Bident"
+	quest.449F63E9074D98A1.quest_subtitle: "Entity 202"
+	quest.449F63E9074D98A1.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Charges in a straight line. Sidestep; do not back up.", "- Throws things at you.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 466"]
+	task.7F4B9FD28CEB7F78.title: "Photographed"
+	quest.3ABCC882B67516BC.title: "Tagalong"
+	quest.3ABCC882B67516BC.quest_subtitle: "Entity 204"
+	quest.3ABCC882B67516BC.quest_desc: ["&6&lWhen you meet it&r", "- Follows at a distance and never attacks, but your sanity drains near it.", "- Goes about in disguise. &eA camera is not fooled by it.&r", "", "&a&lFound on&r", "- Level 1"]
+	task.3F2AD21F6F1C7FEC.title: "Photographed"
+	quest.71FD5584634E1935.title: "Will o' Wave"
+	quest.71FD5584634E1935.quest_subtitle: "Entity 207"
+	quest.71FD5584634E1935.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Right-click and it leads you to a chest.", "- Offers to lead the way when it sees you.", "", "&a&lFound on&r", "- Level 422"]
+	task.12766F748C860703.title: "Photographed"
+	quest.6B58125D2FC9C0F5.title: "Imposter"
+	quest.6B58125D2FC9C0F5.quest_subtitle: "Entity 210"
+	quest.6B58125D2FC9C0F5.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Goes about in disguise. &eA camera is not fooled by it.&r", "", "&a&lFound on&r", "- Level 1, 11"]
+	task.4FC3B962EDCFBD42.title: "Photographed"
+	quest.1B531591CA8D4C9B.title: "Bronze Builder"
+	quest.1B531591CA8D4C9B.quest_subtitle: "Entity 215"
+	quest.1B531591CA8D4C9B.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Gives you one thing a day.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.1E5F064B838AB52E.title: "Photographed"
+	quest.05BAB7563C85443B.title: "Petrified Subject"
+	quest.05BAB7563C85443B.quest_subtitle: "Entity 216"
+	quest.05BAB7563C85443B.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- Your sanity recovers beside it.", "", "&a&lFound on&r", "- Level 1, 11"]
+	task.64DBF8339EB3C1B4.title: "Photographed"
+	quest.31507A458AC51965.title: "The Catmaster"
+	quest.31507A458AC51965.quest_subtitle: "Entity 220"
+	quest.31507A458AC51965.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Feed it any food and it becomes a friend.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.0F6B88959E2B2A36.title: "Photographed"
+	quest.23C981D473C695B4.title: "Soulsucker"
+	quest.23C981D473C695B4.quest_subtitle: "Entity 222"
+	quest.23C981D473C695B4.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Screams when it spots you; every hostile nearby comes.", "- Its hits cost sanity.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.65DDA12730B0315C.title: "Photographed"
+	quest.24068D42AF8C14B0.title: "Lawcrow"
+	quest.24068D42AF8C14B0.quest_subtitle: "Entity 226"
+	quest.24068D42AF8C14B0.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- It comes for those who have hurt harmless entities.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.056AB29B247BD58B.title: "Photographed"
+	quest.7C1B95A9D2241AE6.title: "Model Fighter"
+	quest.7C1B95A9D2241AE6.quest_subtitle: "Entity 227"
+	quest.7C1B95A9D2241AE6.quest_desc: ["&6&lWhen you meet it&r", "- Comes as a small group. Fall back to a narrow spot and face them one by one.", "- Attacks from range. Get behind something.", "", "&a&lFound on&r", "- Level 197, 277"]
+	task.6E4A7A4B0AEA3329.title: "Photographed"
+	quest.70DFFD26F8FB67B1.title: "Bagger"
+	quest.70DFFD26F8FB67B1.quest_subtitle: "Entity 230"
+	quest.70DFFD26F8FB67B1.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "", "&a&lFound on&r", "- Level 230"]
+	task.5B50E154D4A5B5B5.title: "Photographed"
+	quest.7A8D7CA911CF12B6.title: "Porter"
+	quest.7A8D7CA911CF12B6.quest_subtitle: "Entity 231"
+	quest.7A8D7CA911CF12B6.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Throws things at you.", "- Takes a lot of punishment.", "", "&a&lFound on&r", "- Level 230, 902"]
+	task.2651F61DF8370137.title: "Photographed"
+	quest.18B94EA0DF20BDC5.title: "Drowner"
+	quest.18B94EA0DF20BDC5.quest_subtitle: "Entity 232"
+	quest.18B94EA0DF20BDC5.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Much faster in water, and it drowns what it catches. Stay away from the shore.", "", "&a&lFound on&r", "- Level 34, 43, 230"]
+	task.6439613E93FE6130.title: "Photographed"
+	quest.728BCA8E5A9A008E.title: "Meaningless Opposition"
+	quest.728BCA8E5A9A008E.quest_subtitle: "Entity 234"
+	quest.728BCA8E5A9A008E.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Goes about in disguise. &eA camera is not fooled by it.&r", "", "&a&lFound on&r", "- Level 218, 831"]
+	task.3670F585294FB58D.title: "Photographed"
+	quest.3BEFEFAA880A81B4.title: "Wheelfolk"
+	quest.3BEFEFAA880A81B4.quest_subtitle: "Entity 250"
+	quest.3BEFEFAA880A81B4.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- You can ride it. Right-click.", "- Right-click it when hurt and it heals you.", "", "&a&lFound on&r", "- Level 216"]
+	task.4DF3751DC5454C8E.title: "Photographed"
+	quest.4C48BF9285E33D59.title: "Volare"
+	quest.4C48BF9285E33D59.quest_subtitle: "Entity 283"
+	quest.4C48BF9285E33D59.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "", "&a&lFound on&r", "- Level 7, 29"]
+	task.345F87CBE5F2FD10.title: "Photographed"
+	quest.58FCB698630FFD19.title: "The Kraken"
+	quest.58FCB698630FFD19.quest_subtitle: "Entity 299"
+	quest.58FCB698630FFD19.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 29"]
+	task.6961AD175E27C488.title: "Photographed"
+	quest.65D883ECA5A162BA.title: "Hearsefly"
+	quest.65D883ECA5A162BA.quest_subtitle: "Entity 315"
+	quest.65D883ECA5A162BA.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Burning hot. Stand too close and you catch fire.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.3378F802BE9F1239.title: "Photographed"
+	quest.0661BC2582BE80C1.title: "Cuddlemare"
+	quest.0661BC2582BE80C1.quest_subtitle: "Entity 326"
+	quest.0661BC2582BE80C1.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Long arms. It can drag you in from several blocks away.", "", "&a&lFound on&r", "- Level 33, 151"]
+	task.6158F69DFEA3FF49.title: "Photographed"
+	quest.7B4DCFF55DFA1F01.title: "Constructor"
+	quest.7B4DCFF55DFA1F01.quest_subtitle: "Entity 332"
+	quest.7B4DCFF55DFA1F01.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Gives you one thing a day.", "", "&a&lFound on&r", "- Level 11"]
+	task.7953B7E437C491F6.title: "Photographed"
+	quest.1ECEDB744CC24D03.title: "The Moon Hare"
+	quest.1ECEDB744CC24D03.quest_subtitle: "Entity 346"
+	quest.1ECEDB744CC24D03.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Your sanity recovers beside it.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.462EA38F00F52A3A.title: "Photographed"
+	quest.2212B51BBB16B971.title: "Sightless Seer"
+	quest.2212B51BBB16B971.quest_subtitle: "Entity 365"
+	quest.2212B51BBB16B971.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Do not hit it with metal or you get a shock.", "", "&a&lFound on&r", "- Level 234, 365"]
+	task.28C666D46A3CA56B.title: "Photographed"
+	quest.5D5B7F7514C8190E.title: "Administrative Sentinel"
+	quest.5D5B7F7514C8190E.quest_subtitle: "Entity 380"
+	quest.5D5B7F7514C8190E.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Ordinary hits barely hurt it.", "- It comes for those who have hurt harmless entities.", "", "&a&lFound on&r", "- Level 214, 216, 600, 678, 812, 910"]
+	task.0CC5EB767A2E7F78.title: "Photographed"
+	quest.084A5A1111DC9513.title: "The Wild Hunt"
+	quest.084A5A1111DC9513.quest_subtitle: "Entity 398"
+	quest.084A5A1111DC9513.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Howls when it spots you and calls its own kind.", "- Charges in a straight line. Sidestep; do not back up.", "", "&a&lFound on&r", "- Level 398"]
+	task.0D7B005395DAE9B9.title: "Photographed"
+	quest.2890A6EFC85B39C0.title: "The Historian"
+	quest.2890A6EFC85B39C0.quest_subtitle: "Entity 440"
+	quest.2890A6EFC85B39C0.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Do not look it in the eye.", "- Its hits blind you.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 718"]
+	task.482FC361B711854F.title: "Photographed"
+	quest.044184F864D13CEB.title: "Frost Boar"
+	quest.044184F864D13CEB.quest_subtitle: "Entity 456"
+	quest.044184F864D13CEB.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Charges in a straight line. Sidestep; do not back up.", "", "&a&lFound on&r", "- Level 859"]
+	task.219D598C77F87F66.title: "Photographed"
+	quest.5A814C9CF1727764.title: "Staffer"
+	quest.5A814C9CF1727764.quest_subtitle: "Entity 467"
+	quest.5A814C9CF1727764.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "", "&a&lFound on&r", "- Level 70"]
+	task.364E1EC96A4289A3.title: "Photographed"
+	quest.21618E0EDD042E12.title: "A Molting Gentleman"
+	quest.21618E0EDD042E12.quest_subtitle: "Entity 471"
+	quest.21618E0EDD042E12.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Your sanity recovers beside it.", "- Right-click it when hurt and it heals you.", "- Gives you one thing a day.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.210B6AFB97D58D94.title: "Photographed"
+	quest.4B529FB9E6F681A2.title: "Volts"
+	quest.4B529FB9E6F681A2.quest_subtitle: "Entity 503"
+	quest.4B529FB9E6F681A2.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Attacks from range. Get behind something.", "- Ordinary hits barely hurt it.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.28F7D10CA8C3C4F8.title: "Photographed"
+	quest.4FEE23FEF55B12FB.title: "The Lonely Scarecrow"
+	quest.4FEE23FEF55B12FB.quest_subtitle: "Entity 555"
+	quest.4FEE23FEF55B12FB.quest_desc: ["&6&lWhen you meet it&r", "- Does not move while watched and closes in when you look away. Keep looking and walk backwards.", "- Other hostiles fear it. Standing beside it is safe.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 170"]
+	task.6DA68EF533A33088.title: "Photographed"
+	quest.0E3E28CDA5AD7520.title: "Saberzoa"
+	quest.0E3E28CDA5AD7520.quest_subtitle: "Entity 600"
+	quest.0E3E28CDA5AD7520.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Its hits poison you.", "", "&a&lFound on&r", "- Level 129, 544, 904"]
+	task.280A3AEB7714EEF5.title: "Photographed"
+	quest.7967C13456D8680F.title: "Solaris"
+	quest.7967C13456D8680F.quest_subtitle: "Entity 700"
+	quest.7967C13456D8680F.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Your sanity recovers beside it.", "- Burning hot. Stand too close and you catch fire.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 51, 78, 217, 599"]
+	task.6459C18DE39481AE.title: "Photographed"
+	quest.5C2CF1CB5B4A0B07.title: "Justice"
+	quest.5C2CF1CB5B4A0B07.quest_subtitle: "Entity 740"
+	quest.5C2CF1CB5B4A0B07.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- It comes for those who have hurt harmless entities.", "- Ordinary hits barely hurt it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 11, 230"]
+	task.1929B32F09966EB1.title: "Photographed"
+	quest.724D3DA4833D8514.title: "Junkhunk"
+	quest.724D3DA4833D8514.quest_subtitle: "Entity 776"
+	quest.724D3DA4833D8514.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Charges in a straight line. Sidestep; do not back up.", "- Takes a lot of punishment.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.60C73D41D0DA8C89.title: "Photographed"
+	quest.7B6E6041F4C01333.title: "Necromobile"
+	quest.7B6E6041F4C01333.quest_subtitle: "Entity 777"
+	quest.7B6E6041F4C01333.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Charges in a straight line. Sidestep; do not back up.", "- Takes a lot of punishment.", "- Its hits darken your sight.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.7BEBC6917F7871AF.title: "Photographed"
+	quest.72644E31BBF8C014.title: "Chef"
+	quest.72644E31BBF8C014.quest_subtitle: "Entity 800"
+	quest.72644E31BBF8C014.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Its hits leave you weak and starving.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 5"]
+	task.469B655708014C41.title: "Photographed"
+	quest.05BA39D2BD8A516B.title: "Uneasy Rider"
+	quest.05BA39D2BD8A516B.quest_subtitle: "Entity 888"
+	quest.05BA39D2BD8A516B.quest_desc: ["&6&lWhen you meet it&r", "- Shy; it hides when it sees you. Keep your distance and zoom in for the photo.", "- Do not look it in the eye.", "- Only one to a level.", "", "&a&lFound on&r", "- The records do not say where it lives."]
+	task.784465184CAC6540.title: "Photographed"
+	quest.7EE2D08288F9AD0E.title: "What Hides in Level 9"
+	quest.7EE2D08288F9AD0E.quest_subtitle: "Entity 900"
+	quest.7EE2D08288F9AD0E.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 9"]
+	task.68C3E683D2F8F56A.title: "Photographed"
+	quest.50CC8329147416A4.title: "The God on Level 532"
+	quest.50CC8329147416A4.quest_subtitle: "Entity 987"
+	quest.50CC8329147416A4.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "- Your sanity drains near it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 532"]
+	task.3DB5CCB5926818DC.title: "Photographed"
+	quest.144337BC1496BA8F.title: "The Thing on Level 7"
+	quest.144337BC1496BA8F.quest_subtitle: "Unnumbered"
+	quest.144337BC1496BA8F.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 7"]
+	task.245C350D6A172D81.title: "Photographed"
+	quest.528F7ECC4CED43DE.title: "Moon Mite"
+	quest.528F7ECC4CED43DE.quest_subtitle: "Unnumbered"
+	quest.528F7ECC4CED43DE.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "", "&a&lFound on&r", "- Level 24"]
+	task.224CD6B8FD963914.title: "Photographed"
+	quest.322360295BA7C2ED.title: "Memory Lurker"
+	quest.322360295BA7C2ED.quest_subtitle: "Unnumbered"
+	quest.322360295BA7C2ED.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Long arms. It can drag you in from several blocks away.", "- Its hits make you forget: you lose one level.", "- Its hits leave you dazed.", "- Your sanity drains near it.", "", "&a&lFound on&r", "- Level 30"]
+	task.2B1169D073DA5F8B.title: "Photographed"
+	quest.197FC83370027C4A.title: "The Coach"
+	quest.197FC83370027C4A.quest_subtitle: "Unnumbered"
+	quest.197FC83370027C4A.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 31"]
+	task.32D511B2E740AFA0.title: "Photographed"
+	quest.476B14A19F55E132.title: "The Skeleton Queen"
+	quest.476B14A19F55E132.quest_subtitle: "Unnumbered"
+	quest.476B14A19F55E132.quest_desc: ["&6&lWhen you meet it&r", "- Follows at a distance and never attacks, but your sanity drains near it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 32"]
+	task.2A8AE54F20C2311C.title: "Photographed"
+	quest.579D6B4B880312C3.title: "Pat"
+	quest.579D6B4B880312C3.quest_subtitle: "Unnumbered"
+	quest.579D6B4B880312C3.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 40"]
+	task.7EE700F9AA5655FF.title: "Photographed"
+	quest.225457C60B3EE6F5.title: "Collagen Leviathan"
+	quest.225457C60B3EE6F5.quest_subtitle: "Unnumbered"
+	quest.225457C60B3EE6F5.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "", "&a&lFound on&r", "- Level 41"]
+	task.45B9EE7765AB0ECD.title: "Photographed"
+	quest.35B0F3A4AEF7D0D9.title: "Sand Spirit"
+	quest.35B0F3A4AEF7D0D9.quest_subtitle: "Unnumbered"
+	quest.35B0F3A4AEF7D0D9.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Its hits blind you.", "", "&a&lFound on&r", "- Level 46"]
+	task.36FA9A088A8AAEAB.title: "Photographed"
+	quest.379108B038CD68F4.title: "Scout Wolf"
+	quest.379108B038CD68F4.quest_subtitle: "Unnumbered"
+	quest.379108B038CD68F4.quest_desc: ["&6&lWhen you meet it&r", "- Follows at a distance and never attacks, but your sanity drains near it.", "", "&a&lFound on&r", "- Level 47"]
+	task.6FA37430BDDA5245.title: "Photographed"
+	quest.0002D53901955C7F.title: "The Painter"
+	quest.0002D53901955C7F.quest_subtitle: "Unnumbered"
+	quest.0002D53901955C7F.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Gives you one thing a day.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 57"]
+	task.5E4829893AF82AAF.title: "Photographed"
+	quest.3593973ED6D8378E.title: "Caddy"
+	quest.3593973ED6D8378E.quest_subtitle: "Unnumbered"
+	quest.3593973ED6D8378E.quest_desc: ["&6&lWhen you meet it&r", "- Shy; it hides when it sees you. Keep your distance and zoom in for the photo.", "", "&a&lFound on&r", "- Level 61"]
+	task.6352466299C022E8.title: "Photographed"
+	quest.2502BE327084D108.title: "Lurker"
+	quest.2502BE327084D108.quest_subtitle: "Unnumbered"
+	quest.2502BE327084D108.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Afraid of light. Hold a light and look at it, and it runs.", "- Climbs walls, so high ground will not help.", "", "&a&lFound on&r", "- Level 64"]
+	task.0BE3481732645231.title: "Photographed"
+	quest.364DA92B5857BE39.title: "Blood Centipede"
+	quest.364DA92B5857BE39.quest_subtitle: "Unnumbered"
+	quest.364DA92B5857BE39.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "", "&a&lFound on&r", "- Level 65"]
+	task.46931575A46F8699.title: "Photographed"
+	quest.4CF27CFD2750BC91.title: "Nguithr'xurh Queen"
+	quest.4CF27CFD2750BC91.quest_subtitle: "Unnumbered"
+	quest.4CF27CFD2750BC91.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 77"]
+	task.28CB20DB2D6899E4.title: "Photographed"
+	quest.73301A9A139E4E50.title: "Resident"
+	quest.73301A9A139E4E50.quest_subtitle: "Unnumbered"
+	quest.73301A9A139E4E50.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "", "&a&lFound on&r", "- Level 80"]
+	task.22B7ADD78F378B62.title: "Photographed"
+	quest.2C0311652E8FEA97.title: "Robot Pet"
+	quest.2C0311652E8FEA97.quest_subtitle: "Unnumbered"
+	quest.2C0311652E8FEA97.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Howls when it spots you and calls its own kind.", "", "&a&lFound on&r", "- Level 85"]
+	task.09C05C292673CEB3.title: "Photographed"
+	quest.333BE93959FEC2B7.title: "Ghoul"
+	quest.333BE93959FEC2B7.quest_subtitle: "Unnumbered"
+	quest.333BE93959FEC2B7.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Rooted to the spot; it cannot chase you.", "- Its hits slow you.", "", "&a&lFound on&r", "- Level 97"]
+	task.4F664323930C8E69.title: "Photographed"
+	quest.02738DBAB8C5F5DE.title: "Unfocused Guest"
+	quest.02738DBAB8C5F5DE.quest_subtitle: "Unnumbered"
+	quest.02738DBAB8C5F5DE.quest_desc: ["&6&lWhen you meet it&r", "- Does not move.", "", "&a&lFound on&r", "- Level 98"]
+	task.076698B8532AE8B7.title: "Photographed"
+	quest.5896211E2CA7FAF8.title: "Ghoultown Local"
+	quest.5896211E2CA7FAF8.quest_subtitle: "Unnumbered"
+	quest.5896211E2CA7FAF8.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Trades with you.", "", "&a&lFound on&r", "- Level 99"]
+	task.3AD73ED629084EE9.title: "Photographed"
+	quest.78491C963DE76BF8.title: "Tiny"
+	quest.78491C963DE76BF8.quest_subtitle: "Unnumbered"
+	quest.78491C963DE76BF8.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 7"]
+	task.32AAFD1F48EB3073.title: "Photographed"
+	quest.4832EF870CA32512.title: "Violet-Eyed"
+	quest.4832EF870CA32512.quest_subtitle: "Unnumbered"
+	quest.4832EF870CA32512.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "", "&a&lFound on&r", "- Level 121"]
+	task.55D6CAA871D58D08.title: "Photographed"
+	quest.1CADF0DB8FC0A61F.title: "Leap Goose"
+	quest.1CADF0DB8FC0A61F.quest_subtitle: "Unnumbered"
+	quest.1CADF0DB8FC0A61F.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Leaps high.", "", "&a&lFound on&r", "- Level 121"]
+	task.2F353A12C9338AC2.title: "Photographed"
+	quest.75B16FA419A59F77.title: "Belle"
+	quest.75B16FA419A59F77.quest_subtitle: "Unnumbered"
+	quest.75B16FA419A59F77.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 32"]
+	task.5610499E4991D032.title: "Photographed"
+	quest.4860CE0AFAB4224A.title: "Effulgentine"
+	quest.4860CE0AFAB4224A.quest_subtitle: "Unnumbered"
+	quest.4860CE0AFAB4224A.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "- Its eye casts a beam. Two seconds in it and it attacks; step out and you are safe.", "", "&a&lFound on&r", "- Level 144"]
+	task.1566E6D6639931AE.title: "Photographed"
+	quest.1AB18DB363C3075C.title: "Effulgentine (Dark)"
+	quest.1AB18DB363C3075C.quest_subtitle: "Unnumbered"
+	quest.1AB18DB363C3075C.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Screams when it spots you; every hostile nearby comes.", "", "&a&lFound on&r", "- Level 144"]
+	task.2554F3A11281D8E4.title: "Photographed"
+	quest.0E47D836AC4411E4.title: "The Muralist"
+	quest.0E47D836AC4411E4.quest_subtitle: "Unnumbered"
+	quest.0E47D836AC4411E4.quest_desc: ["&6&lWhen you meet it&r", "- Friendly. Walk up and right-click it.", "- Only one to a level.", "", "&a&lFound on&r", "- Level 57"]
+	task.28BC3B91A578E171.title: "Photographed"
+	quest.0049E8DE5C2CE31B.title: "Chessfolk"
+	quest.0049E8DE5C2CE31B.quest_subtitle: "Unnumbered"
+	quest.0049E8DE5C2CE31B.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "", "&a&lFound on&r", "- Level 157"]
+	task.1F933604C7C36995.title: "Photographed"
+	quest.3ABBB1F753B47039.title: "Greenskeeper"
+	quest.3ABBB1F753B47039.quest_subtitle: "Unnumbered"
+	quest.3ABBB1F753B47039.quest_desc: ["&6&lWhen you meet it&r", "- Just wanders about. It runs if hurt.", "", "&a&lFound on&r", "- Level 61"]
+	task.273D83EA1DA7DBA2.title: "Photographed"
+	quest.4A7AFB9E8FAA7097.title: "Hay-Stack"
+	quest.4A7AFB9E8FAA7097.quest_subtitle: "Unnumbered"
+	quest.4A7AFB9E8FAA7097.quest_desc: ["&6&lWhen you meet it&r", "- Follows at a distance and never attacks, but your sanity drains near it.", "", "&a&lFound on&r", "- Level 187"]
+	task.589B6E36854A2560.title: "Photographed"
+	quest.56E67B8A6F1F6B32.title: "The Writer"
+	quest.56E67B8A6F1F6B32.quest_subtitle: "Unnumbered"
+	quest.56E67B8A6F1F6B32.quest_desc: ["&6&lWhen you meet it&r", "- Follows at a distance and never attacks, but your sanity drains near it.", "", "&a&lFound on&r", "- Level 202"]
+	task.1078FEB0ECB64E0A.title: "Photographed"
+	quest.5885C5316136FD51.title: "Corroded"
+	quest.5885C5316136FD51.quest_subtitle: "Unnumbered"
+	quest.5885C5316136FD51.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Its hits leave you weak and starving.", "- Its hits poison you.", "", "&a&lFound on&r", "- Level 215"]
+	task.3A6C27AE27CEC4A6.title: "Photographed"
+	quest.2F8E42A80BCD0F93.title: "Mimeform"
+	quest.2F8E42A80BCD0F93.quest_subtitle: "Unnumbered"
+	quest.2F8E42A80BCD0F93.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- Goes about in disguise. &eA camera is not fooled by it.&r", "", "&a&lFound on&r", "- Level 234"]
+	task.06FB6BCEE84BD07D.title: "Photographed"
+	quest.67C6583526494C19.title: "Gardener"
+	quest.67C6583526494C19.quest_subtitle: "Unnumbered"
+	quest.67C6583526494C19.quest_desc: ["&6&lWhen you meet it&r", "- Leaves you alone unless you hit it first.", "", "&a&lFound on&r", "- Level 247"]
+	task.44FFF962CF9ED8C2.title: "Photographed"
+	quest.140EDF1305953D34.title: "Child Faceling"
+	quest.140EDF1305953D34.quest_subtitle: "Unnumbered"
+	quest.140EDF1305953D34.quest_desc: ["&6&lWhen you meet it&r", "- Sits perfectly still until you are close, then lunges. Give it room.", "- Hunts by sound. Sneaking is silent, and a thrown item leads it away.", "- Hit one and all of them join in.", "", "&a&lFound on&r", "- Level 253"]
+	task.0B2A45EE4F2F42A4.title: "Photographed"
+	quest.247807B4FCD6156E.title: "Chaser"
+	quest.247807B4FCD6156E.quest_subtitle: "Unnumbered"
+	quest.247807B4FCD6156E.quest_desc: ["&6&lWhen you meet it&r", "- Chases on sight. Shut doors, turn corners and stay out of dead ends.", "- When you stop, it stops.", "", "&a&lFound on&r", "- Level 280"]
+	task.69D0C7928C554A0D.title: "Photographed"
+	quest.553F4E56AFB26946.title: "\"Child\""
+	quest.553F4E56AFB26946.quest_subtitle: "Unnumbered"
+	quest.553F4E56AFB26946.quest_desc: ["&6&lWhen you meet it&r", "- Does not move while watched and closes in when you look away. Keep looking and walk backwards.", "- Calls to you with a human voice from out of sight. Do not go to it.", "", "&a&lFound on&r", "- Level 298"]
+	task.74492A1A102D2C33.title: "Photographed"
 	quest.234BF76DC230C876.title: "Someone Was Here Before You"
 	quest.234BF76DC230C876.quest_subtitle: "Pick up the first page."
 	quest.234BF76DC230C876.quest_desc: ["After you have seen &etwo different levels&r you will hear paper fall nearby. Look for a faint sparkle on the floor.", "", "You may ignore it. If you do, this story will leave you alone.", "", "&8Page two of your handbook always shows the next step.&r"]
@@ -118,13 +963,17 @@
 	quest.1538DF671EB608EC.quest_subtitle: "Build the Exit Locator."
 	quest.1538DF671EB608EC.quest_desc: ["Study &e3&r different things. Your flashlight, a battery and almond water all count.", "It points to the nearest exit, and it will be useful on every level from now on."]
 	task.34D175BF6786DA4A.title: "Build the Exit Locator."
+	quest.5DA2EF1BA010DB28.title: "Photographs Do Not Play Along"
+	quest.5DA2EF1BA010DB28.quest_subtitle: "Take your first photograph."
+	quest.5DA2EF1BA010DB28.quest_desc: ["Camera: &ethree iron ingots, a glass bottle, a battery and a button&r.", "Film: &ean iron nugget, paper, bone meal and coal&r. &eIn your inventory, pick up the film and right-click the camera&r to load it.", "", "Right-click to raise the camera, and again to press the shutter.", "&aThe first photo of every level and of every kind of entity counts as one piece of evidence&r; no developing needed. The later devices need evidence.", "", "Entities you catch appear on the Entity Files page, with advice on how to deal with them."]
+	task.17E815CF5A046AF5.title: "Take your first photograph."
 	quest.1A87A8EC9646A593.title: "Hidden Paper"
 	quest.1A87A8EC9646A593.quest_subtitle: "Find page two with the locator."
 	quest.1A87A8EC9646A593.quest_desc: ["Once you have seen &e4&r levels the locator starts clicking. Use it and follow the arrow."]
 	task.31102A6661604CAC.title: "Find page two with the locator."
 	quest.62036D443E6BBE9B.title: "They Hate Being Seen"
 	quest.62036D443E6BBE9B.quest_subtitle: "Build the Flash Unit."
-	quest.62036D443E6BBE9B.quest_desc: ["Study &e5&r different things.", "It harms nothing. It only stops them for five seconds, which is enough to walk away."]
+	quest.62036D443E6BBE9B.quest_desc: ["Study &e5&r different things and take &e2&r pieces of evidence.", "It harms nothing. It only stops them for five seconds, which is enough to walk away."]
 	task.2E92A63CB7F50A2D.title: "Build the Flash Unit."
 	quest.7E30AFB9811D6C00.title: "It Knows That I Know"
 	quest.7E30AFB9811D6C00.quest_subtitle: "Find page three."
@@ -140,7 +989,7 @@
 	task.19085E8428A1AF07.title: "Find page four."
 	quest.5843F800EE02A568.title: "Pin Down One Small Piece"
 	quest.5843F800EE02A568.quest_subtitle: "Build the Reality Anchor."
-	quest.5843F800EE02A568.quest_desc: ["Study &e7&r different things.", "For five minutes your sanity does not drain and it cannot see you."]
+	quest.5843F800EE02A568.quest_desc: ["Study &e7&r different things and take &e5&r pieces of evidence.", "For five minutes your sanity does not drain and it cannot see you."]
 	task.479A38A060D53F1D.title: "Build the Reality Anchor."
 	quest.62AAD307E648588E.title: "Familiar Handwriting"
 	quest.62AAD307E648588E.quest_subtitle: "Find page five."
@@ -148,7 +997,7 @@
 	task.6C416E0BC3DE2F98.title: "Find page five."
 	quest.040788625A95E1C7.title: "An Empty Frame"
 	quest.040788625A95E1C7.quest_subtitle: "Build the Folding Door Frame."
-	quest.040788625A95E1C7.quest_desc: ["Study &e9&r different things. This is the last device."]
+	quest.040788625A95E1C7.quest_desc: ["Study &e9&r different things and take &e8&r pieces of evidence. This is the last device."]
 	task.4D10E36EA26C5215.title: "Build the Folding Door Frame."
 	quest.443AA692FCC7D3CA.title: "The Will of the Backrooms"
 	quest.443AA692FCC7D3CA.quest_subtitle: "Make it close its eye."

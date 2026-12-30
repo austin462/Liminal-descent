@@ -3,6 +3,7 @@ package dev.backrooms.client;
 import dev.backrooms.net.BuildPayload;
 import dev.backrooms.net.DeskPayload;
 import dev.backrooms.obj.Obj;
+import dev.backrooms.story.Photos;
 import dev.backrooms.story.Story;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
@@ -31,7 +32,7 @@ public final class DeskScreen extends Screen {
     private int have(Story.Need n) { return minecraft.player.getInventory().countItem(Obj.item(n.item())); }
 
     private boolean ready(Story.Device v) {
-        if (d.pages() < v.page() || d.studied() < v.studied()) return false;
+        if (d.pages() < v.page() || d.studied() < v.studied() || d.photos() < Photos.need(v)) return false;
         if (minecraft.player.getAbilities().instabuild) return true;
         for (var n : v.needs()) if (have(n) < n.n()) return false;
         return true;
@@ -52,7 +53,7 @@ public final class DeskScreen extends Screen {
     public void render(GuiGraphics g, int mx, int my, float pt) {
         super.render(g, mx, my, pt);
         g.drawString(font, title.copy().withStyle(ChatFormatting.BOLD), x0 + 10, y0 + 7, TEXT, false);
-        Component n = t("studied", d.studied());
+        Component n = Photos.on() ? t("studied.photos", d.studied(), d.photos()) : t("studied", d.studied());
         g.drawString(font, n, x0 + W - 10 - font.width(n), y0 + 7, GOOD, false);
         g.drawString(font, t("how"), x0 + 10, y0 + 19, DIM, false);
         ItemStack tip = ItemStack.EMPTY;
@@ -71,6 +72,7 @@ public final class DeskScreen extends Screen {
             if (over(mx, my, x0 + 13, y + 10, 16, 16)) tip = out;
             Component st = t("need", Math.min(d.studied(), v.studied()), v.studied());
             g.drawString(font, st, x0 + 38, y + 14, d.studied() >= v.studied() ? GOOD : BAD, false);
+            if (Photos.need(v) > 0) g.drawString(font, t("photos", Math.min(d.photos(), Photos.need(v)), Photos.need(v)), x0 + 46 + font.width(st), y + 14, d.photos() >= Photos.need(v) ? GOOD : BAD, false);
             int x = x0 + 38;
             for (var m : v.needs()) {
                 ItemStack s = Obj.stack(m.item(), 1);

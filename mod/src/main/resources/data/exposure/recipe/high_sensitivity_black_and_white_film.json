@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "exposure:black_and_white_film"
+    },
+    {
+      "item": "backrooms:battery"
+    }
+  ],
+  "result": {
+    "id": "exposure:high_sensitivity_black_and_white_film",
+    "count": 1
+  }
+}

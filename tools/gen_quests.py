@@ -19,6 +19,7 @@ from opencc import OpenCC
 import cards
 import gen_quest_art
 from options_def import OPTIONS
+import entity_tips
 from story_def import QUESTS as STORY
 from objects_def import M, O, PLACES, RECIPES, SHOPS
 
@@ -507,14 +508,53 @@ def chapter_file(fname, cid, icon, order, quests, group="", quiet=False, image=N
 
 # 任務送的東西：(物品, 數量)
 GIFTS = {"st:welcome": [("minecraft:bread", 16), ("minecraft:torch", 32), ("backrooms:flashlight", 1), ("backrooms:battery", 2)],
-         "st:enter": [("backrooms:almond_water", 3)]}
+         "st:enter": [("backrooms:almond_water", 3)],
+         "ev:1": [("exposure:black_and_white_film", 1)], "ev:5": [("exposure:black_and_white_film", 3), ("backrooms:battery", 2)], "ev:15": [("minecraft:spyglass", 1), ("minecraft:redstone_lamp", 1)],
+         "ev:30": [("exposure:color_film", 3), ("backrooms:almond_water", 4)], "ev:60": [("exposure:album", 1), ("exposure:high_sensitivity_color_film", 3)]}
+
+
+# 實體檔案：上面一排是證據的里程碑與相機說明，下面是拍到的實體（拍到才看得見）
+EV = [   # (key, x, 圖示, 任務, 前置, 中, 英)
+    ("1", 0, "exposure:camera", ("adv", "evidence_1"), None,
+     ("第一份證據", "隨便拍一張。", ["每一層、每一種實體，&a第一次拍到都算一份證據&r。底片不必沖洗。", "", "・裝底片：在背包裡拿起底片，對著相機按右鍵。或是拿著相機&e潛行＋右鍵&r打開相機，還能換鏡頭、濾鏡和閃光燈（紅石燈）。", "・舉起相機時用滾輪拉近。", "・太遠、隔著牆或還躲在地底下的，拍不到。", "・會偽裝的實體騙不過相機。看到可疑的人就拍一張。"]),
+     ("First Evidence", "Take any photo.", ["The first photo of &aevery level and every kind of entity&r counts as evidence. The film does not have to be developed.", "", "- To load film, pick it up in your inventory and right-click the camera. Or &esneak + right-click&r with the camera to open it, also for a lens, a filter or a flash (redstone lamp).", "- Scroll to zoom while the camera is raised.", "- Things too far away, behind walls or under the ground do not show.", "- Entities in disguise cannot fool a camera. If someone looks wrong, take a photo."])),
+    ("5", 3, "exposure:black_and_white_film", ("adv", "evidence_5"), "1",
+     ("M.E.G. 收到了", "五份證據。", ["「繼續拍。底片我們出。」"]), ("M.E.G. Received Them", "Five pieces of evidence.", ["\"Keep going. The film is on us.\""])),
+    ("15", 6, "minecraft:spyglass", ("adv", "evidence_15"), "5",
+     ("長鏡頭", "十五份證據。", ["「有些東西不要靠近拍。附上望遠鏡，裝在相機上當鏡頭。」"]), ("Long Lens", "Fifteen pieces of evidence.", ["\"Some things are best taken from afar. Spyglass enclosed; fit it to the camera as a lens.\""])),
+    ("30", 9, "exposure:color_film", ("adv", "evidence_30"), "15",
+     ("彩色的後室", "三十份證據。", ["「有人說那裡只有一種黃。請證明給他看。」"]), ("The Backrooms in Colour", "Thirty pieces of evidence.", ["\"Someone here says it is all one shade of yellow. Prove them wrong.\""])),
+    ("60", 12, "exposure:album", ("adv", "evidence_60"), "30",
+     ("一整本", "六十份證據。", ["「我們多印了一本。封面上寫你的名字。」"]), ("A Whole Book of It", "Sixty pieces of evidence.", ["\"We printed a second copy. It has your name on the cover.\""])),
+    ("print", 15, "exposure:photograph", ("item", "exposure:photograph"), "1",
+     ("把照片洗出來", "想掛在家裡再做。", ["主線不需要這一步。", "", "・拍完的底片加&e一瓶水或一瓶杏仁水&r合成，就是沖好的底片（彩色的再加一個紅石）。", "・做一台&e影印台&r，放進底片、紙和染料。黑色用煤炭；彩色還要銅錠、紅石和糖。", "・照片可以放進相框掛起來，或收進相簿。"]),
+     ("Print a Photo", "Only if you want one on your wall.", ["The story does not need this.", "", "- Craft used film with &ea bottle of water or almond water&r to develop it (add redstone for colour film).", "- Build a &eLightroom&r and put in the film, paper and dyes. Coal works as black; colour also needs copper ingots, redstone and sugar.", "- Hang the photo in a frame or keep it in an album."])),
+]
+
+
+def entity_quests():
+    """(key, 圖示 snbt, 任務, 文字)"""
+    here = os.path.dirname(os.path.abspath(__file__))
+    ents = json.load(open(os.path.join(here, "..", "mod", "src", "main", "resources", "backrooms_entities.json"), encoding="utf-8"))
+    names = {k: json.load(open(os.path.join(here, "..", "mod", "src", "main", "resources", "assets", "backrooms", "lang", k + ".json"), encoding="utf-8")) for k in ("zh_tw", "en_us")}
+    out = []
+    for e in sorted(ents, key=lambda e: e["n"]):
+        n = e["n"]
+        zh, en = entity_tips.lines(e)
+        (wz, we), num = entity_tips.where(e), f"Entity {n}" if n < 9000 else ("沒有編號", "Unnumbered")
+        nz, ne = (num, num) if isinstance(num, str) else num
+        t = text(names["zh_tw"][f"entity.backrooms.e_{n}"], nz, ["&6&l碰到牠的時候&r", *["・" + x for x in zh], "", "&a&l出沒&r", "・" + wz],
+                 names["en_us"][f"entity.backrooms.e_{n}"], ne, ["&6&lWhen you meet it&r", *["- " + x for x in en], "", "&a&lFound on&r", "- " + we])
+        out.append((f"en:{n}", f"e_{n}", f'{{ id: "{qid(f"task:en:{n}")}", type: "advancement", icon: {{ id: "exposure:camera" }}, advancement: "backrooms:photo/e_{n}", criterion: "" }}', t))
+    return out
 
 
 def quest_snbt(key, x, y, icon, task, shape, extra=(), xp=0, rewards=()):
+    icon = f'{{ id: "ftbquests:custom_icon", components: {{ "ftbquests:icon": "{icon[1:]}" }} }}' if icon[0] == "!" else f'{{ id: "{icon}" }}'
     rs = list(rewards) + ([f'{{ id: "{qid("reward:" + key)}", type: "xp", xp: {xp} }}'] if xp else [])
     rs += [f'{{ id: "{qid(f"reward:{key}:{i}")}", type: "item", item: {{ count: 1, id: "{i}" }}, count: {n} }}' for i, n in GIFTS.get(key, [])]
     reward = "\t\t\trewards: [" + (", ".join(rs) or " ") + "]"
-    lines = [f'\t\t\tid: "{qid("quest:" + key)}"', f'\t\t\ticon: {{ id: "{icon}" }}', f'\t\t\tshape: "{shape}"',
+    lines = [f'\t\t\tid: "{qid("quest:" + key)}"', f'\t\t\ticon: {icon}', f'\t\t\tshape: "{shape}"',
              f"\t\t\tx: {x}d", f"\t\t\ty: {y}d", *extra, f"\t\t\ttasks: [{task}]", reward]
     return "\t\t{\n" + "\n".join(lines) + "\n\t\t}"
 
@@ -627,7 +667,7 @@ def main():
 
     mn_id = qid("chapter:main")
     chapter_file("main", mn_id, "backrooms:torn_page", 1, [
-        quest_snbt("mn:" + k, x, y, icon, f'{{ id: "{qid("task:mn:" + k)}", type: "advancement", advancement: "backrooms:story/{adv}", criterion: "" }}',
+        quest_snbt("mn:" + k, x, y, icon, f'{{ id: "{qid("task:mn:" + k)}", type: "advancement", icon: {{ id: "{icon}" }}, advancement: "backrooms:story/{adv}", criterion: "" }}',
                    "hexagon" if size >= 2 else "rsquare",
                    [f"\t\t\tsize: {size}d", "\t\t\tmin_width: 260"] + ([f"\t\t\tdependencies: [{', '.join(chr(34) + qid('quest:mn:' + d) + chr(34) for d in deps)}]", "\t\t\thide_until_deps_complete: true" if k == "end" else "\t\t\thide_details_until_startable: true"] if deps else []), xp)
         for k, x, y, size, icon, adv, deps, xp, _, _ in STORY])
@@ -654,16 +694,24 @@ def main():
             k = f"op:{key}:{v}"
             ops.append(quest_snbt(k, i * g["dx"], r * g["dy"], icon, f'{{ id: "{qid("task:" + k)}", type: "checkmark" }}', "hexagon" if v == default else "circle", ["\t\t\tdisable_toast: true"],
                                   rewards=[f'{{ id: "{qid("reward:" + k)}", type: "command", auto: "invisible", command: "/backrooms option {key} {v}", permission_level: 2, silent: true }}']))
-    chapter_file("options", op_id, "minecraft:comparator", 5, ops, quiet=True, image="backrooms:textures/gui/quests/options.png", box=g)
+    chapter_file("options", op_id, "minecraft:comparator", 6, ops, quiet=True, image="backrooms:textures/gui/quests/options.png", box=g)
     json.dump(ids, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "mod", "src", "main", "resources", "backrooms_options.json"), "w"), indent=1)
+
+    ents, en_id = entity_quests(), qid("chapter:entities")
+    chapter_file("entities", en_id, "exposure:camera", 4, [
+        quest_snbt("ev:" + k, x, 0, icon, f'{{ id: "{qid("task:ev:" + k)}", ' + (f'type: "advancement", icon: {{ id: "{icon}" }}, advancement: "backrooms:story/{v}", criterion: ""' if ty == "adv" else f'type: "item", item: {{ count: 1, id: "{v}" }}') + " }",
+                   "rsquare", ["\t\t\tsize: 1.5d", "\t\t\tmin_width: 260"] + ([f'\t\t\tdependencies: ["{qid("quest:ev:" + dep)}"]'] if dep else []))
+        for k, x, icon, (ty, v), dep, _, _ in EV] + [
+        quest_snbt(k, (i % 15) * 1.25 - 1.25, (i // 15 - 8 if i < 105 else i // 15 - 5) * 1.25, f"!backrooms:textures/gui/photo/{ic}.png", task, "none", ["\t\t\ticon_scale: 1.5d", "\t\t\tinvisible: true", "\t\t\tdisable_toast: true"]) for i, (k, ic, task, _) in enumerate(ents)])
 
     objs, mats = object_quests()
     ob_id, mt_id = qid("chapter:objects"), qid("chapter:materials")
-    for fname, cid, icon, order, qs, cols in (("objects", ob_id, "backrooms:object_99", 3, objs, 12), ("materials", mt_id, "backrooms:object_82", 4, mats, 7)):
+    for fname, cid, icon, order, qs, cols in (("objects", ob_id, "backrooms:object_99", 3, objs, 12), ("materials", mt_id, "backrooms:object_82", 5, mats, 7)):
         chapter_file(fname, cid, icon, order, [quest_snbt(k, (i % cols) * 1.5, (i // cols) * 1.5, ic, task, "square" if blk else "circle", ["\t\t\tinvisible: true", "\t\t\tdisable_toast: true"]) for i, (k, ic, task, blk, _) in enumerate(qs)], quiet=True)
 
     for lang in ("zh_tw", "zh_cn", "en_us"):
-        out = [f"\tchapter.{ob_id}.title: {snbt_str({'zh_tw': '物品檔案（Object）', 'zh_cn': '物品档案（Object）', 'en_us': 'Object Archive'}[lang])}",
+        out = [f"\tchapter.{en_id}.title: {snbt_str({'zh_tw': '實體檔案', 'zh_cn': '实体档案', 'en_us': 'Entity Files'}[lang])}",
+               f"\tchapter.{ob_id}.title: {snbt_str({'zh_tw': '物品檔案（Object）', 'zh_cn': '物品档案（Object）', 'en_us': 'Object Archive'}[lang])}",
                f"\tchapter.{mt_id}.title: {snbt_str({'zh_tw': '材料與其他', 'zh_cn': '材料与其他', 'en_us': 'Materials'}[lang])}",
                f"\tchapter.{op_id}.title: {snbt_str({'zh_tw': '遊戲設定', 'zh_cn': '游戏设定', 'en_us': 'Game Settings'}[lang])}",
                f"\tchapter.{st_id}.title: {snbt_str({'zh_tw': '從這裡開始', 'zh_cn': '从这里开始', 'en_us': 'Start Here'}[lang])}",
@@ -683,6 +731,11 @@ def main():
                 out += [f"\tquest.{q}.title: {snbt_str(t)}", f"\tquest.{q}.quest_desc: [" + ", ".join(snbt_str(l) for l in desc) + "]", f"\ttask.{qid('task:' + k)}.title: {snbt_str(tick)}"]
                 if sub_:
                     out.append(f"\tquest.{q}.quest_subtitle: {snbt_str(sub_)}")
+        for k, t in [("ev:" + e[0], text(*e[-2], *e[-1])) for e in EV] + [(e[0], e[-1]) for e in ents]:
+            title, sub, desc = t[lang]
+            q = qid("quest:" + k)
+            out += [f"\tquest.{q}.title: {snbt_str(title)}", f"\tquest.{q}.quest_subtitle: {snbt_str(sub)}", f"\tquest.{q}.quest_desc: [" + ", ".join(snbt_str(l) for l in desc) + "]"]
+            out.append(f"\ttask.{qid('task:' + k)}.title: {snbt_str(sub if k[:2] == 'ev' else {'zh_tw': '拍到了', 'zh_cn': '拍到了', 'en_us': 'Photographed'}[lang])}")
         for k, *_, zh, en in STORY:
             title, sub, desc = text(*zh, *en)[lang]
             q = qid("quest:mn:" + k)
@@ -722,7 +775,7 @@ def main():
                 out.append(f"\ttask.{qid('task:' + k)}.title: {snbt_str({'zh_tw': '見過了', 'zh_cn': '见过了', 'en_us': 'Seen it'}[lang])}")
         with open(os.path.join(OUT, "lang", f"{lang}.snbt"), "w", encoding="utf-8") as f:
             f.write("{\n" + "\n".join(out) + "\n}\n")
-    print("quests ok:", len(HANDBOOK), "handbook,", len(ARCHIVE), "built levels, 1000 cards,", len(objs), "objects,", len(mats), "materials")
+    print("quests ok:", len(HANDBOOK), "handbook,", len(ARCHIVE), "built levels, 1000 cards,", len(objs), "objects,", len(ents), "entities,", len(mats), "materials")
 
 
 if __name__ == "__main__":

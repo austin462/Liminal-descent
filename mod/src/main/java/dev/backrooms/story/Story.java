@@ -60,14 +60,14 @@ import net.neoforged.neoforge.network.PacketDistributor;
 public final class Story {
     public static final int PAGES = 5;
 
-    /** 一件裝置：要先讀到第幾頁、研究過幾種東西、材料。 */
-    public record Device(String id, int page, int studied, List<Need> needs) {}
+    /** 一件裝置：要先讀到第幾頁、研究過幾種東西、拍過幾份證據、材料。 */
+    public record Device(String id, int page, int studied, int photos, List<Need> needs) {}
     public record Need(String item, int n) {}
     public static final List<Device> DEVICES = List.of(
-            new Device("locator", 1, 3, List.of(new Need("minecraft:iron_ingot", 2), new Need("backrooms:battery", 1), new Need("minecraft:paper", 1))),
-            new Device("flash_unit", 2, 5, List.of(new Need("minecraft:iron_ingot", 3), new Need("backrooms:battery", 2), new Need("minecraft:glass_bottle", 1))),
-            new Device("reality_anchor", 4, 7, List.of(new Need("minecraft:iron_ingot", 4), new Need("backrooms:battery", 2), new Need("backrooms:almond_water", 2))),
-            new Device("door_frame", 5, 9, List.of(new Need("minecraft:iron_ingot", 6), new Need("backrooms:battery", 4), new Need("backrooms:almond_water", 4))));
+            new Device("locator", 1, 3, 0, List.of(new Need("minecraft:iron_ingot", 2), new Need("backrooms:battery", 1), new Need("minecraft:paper", 1))),
+            new Device("flash_unit", 2, 5, 2, List.of(new Need("minecraft:iron_ingot", 3), new Need("backrooms:battery", 2), new Need("minecraft:glass_bottle", 1))),
+            new Device("reality_anchor", 4, 7, 5, List.of(new Need("minecraft:iron_ingot", 4), new Need("backrooms:battery", 2), new Need("backrooms:almond_water", 2))),
+            new Device("door_frame", 5, 9, 8, List.of(new Need("minecraft:iron_ingot", 6), new Need("backrooms:battery", 4), new Need("backrooms:almond_water", 4))));
     /** 各紙頁要走過幾層才會出現（第 0 格不用）。 */
     static final int[] LEVELS = {0, 2, 4, 6, 8, 10};
 
@@ -112,6 +112,8 @@ public final class Story {
             Component name = Component.translatable("item.backrooms." + d.id);
             if (!data(p).getBoolean("desk")) return t("goal.desk");
             if (studied(p) < d.studied) return t("goal.study", studied(p), d.studied, name);
+            int have = Photos.count(p), need = Photos.need(d);
+            if (have < need) return have == 0 ? t("goal.camera") : t("goal.photo", have, need, name);
             return t("goal.build", name);
         }
         if (pages == PAGES) return t("goal.door");
@@ -251,12 +253,12 @@ public final class Story {
                 d.put("studied", list);
                 p.sendSystemMessage(t("studied", s.getHoverName(), list.size()).copy().withStyle(ChatFormatting.GREEN));
                 p.playNotifySound(SoundEvents.VILLAGER_WORK_CARTOGRAPHER, SoundSource.PLAYERS, 1f, 1f);
-                for (Device v : DEVICES) if (v.studied == list.size() && pages(p) >= v.page && !made(p, v.id)) note(p, "ready", Component.translatable("item.backrooms." + v.id));
+                for (Device v : DEVICES) if (v.studied == list.size() && Photos.count(p) >= Photos.need(v) && pages(p) >= v.page && !made(p, v.id)) note(p, "ready", Component.translatable("item.backrooms." + v.id));
                 return;
             }
             p.displayClientMessage(t("studied.already"), true);
         }
-        PacketDistributor.sendToPlayer(p, new DeskPayload(pages(p), studied(p)));
+        PacketDistributor.sendToPlayer(p, new DeskPayload(pages(p), studied(p), Photos.count(p)));
     }
 
     private static int has(ServerPlayer p, String item) { return p.getInventory().countItem(BuiltInRegistries.ITEM.get(ResourceLocation.parse(item))); }
@@ -265,13 +267,13 @@ public final class Story {
     public static void build(ServerPlayer p, int i) {
         if (i < 0 || i >= DEVICES.size() || !nearDesk(p)) return;
         Device d = DEVICES.get(i);
-        if (pages(p) < d.page || studied(p) < d.studied) return;
+        if (pages(p) < d.page || studied(p) < d.studied || Photos.count(p) < Photos.need(d)) return;
         if (!p.getAbilities().instabuild) {
             for (Need n : d.needs) if (has(p, n.item) < n.n) return;
             for (Need n : d.needs) p.getInventory().clearOrCountMatchingItems(s -> s.is(BuiltInRegistries.ITEM.get(ResourceLocation.parse(n.item))), n.n, p.inventoryMenu.getCraftSlots());
         }
         give(p, d.id);
-        PacketDistributor.sendToPlayer(p, new DeskPayload(pages(p), studied(p)));
+        PacketDistributor.sendToPlayer(p, new DeskPayload(pages(p), studied(p), Photos.count(p)));
     }
 
     private static boolean nearDesk(ServerPlayer p) {
@@ -407,6 +409,7 @@ public final class Story {
             ListTag list = s.getList("studied", Tag.TAG_STRING);
             for (String o : ModItems.OBJECTS.keySet()) if (list.size() < d.studied && list.stream().noneMatch(t -> t.getAsString().equals(o))) list.add(StringTag.valueOf(o));
             s.put("studied", list);
+            for (int i = 0; Photos.count(p) < Photos.need(d); i++) Photos.add(p, "level_" + i);
             give(p, d.id);
             return goal(p);
         }
@@ -425,7 +428,7 @@ public final class Story {
             case "front" -> Frontrooms.enter(p);
             default -> { }
         }
-        return Component.literal("[" + pages(p) + "/" + PAGES + " · " + studied(p) + "] ").append(goal(p));
+        return Component.literal("[" + pages(p) + "/" + PAGES + " · " + studied(p) + " · " + Photos.count(p) + "] ").append(goal(p));
     }
 
     public static void reset(ServerPlayer p) { Obj.pd(p).remove("story"); EYES.remove(p.getUUID()); }

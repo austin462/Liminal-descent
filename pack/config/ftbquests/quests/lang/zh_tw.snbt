@@ -1,4 +1,5 @@
 {
+	chapter.76509B61B7EF2A08.title: "實體檔案"
 	chapter.6AE053D1C17CDAE0.title: "物品檔案（Object）"
 	chapter.42B91E5BDCC4CC4C.title: "材料與其他"
 	chapter.5B58F302BD3BF14E.title: "遊戲設定"
@@ -106,6 +107,850 @@
 	quest.60358FAF1CF68351.title: "主動切出：關閉"
 	quest.60358FAF1CF68351.quest_desc: ["在同一層待多久之後，才能按住 G 把自己推出去。關掉的話，就只能老老實實找出口。", "", "把任務打勾，馬上生效。亮著的是現在的設定，想改回來就勾別的。"]
 	task.06B8CF828C0525EC.title: "套用"
+	quest.7F387D1312F25A4D.title: "第一份證據"
+	quest.7F387D1312F25A4D.quest_subtitle: "隨便拍一張。"
+	quest.7F387D1312F25A4D.quest_desc: ["每一層、每一種實體，&a第一次拍到都算一份證據&r。底片不必沖洗。", "", "・裝底片：在背包裡拿起底片，對著相機按右鍵。或是拿著相機&e潛行＋右鍵&r打開相機，還能換鏡頭、濾鏡和閃光燈（紅石燈）。", "・舉起相機時用滾輪拉近。", "・太遠、隔著牆或還躲在地底下的，拍不到。", "・會偽裝的實體騙不過相機。看到可疑的人就拍一張。"]
+	task.106B3E3959134CEC.title: "隨便拍一張。"
+	quest.078A1F0ABC72ECF8.title: "M.E.G. 收到了"
+	quest.078A1F0ABC72ECF8.quest_subtitle: "五份證據。"
+	quest.078A1F0ABC72ECF8.quest_desc: ["「繼續拍。底片我們出。」"]
+	task.046BA3EC5B139963.title: "五份證據。"
+	quest.37253BEBBB7C4110.title: "長鏡頭"
+	quest.37253BEBBB7C4110.quest_subtitle: "十五份證據。"
+	quest.37253BEBBB7C4110.quest_desc: ["「有些東西不要靠近拍。附上望遠鏡，裝在相機上當鏡頭。」"]
+	task.58DFF1678E999573.title: "十五份證據。"
+	quest.4C973FF4ACF6CC54.title: "彩色的後室"
+	quest.4C973FF4ACF6CC54.quest_subtitle: "三十份證據。"
+	quest.4C973FF4ACF6CC54.quest_desc: ["「有人說那裡只有一種黃。請證明給他看。」"]
+	task.3994400D90409C50.title: "三十份證據。"
+	quest.72597B2CCFBD4E46.title: "一整本"
+	quest.72597B2CCFBD4E46.quest_subtitle: "六十份證據。"
+	quest.72597B2CCFBD4E46.quest_desc: ["「我們多印了一本。封面上寫你的名字。」"]
+	task.71A88511FE519466.title: "六十份證據。"
+	quest.3EBB1DEB9E2145B4.title: "把照片洗出來"
+	quest.3EBB1DEB9E2145B4.quest_subtitle: "想掛在家裡再做。"
+	quest.3EBB1DEB9E2145B4.quest_desc: ["主線不需要這一步。", "", "・拍完的底片加&e一瓶水或一瓶杏仁水&r合成，就是沖好的底片（彩色的再加一個紅石）。", "・做一台&e影印台&r，放進底片、紙和染料。黑色用煤炭；彩色還要銅錠、紅石和糖。", "・照片可以放進相框掛起來，或收進相簿。"]
+	task.584118BA872CAA0E.title: "想掛在家裡再做。"
+	quest.1839BD881614A44B.title: "窗戶"
+	quest.1839BD881614A44B.quest_subtitle: "Entity 2"
+	quest.1839BD881614A44B.quest_desc: ["&6&l碰到牠的時候&r", "・不會動，但是靠太近就會受傷。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "・靠近會被吸過去。潛行可以抵抗大部分的力道。", "", "&a&l出沒&r", "・Level 58、73、102、111、114、117、145、188、201、283，還有另外 5 層"]
+	task.1657DECE559DA43C.title: "拍到了"
+	quest.71FB6640E1A1E9B4.title: "笑魘"
+	quest.71FB6640E1A1E9B4.quest_subtitle: "Entity 3"
+	quest.71FB6640E1A1E9B4.quest_desc: ["&6&l碰到牠的時候&r", "・只待在暗處。盯著牠，牠就不動；奔跑和開著的燈會把牠引過來。", "・會被光吸走：把開著的手電筒丟出去，牠會去追光。", "・打中後眼前會變黑。", "", "&a&l出沒&r", "・Level 0、1、2、3、6、8、9、21、22、23，還有另外 337 層"]
+	task.66BC166611950EC2.title: "拍到了"
+	quest.2E4D82CFEDF499AA.title: "死亡飛蛾"
+	quest.2E4D82CFEDF499AA.quest_subtitle: "Entity 4"
+	quest.2E4D82CFEDF499AA.quest_desc: ["&6&l碰到牠的時候&r", "・一小群一起來。退到窄的地方，一次面對一隻。", "・會被光吸走：把開著的手電筒丟出去，牠會去追光。", "・有些個體很溫馴，不會攻擊。", "・打中會中毒。", "", "&a&l出沒&r", "・Level 2、3、5、8、9、17、19、20、23、28，還有另外 115 層"]
+	task.55F342EFFCBD0B0A.title: "拍到了"
+	quest.7A61498D47232511.title: "肢團"
+	quest.7A61498D47232511.quest_subtitle: "Entity 5"
+	quest.7A61498D47232511.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・手很長，隔著幾格就能把你拉過去。", "・會爬牆，站高沒有用。", "", "&a&l出沒&r", "・Level 1、2、3、6、10、18、20、21、23、24，還有另外 209 層"]
+	task.0C71E98765263BA5.title: "拍到了"
+	quest.752AFA2B56314AD0.title: "鈍人"
+	quest.752AFA2B56314AD0.quest_subtitle: "Entity 6"
+	quest.752AFA2B56314AD0.quest_desc: ["&6&l碰到牠的時候&r", "・面對牠慢慢後退，牠會跟著退開；轉身就跑，牠就會撲上來。", "・會從牆的另一邊伸手抓你。別貼著牆走。", "", "&a&l出沒&r", "・Level 1、3、4、19、21、28、33、43、58、73，還有另外 86 層"]
+	task.4F04F09A5E4B5627.title: "拍到了"
+	quest.549397206F4C9831.title: "傑瑞"
+	quest.549397206F4C9831.quest_subtitle: "Entity 7"
+	quest.549397206F4C9831.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・不要盯著牠的眼睛看。", "", "&a&l出沒&r", "・Level 9、158、216、224、276、611、667、731"]
+	task.35F62154067F816D.title: "拍到了"
+	quest.026B558FA943C069.title: "獵犬"
+	quest.026B558FA943C069.quest_subtitle: "Entity 8"
+	quest.026B558FA943C069.quest_desc: ["&6&l碰到牠的時候&r", "・面對牠慢慢後退，牠會跟著退開；轉身就跑，牠就會撲上來。", "・發現你會嚎叫，把同類都叫過來。", "", "&a&l出沒&r", "・Level 1、2、3、4、5、9、10、11、14、18，還有另外 410 層"]
+	task.2776A90B380D3FAE.title: "拍到了"
+	quest.74EB4B84EF1BE7B6.title: "無面靈"
+	quest.74EB4B84EF1BE7B6.quest_subtitle: "Entity 9"
+	quest.74EB4B84EF1BE7B6.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・打一隻，附近的同類會一起上。", "", "&a&l出沒&r", "・Level 2、3、6、10、11、14、18、19、20、24，還有另外 730 層"]
+	task.1C32266041615460.title: "拍到了"
+	quest.1481A2DFF0A484BA.title: "竊皮者"
+	quest.1481A2DFF0A484BA.quest_subtitle: "Entity 10"
+	quest.1481A2DFF0A484BA.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會打扮成別的樣子混在人群裡。&e用相機拍牠，照片不會騙人。&r", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "", "&a&l出沒&r", "・Level 1、2、3、5、9、20、21、33、34、40，還有另外 207 層"]
+	task.6989568E68E01F3E.title: "拍到了"
+	quest.219484FDB0CEC058.title: "爆酸者"
+	quest.219484FDB0CEC058.quest_subtitle: "Entity 11"
+	quest.219484FDB0CEC058.quest_desc: ["&6&l碰到牠的時候&r", "・靠近之後會鼓起來爆開。看到牠膨脹就往後跑。", "・要靠得很近才會注意到你。", "・打中會中毒。", "", "&a&l出沒&r", "・Level 3、21、51、82"]
+	task.3C9B240906E761CF.title: "拍到了"
+	quest.7E8A69E391D3D31C.title: "灌籃崽"
+	quest.7E8A69E391D3D31C.quest_subtitle: "Entity 12"
+	quest.7E8A69E391D3D31C.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・餵牠任何食物就會變成朋友。", "・會對付敵對的實體。", "・會跟著你走。", "", "&a&l出沒&r", "・Level 8、277、859"]
+	task.67234CDE5061CB1E.title: "拍到了"
+	quest.2FB9B2BBEB315B8C.title: "傳送者"
+	quest.2FB9B2BBEB315B8C.quest_subtitle: "Entity 13"
+	quest.2FB9B2BBEB315B8C.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・追得愈久跑得愈快，盡早甩掉牠。", "・會穿牆。躲進房間沒有用。", "・打中會把你傳走。", "", "&a&l出沒&r", "・Level 9、129、386"]
+	task.3DC8F1B2FA28FFA2.title: "拍到了"
+	quest.6B8D71499F7C512C.title: "地棲怪"
+	quest.6B8D71499F7C512C.quest_subtitle: "Entity 14"
+	quest.6B8D71499F7C512C.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・在地底下跟著你，地面會冒碎屑。不要在同一個地方站太久。", "", "&a&l出沒&r", "・Level 170、197、223"]
+	task.074C4AC2B000BE34.title: "拍到了"
+	quest.22BA663806F9306C.title: "悲屍"
+	quest.22BA663806F9306C.quest_subtitle: "Entity 15"
+	quest.22BA663806F9306C.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・有快有慢，叫聲愈高的跑得愈快。", "・打中會變餓。", "", "&a&l出沒&r", "・Level 1、2、3、8、9、21、40、43、52、58，還有另外 182 層"]
+	task.40035BB3FB8492D5.title: "拍到了"
+	quest.65F509A20559C38B.title: "Nguithr'xurh"
+	quest.65F509A20559C38B.quest_subtitle: "Entity 16"
+	quest.65F509A20559C38B.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・會吐絲，把你黏在原地幾秒。", "・會爬牆，站高沒有用。", "・打中會變慢。", "", "&a&l出沒&r", "・Level 1、2、5、8、20、77、116、173、197、544"]
+	task.48F60B4E2128B5FD.title: "拍到了"
+	quest.74533092387B8F62.title: "爬菌"
+	quest.74533092387B8F62.quest_subtitle: "Entity 17"
+	quest.74533092387B8F62.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・被打中會虛弱、餓得特別快。", "・打中會中毒。", "", "&a&l出沒&r", "・Level 1、129、173、197、216、218、276、386、444、998"]
+	task.7F44BBAF7F0E54F8.title: "拍到了"
+	quest.549CAF538BBDC52C.title: "第五層的野獸"
+	quest.549CAF538BBDC52C.quest_subtitle: "Entity 18"
+	quest.549CAF538BBDC52C.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 5"]
+	task.03B4E90E959FE049.title: "拍到了"
+	quest.1740E9A19462F9F9.title: "旱蝦"
+	quest.1740E9A19462F9F9.quest_subtitle: "Entity 20"
+	quest.1740E9A19462F9F9.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "", "&a&l出沒&r", "・Level 8、444、544"]
+	task.536D4C907F41DAE6.title: "拍到了"
+	quest.40A2D9B6A773203F.title: "警告風箏"
+	quest.40A2D9B6A773203F.quest_subtitle: "Entity 22"
+	quest.40A2D9B6A773203F.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・牠在你身邊不安，代表附近有危險。", "・會跟著你走。", "", "&a&l出沒&r", "・Level 9、129、302、571、705"]
+	task.3975999C66F279CD.title: "拍到了"
+	quest.7D038698D5C763FA.title: "觸不可及之駒"
+	quest.7D038698D5C763FA.quest_subtitle: "Entity 23"
+	quest.7D038698D5C763FA.quest_desc: ["&6&l碰到牠的時候&r", "・怕人，看到你就躲。站遠一點、用長鏡頭拍。", "・靠近的東西都會被推開，有時候會被推進牆的另一邊。", "", "&a&l出沒&r", "・Level 11"]
+	task.6EEB59295B214645.title: "拍到了"
+	quest.2BEEF013EB8AC436.title: "屍鼠"
+	quest.2BEEF013EB8AC436.quest_subtitle: "Entity 24"
+	quest.2BEEF013EB8AC436.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・打一隻，附近的同類會一起上。", "・會爬牆，站高沒有用。", "", "&a&l出沒&r", "・Level 2、5、8、9、14、22、23、32、33、34，還有另外 109 層"]
+	task.73B4CF43C4E896FF.title: "拍到了"
+	quest.7ADB7159DB601F33.title: "瘟疫地精"
+	quest.7ADB7159DB601F33.quest_subtitle: "Entity 25"
+	quest.7ADB7159DB601F33.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・落單就會逃，成對才敢靠近。", "・會把地上的東西撿走。打倒牠可以拿回來。", "・打一隻，附近的同類會一起上。", "", "&a&l出沒&r", "・Level 1、148、220、540、859、998"]
+	task.12D1198FEF94B8E2.title: "拍到了"
+	quest.3C8ECEE779207000.title: "薩曼莎"
+	quest.3C8ECEE779207000.quest_subtitle: "Entity 26"
+	quest.3C8ECEE779207000.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・空手可以摸，摸了理智會回來一點。有時候會抓人。", "・會跟著你走。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 3、5"]
+	task.5E28313A323B4E0B.title: "拍到了"
+	quest.1BFE61DB4BA3A174.title: "鴨典娜"
+	quest.1BFE61DB4BA3A174.quest_subtitle: "Entity 27"
+	quest.1BFE61DB4BA3A174.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・餵牠麵包就會變成朋友。", "", "&a&l出沒&r", "・Level 107、302"]
+	task.00A63A506622379F.title: "拍到了"
+	quest.32507987613262DA.title: "迎賓女郎"
+	quest.32507987613262DA.quest_subtitle: "Entity 28"
+	quest.32507987613262DA.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・每天會送你一樣東西。", "・對牠按右鍵，牠會帶你去出口。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 1、5、11"]
+	task.30A8DDC808FD8B53.title: "拍到了"
+	quest.4D9E0036621FF7A0.title: "球貓"
+	quest.4D9E0036621FF7A0.quest_subtitle: "Entity 29"
+	quest.4D9E0036621FF7A0.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・會吃掉地上的食物。", "・餵牠任何食物就會變成朋友。", "・空手可以摸，摸了理智會回來一點。", "", "&a&l出沒&r", "・Level 859"]
+	task.066D9D239F05D698.title: "拍到了"
+	quest.415CF133892E0C12.title: "母親"
+	quest.415CF133892E0C12.quest_subtitle: "Entity 30"
+	quest.415CF133892E0C12.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "・打中會掉理智。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.43713348CEE2C8A4.title: "拍到了"
+	quest.0FBD5EF9B53C0D91.title: "迷彩爬行者"
+	quest.0FBD5EF9B53C0D91.quest_subtitle: "Entity 31"
+	quest.0FBD5EF9B53C0D91.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・靠聲音找人。潛行走路沒有聲音，丟個東西可以引開牠。", "・會爬牆，站高沒有用。", "", "&a&l出沒&r", "・Level 8、51、73、540"]
+	task.262527F8F2E90874.title: "拍到了"
+	quest.20CF9F752290B6A4.title: "動畫"
+	quest.20CF9F752290B6A4.quest_subtitle: "Entity 32"
+	quest.20CF9F752290B6A4.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・動作一頓一頓的，趁牠停住時移動。", "", "&a&l出沒&r", "・Level 82、94、158"]
+	task.0BEDCFFBA36D8A4C.title: "拍到了"
+	quest.3E9475443A378327.title: "王"
+	quest.3E9475443A378327.quest_subtitle: "Entity 33"
+	quest.3E9475443A378327.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・很耐打。", "・會朝你丟東西。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 113、158、216、444"]
+	task.3300A6F1F0DF1DCB.title: "拍到了"
+	quest.330FAD66E9B95FA5.title: "娃娃臉"
+	quest.330FAD66E9B95FA5.quest_subtitle: "Entity 34"
+	quest.330FAD66E9B95FA5.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・餵牠杏仁水就會變成朋友。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "", "&a&l出沒&r", "・Level 190、321、571"]
+	task.087D1182BAF15A51.title: "拍到了"
+	quest.7D7F0AA302EC8340.title: "微光向導"
+	quest.7D7F0AA302EC8340.quest_subtitle: "Entity 35"
+	quest.7D7F0AA302EC8340.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・一般的攻擊幾乎傷不了牠。", "・對牠按右鍵，牠會帶你去找箱子。", "・看到你會主動替你帶路。", "", "&a&l出沒&r", "・Level 8、16、113、118、302、598、853、906"]
+	task.0DBA9DFB07850726.title: "拍到了"
+	quest.6A50D64161D7870E.title: "人制品售貨機"
+	quest.6A50D64161D7870E.quest_subtitle: "Entity 36"
+	quest.6A50D64161D7870E.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・拿杏仁水、鐵錠或金粒跟它換東西，代價是一點理智。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "", "&a&l出沒&r", "・Level 2"]
+	task.41E0452FF2D9F317.title: "拍到了"
+	quest.07FA51DEAD0F8AC1.title: "受眷鳥"
+	quest.07FA51DEAD0F8AC1.quest_subtitle: "Entity 37"
+	quest.07FA51DEAD0F8AC1.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・會追別的實體，不只是你。", "", "&a&l出沒&r", "・Level 8、23、45、294、571、859"]
+	task.4A9442F22BD9531F.title: "拍到了"
+	quest.20F525ECC2831335.title: "類人"
+	quest.20F525ECC2831335.quest_subtitle: "Entity 38"
+	quest.20F525ECC2831335.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・會追別的實體，不只是你。", "", "&a&l出沒&r", "・Level 1、5"]
+	task.51855A8900CD1BFC.title: "拍到了"
+	quest.11234E5F7844774E.title: "生物槍"
+	quest.11234E5F7844774E.quest_subtitle: "Entity 39"
+	quest.11234E5F7844774E.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・可以撿起來用，但它會先扎進你的手。", "", "&a&l出沒&r", "・Level 188、248、544"]
+	task.4096CDCB8FCF8BC4.title: "拍到了"
+	quest.6503E65916D5F23C.title: "反向排泄鳥"
+	quest.6503E65916D5F23C.quest_subtitle: "Entity 40"
+	quest.6503E65916D5F23C.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "", "&a&l出沒&r", "・Level 216"]
+	task.611EA9A15D1A415F.title: "拍到了"
+	quest.1561194400010E53.title: "藝術家"
+	quest.1561194400010E53.quest_subtitle: "Entity 41"
+	quest.1561194400010E53.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・每天會送你一樣東西。", "・對牠按右鍵，牠會帶你去出口。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 57"]
+	task.15C6AB225C91D8C3.title: "拍到了"
+	quest.4B990CE1309B6978.title: "記憶蠕蟲"
+	quest.4B990CE1309B6978.quest_subtitle: "Entity 42"
+	quest.4B990CE1309B6978.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・在地底下跟著你，地面會冒碎屑。不要在同一個地方站太久。", "・一般的攻擊幾乎傷不了牠。", "・被打中會忘掉一些事：掉一級經驗。", "・打中會掉理智。", "", "&a&l出沒&r", "・Level 30、789"]
+	task.09CE749B0DC9E982.title: "拍到了"
+	quest.7F817B9D8514E09A.title: "龍石像"
+	quest.7F817B9D8514E09A.quest_subtitle: "Entity 43"
+	quest.7F817B9D8514E09A.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・不要盯著牠的眼睛看。", "・你沒在看的時候，它會出現在你面前。", "・一般的攻擊幾乎傷不了牠。", "", "&a&l出沒&r", "・Level 107、628"]
+	task.30C63CA0190289E3.title: "拍到了"
+	quest.7CC6160D5AF9D497.title: "八卦標燈"
+	quest.7CC6160D5AF9D497.quest_subtitle: "Entity 44"
+	quest.7CC6160D5AF9D497.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・待在附近會掉理智。", "", "&a&l出沒&r", "・Level 8"]
+	task.2D9EC5D6629CCFA9.title: "拍到了"
+	quest.067F7BC7D624F423.title: "汲碌焰靈"
+	quest.067F7BC7D624F423.quest_subtitle: "Entity 45"
+	quest.067F7BC7D624F423.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會打扮成別的樣子混在人群裡。&e用相機拍牠，照片不會騙人。&r", "・身體很燙，站太近會著火。", "・打中會著火。", "", "&a&l出沒&r", "・Level 910、998"]
+	task.39767D0CC90406E6.title: "拍到了"
+	quest.5E2FE99BDC13D336.title: "幸運紙鶴"
+	quest.5E2FE99BDC13D336.quest_subtitle: "Entity 46"
+	quest.5E2FE99BDC13D336.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・打一隻，附近的同類會一起上。", "・待在牠旁邊，理智會慢慢回來。", "", "&a&l出沒&r", "・Level 11、44、777"]
+	task.3D064AE1507E6A28.title: "拍到了"
+	quest.68864CF69C858DF8.title: "泰迪"
+	quest.68864CF69C858DF8.quest_subtitle: "Entity 47"
+	quest.68864CF69C858DF8.quest_desc: ["&6&l碰到牠的時候&r", "・有人看著時完全不動，一移開視線就靠近。看著牠，倒退著走。", "・打中會變慢。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.7B672D1842E11C0F.title: "拍到了"
+	quest.2A011DD0AF613309.title: "活體居蛛"
+	quest.2A011DD0AF613309.quest_subtitle: "Entity 48"
+	quest.2A011DD0AF613309.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・會吐絲，把你黏在原地幾秒。", "・打中會中毒。", "", "&a&l出沒&r", "・Level 11"]
+	task.27D56C7D271C2BEB.title: "拍到了"
+	quest.2BF6C2EBA0AA4C05.title: "葡萄藤怪"
+	quest.2BF6C2EBA0AA4C05.quest_subtitle: "Entity 49"
+	quest.2BF6C2EBA0AA4C05.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・固定在原地，不會追過來。", "", "&a&l出沒&r", "・Level 204、544"]
+	task.0CD113C9DC55050B.title: "拍到了"
+	quest.59A0FD2B05EDFD0D.title: "無感之人"
+	quest.59A0FD2B05EDFD0D.quest_subtitle: "Entity 50"
+	quest.59A0FD2B05EDFD0D.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・會穿牆。躲進房間沒有用。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.5EF130784F96EA9C.title: "拍到了"
+	quest.6E63568DABA543F0.title: "午夜帶的掠食"
+	quest.6E63568DABA543F0.quest_subtitle: "Entity 51"
+	quest.6E63568DABA543F0.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・靠近會被吸過去。潛行可以抵抗大部分的力道。", "", "&a&l出沒&r", "・Level 17、38、102、117、520、701、920"]
+	task.1324C14677F2ED90.title: "拍到了"
+	quest.0256C1B423E0C0A5.title: "狹隙生物"
+	quest.0256C1B423E0C0A5.quest_subtitle: "Entity 53"
+	quest.0256C1B423E0C0A5.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・靠聲音找人。潛行走路沒有聲音，丟個東西可以引開牠。", "", "&a&l出沒&r", "・Level 101"]
+	task.62F9BC60E6A9337F.title: "拍到了"
+	quest.4FFF6BAAF7EEB911.title: "畫仔"
+	quest.4FFF6BAAF7EEB911.quest_subtitle: "Entity 54"
+	quest.4FFF6BAAF7EEB911.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會跟著你走。", "・待在牠旁邊，理智會慢慢回來。", "", "&a&l出沒&r", "・Level 5、11、158"]
+	task.1443D50568FC1015.title: "拍到了"
+	quest.126A8124EC20EE8F.title: "聖誕樹殺手"
+	quest.126A8124EC20EE8F.quest_subtitle: "Entity 56"
+	quest.126A8124EC20EE8F.quest_desc: ["&6&l碰到牠的時候&r", "・有人看著時完全不動，一移開視線就靠近。看著牠，倒退著走。", "・靠近會被吸過去。潛行可以抵抗大部分的力道。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.5B5DFF57A91A8439.title: "拍到了"
+	quest.1A63AE8ACAA61C34.title: "蛭蛇"
+	quest.1A63AE8ACAA61C34.quest_subtitle: "Entity 57"
+	quest.1A63AE8ACAA61C34.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・不要盯著牠的眼睛看。", "・打中會凋零。", "", "&a&l出沒&r", "・Level 148"]
+	task.18BFF9356D95BB07.title: "拍到了"
+	quest.59B4E1BBF4ADDB03.title: "艾蒂姆"
+	quest.59B4E1BBF4ADDB03.quest_subtitle: "Entity 58"
+	quest.59B4E1BBF4ADDB03.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會找你玩遊戲。贏了有獎品，輸了會痛。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 11、205"]
+	task.7B96FEEF004FBA94.title: "拍到了"
+	quest.59128ABCB8FF928B.title: "伏絨"
+	quest.59128ABCB8FF928B.quest_subtitle: "Entity 59"
+	quest.59128ABCB8FF928B.quest_desc: ["&6&l碰到牠的時候&r", "・怕人，看到你就躲。站遠一點、用長鏡頭拍。", "・打一隻，附近的同類會一起上。", "", "&a&l出沒&r", "・Level 9"]
+	task.78E4CFFFFFC09A9D.title: "拍到了"
+	quest.45C5CEDE31838F44.title: "爬爬"
+	quest.45C5CEDE31838F44.quest_subtitle: "Entity 60"
+	quest.45C5CEDE31838F44.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・會爬牆，站高沒有用。", "・打中會掉理智。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.4A677CD158B4E281.title: "拍到了"
+	quest.28544374B7DF433B.title: "椰餌"
+	quest.28544374B7DF433B.quest_subtitle: "Entity 61"
+	quest.28544374B7DF433B.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "", "&a&l出沒&r", "・Level 149、422"]
+	task.3C9EC625750BA453.title: "拍到了"
+	quest.1C89577270DBC257.title: "長足者"
+	quest.1C89577270DBC257.quest_subtitle: "Entity 62"
+	quest.1C89577270DBC257.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.38E4A87C6432C3FA.title: "拍到了"
+	quest.306ACE4B19A5A21E.title: "殘缺者"
+	quest.306ACE4B19A5A21E.quest_subtitle: "Entity 63"
+	quest.306ACE4B19A5A21E.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會穿牆。躲進房間沒有用。", "", "&a&l出沒&r", "・Level 9、777、901"]
+	task.270F0BCCC8B767E6.title: "拍到了"
+	quest.7205A0571B40D98E.title: "奪神屍"
+	quest.7205A0571B40D98E.quest_subtitle: "Entity 66"
+	quest.7205A0571B40D98E.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會吸光附近手電筒的電。", "・打中會觸電。", "", "&a&l出沒&r", "・Level 89"]
+	task.3B68FC5D720B426F.title: "拍到了"
+	quest.3F9344DBB2B43A46.title: "派對客 =)"
+	quest.3F9344DBB2B43A46.quest_subtitle: "Entity 67"
+	quest.3F9344DBB2B43A46.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・手很長，隔著幾格就能把你拉過去。", "・想把你變成牠的同類。", "", "&a&l出沒&r", "・Level 26、113、158、216、302、321、444、601、997"]
+	task.07E71E0E955F4187.title: "拍到了"
+	quest.718D662122EB4C50.title: "掃興客"
+	quest.718D662122EB4C50.quest_subtitle: "Entity 68"
+	quest.718D662122EB4C50.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・待在牠旁邊，理智會慢慢回來。", "", "&a&l出沒&r", "・Level 158、321"]
+	task.6131F95EBDC5BD7A.title: "拍到了"
+	quest.5217A2F72911D24A.title: "燈泡蟲"
+	quest.5217A2F72911D24A.quest_subtitle: "Entity 70"
+	quest.5217A2F72911D24A.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "", "&a&l出沒&r", "・Level 17、38、102、117、148、520、609、701、920"]
+	task.3400F9B51E725DE8.title: "拍到了"
+	quest.5881620F1D27A5B8.title: "深異濃液"
+	quest.5881620F1D27A5B8.quest_subtitle: "Entity 73"
+	quest.5881620F1D27A5B8.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・固定在原地，不會追過來。", "・打中會凋零。", "", "&a&l出沒&r", "・Level 216"]
+	task.1B8FBDA64F4A3C2E.title: "拍到了"
+	quest.79FF32DD5723DCBE.title: "牧蛇"
+	quest.79FF32DD5723DCBE.quest_subtitle: "Entity 75"
+	quest.79FF32DD5723DCBE.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・在地底下跟著你，地面會冒碎屑。不要在同一個地方站太久。", "・不要盯著牠的眼睛看。", "・打中後會恍神。", "", "&a&l出沒&r", "・Level 2、5、20、23、43、44、174、220、571、998"]
+	task.664CFC74249498DA.title: "拍到了"
+	quest.40B3EEEF6D29F290.title: "這你嗎啥啊？"
+	quest.40B3EEEF6D29F290.quest_subtitle: "Entity 76"
+	quest.40B3EEEF6D29F290.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・跟牠說話，偶爾會得到小小的好處。", "・會跟著你走。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 33、103"]
+	task.6AB64605C9003C8E.title: "拍到了"
+	quest.7B6F627194877A8A.title: "擬態客"
+	quest.7B6F627194877A8A.quest_subtitle: "Entity 77"
+	quest.7B6F627194877A8A.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・受傷時對牠按右鍵，牠會幫你治療。", "", "&a&l出沒&r", "・Level 11"]
+	task.06ADF26F6267ED53.title: "拍到了"
+	quest.4F9A543BE80FA758.title: "時之煙縷"
+	quest.4F9A543BE80FA758.quest_subtitle: "Entity 78"
+	quest.4F9A543BE80FA758.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・碰到它會看見過去的事。", "", "&a&l出沒&r", "・Level 158"]
+	task.701FAF0912FC8C68.title: "拍到了"
+	quest.133B000BEB8F1A0D.title: "流浪異人"
+	quest.133B000BEB8F1A0D.quest_subtitle: "Entity 79"
+	quest.133B000BEB8F1A0D.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・可以跟牠買東西。", "", "&a&l出沒&r", "・Level 1、11、540"]
+	task.749CFB85BCCCAD54.title: "拍到了"
+	quest.7ACECB8C72FE20D0.title: "電梯"
+	quest.7ACECB8C72FE20D0.quest_subtitle: "Entity 81"
+	quest.7ACECB8C72FE20D0.quest_desc: ["&6&l碰到牠的時候&r", "・對它按右鍵就會搭上去，它會隨便挑一層放你下來。", "", "&a&l出沒&r", "・Level 118、224、275、522"]
+	task.2FF045D03722E84F.title: "拍到了"
+	quest.1D178F4398BA3C8A.title: "隱士"
+	quest.1D178F4398BA3C8A.quest_subtitle: "Entity 83"
+	quest.1D178F4398BA3C8A.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會先站著看你一陣子才動手，趁這時候走開。", "・會從遠處攻擊，找東西擋住自己。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 3、5、7、8"]
+	task.1322AA6832661FFE.title: "拍到了"
+	quest.6443BBC93D3B9339.title: "拉斯普京·巴塞洛繆國王三世"
+	quest.6443BBC93D3B9339.quest_subtitle: "Entity 84"
+	quest.6443BBC93D3B9339.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・空手可以摸，摸了理智會回來一點。", "・會對付敵對的實體。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 158"]
+	task.24954E49831C1C70.title: "拍到了"
+	quest.3873BCB687A51915.title: "未命名項目"
+	quest.3873BCB687A51915.quest_subtitle: "Entity 87"
+	quest.3873BCB687A51915.quest_desc: ["&6&l碰到牠的時候&r", "・怕人，看到你就躲。站遠一點、用長鏡頭拍。", "・發現你會尖叫，附近的敵對實體都會過來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.43C8A54401024ACB.title: "拍到了"
+	quest.5137B05E618052BC.title: "機器人視界"
+	quest.5137B05E618052BC.quest_subtitle: "Entity 88"
+	quest.5137B05E618052BC.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・對牠按右鍵，牠會帶你去出口。", "", "&a&l出沒&r", "・Level 17、38、102、117、520、701、920"]
+	task.4F2D27FA2510F00B.title: "拍到了"
+	quest.737305BF1DD48C42.title: "肉蛻"
+	quest.737305BF1DD48C42.quest_subtitle: "Entity 89"
+	quest.737305BF1DD48C42.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・被打中會虛弱、餓得特別快。", "・打中會中毒。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.13280A9C870E632A.title: "拍到了"
+	quest.4B549D7EC8282AB8.title: "鋼皮"
+	quest.4B549D7EC8282AB8.quest_subtitle: "Entity 90"
+	quest.4B549D7EC8282AB8.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・對牠按右鍵，會讓你飄起來一小段時間。", "・一般的攻擊幾乎傷不了牠。", "", "&a&l出沒&r", "・Level 226、997"]
+	task.7796E44E1152D61E.title: "拍到了"
+	quest.3573CD11359E9F8D.title: "Ferren"
+	quest.3573CD11359E9F8D.quest_subtitle: "Entity 92"
+	quest.3573CD11359E9F8D.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會跟著你走。", "・空手可以摸，摸了理智會回來一點。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 1、2、7、8、29、205、207、230"]
+	task.127DF89B89ABDFB5.title: "拍到了"
+	quest.01419FBC29DD373F.title: "夜隨 夜萃"
+	quest.01419FBC29DD373F.quest_subtitle: "Entity 93"
+	quest.01419FBC29DD373F.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會爬牆，站高沒有用。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 480"]
+	task.46175DCE5BAB7242.title: "拍到了"
+	quest.7D464F4D48776455.title: "現實之蟲"
+	quest.7D464F4D48776455.quest_subtitle: "Entity 95"
+	quest.7D464F4D48776455.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "", "&a&l出沒&r", "・Level 204、540"]
+	task.152A8566D11B6661.title: "拍到了"
+	quest.6CE87DD3B3117CF3.title: "鄰里守望"
+	quest.6CE87DD3B3117CF3.quest_subtitle: "Entity 96"
+	quest.6CE87DD3B3117CF3.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・眼睛會射出光束，照到你兩秒就會動手。離開光束就沒事。", "・發現你會尖叫，附近的敵對實體都會過來。", "", "&a&l出沒&r", "・Level 9、112、113"]
+	task.13EC2373B91DF6DC.title: "拍到了"
+	quest.68A97C7A543599CF.title: "尖噬怪"
+	quest.68A97C7A543599CF.quest_subtitle: "Entity 97"
+	quest.68A97C7A543599CF.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・靠聲音找人。潛行走路沒有聲音，丟個東西可以引開牠。", "", "&a&l出沒&r", "・Level 910"]
+	task.23284BE0685FB38B.title: "拍到了"
+	quest.746C9A2FB324D499.title: "遊戲大師"
+	quest.746C9A2FB324D499.quest_subtitle: "Entity 99"
+	quest.746C9A2FB324D499.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會找你玩遊戲。贏了有獎品，輸了會痛。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 158、444"]
+	task.4FFDF0E8F4995ECA.title: "拍到了"
+	quest.2F2388EF741FA79B.title: "她是一臺推土機"
+	quest.2F2388EF741FA79B.quest_subtitle: "Entity 100"
+	quest.2F2388EF741FA79B.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・你沒在看的時候，它會換位置。", "・一般的攻擊幾乎傷不了牠。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 184"]
+	task.6C22DF358E2300BD.title: "拍到了"
+	quest.1658D1B68E6EE529.title: "扈從"
+	quest.1658D1B68E6EE529.quest_subtitle: "Entity 101"
+	quest.1658D1B68E6EE529.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會對付敵對的實體。", "・會跟著你走。", "・很耐打。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.7EA6C34D18509291.title: "拍到了"
+	quest.5E0E9537C9D1F5A6.title: "無頭獵手"
+	quest.5E0E9537C9D1F5A6.quest_subtitle: "Entity 102"
+	quest.5E0E9537C9D1F5A6.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會先站著看你一陣子才動手，趁這時候走開。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 287"]
+	task.6D82894188C697C5.title: "拍到了"
+	quest.756E6E44C07C7680.title: "Photoshop"
+	quest.756E6E44C07C7680.quest_subtitle: "Entity 104"
+	quest.756E6E44C07C7680.quest_desc: ["&6&l碰到牠的時候&r", "・不會動，但是靠太近就會受傷。", "・手上拿著東西給牠，就能打發牠。", "・別踏進它畫出來的黑框。", "", "&a&l出沒&r", "・Level 158、586"]
+	task.6FBC16F694DFF67F.title: "拍到了"
+	quest.40057AE2164643FC.title: "Festa！！"
+	quest.40057AE2164643FC.quest_subtitle: "Entity 109"
+	quest.40057AE2164643FC.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會對付敵對的實體。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 26"]
+	task.1835FC1C9D6A2476.title: "拍到了"
+	quest.0666438BC7CEA246.title: "食肉氣球"
+	quest.0666438BC7CEA246.quest_subtitle: "Entity 110"
+	quest.0666438BC7CEA246.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・靠近會被吸過去。潛行可以抵抗大部分的力道。", "・打中會中毒。", "", "&a&l出沒&r", "・Level 26"]
+	task.32893A84B1E822EC.title: "拍到了"
+	quest.43336F4AADD067D8.title: "管家"
+	quest.43336F4AADD067D8.quest_subtitle: "Entity 111"
+	quest.43336F4AADD067D8.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・打中後眼前會變黑。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 5"]
+	task.2232FBA2D55FD801.title: "拍到了"
+	quest.26EAAAA8D3D8A340.title: "惡魂"
+	quest.26EAAAA8D3D8A340.quest_subtitle: "Entity 112"
+	quest.26EAAAA8D3D8A340.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會穿牆。躲進房間沒有用。", "・打中會凋零。", "", "&a&l出沒&r", "・Level 94"]
+	task.7236D2D40AF20883.title: "拍到了"
+	quest.2330C3E41A0E4E02.title: "沉思寵物石"
+	quest.2330C3E41A0E4E02.quest_subtitle: "Entity 113"
+	quest.2330C3E41A0E4E02.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・待在牠旁邊，理智會慢慢回來。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.7A4ACDEE3028569C.title: "拍到了"
+	quest.5250D86C77DDA973.title: "洛特卡"
+	quest.5250D86C77DDA973.quest_subtitle: "Entity 114"
+	quest.5250D86C77DDA973.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・每天會送你一樣東西。", "・待在牠旁邊，理智會慢慢回來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 571"]
+	task.5047D83D59E759F1.title: "拍到了"
+	quest.44DE9BBF359C1CCE.title: "牙醫"
+	quest.44DE9BBF359C1CCE.quest_subtitle: "Entity 116"
+	quest.44DE9BBF359C1CCE.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・被打中會牙痛，餓得快、動作慢。", "", "&a&l出沒&r", "・Level 17、38、82、102、117、220、520、701、920"]
+	task.2B758377FE2B9499.title: "拍到了"
+	quest.2925D115EC15A0EA.title: "殺戮機器"
+	quest.2925D115EC15A0EA.quest_subtitle: "Entity 120"
+	quest.2925D115EC15A0EA.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會從遠處攻擊，找東西擋住自己。", "・很耐打。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.17D4CE754C6664D3.title: "拍到了"
+	quest.3A3C369BC8BB9573.title: "骨盜"
+	quest.3A3C369BC8BB9573.quest_subtitle: "Entity 121"
+	quest.3A3C369BC8BB9573.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "・不要盯著牠的眼睛看。", "", "&a&l出沒&r", "・Level 197、204、220、705、859"]
+	task.5181935444CDCE74.title: "拍到了"
+	quest.33D71A5984B72939.title: "記憶商人"
+	quest.33D71A5984B72939.quest_subtitle: "Entity 124"
+	quest.33D71A5984B72939.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 9、227"]
+	task.2E388D65690787A0.title: "拍到了"
+	quest.7135A6ACA368E896.title: "稻草人"
+	quest.7135A6ACA368E896.quest_subtitle: "Entity 126"
+	quest.7135A6ACA368E896.quest_desc: ["&6&l碰到牠的時候&r", "・有人看著時完全不動，一移開視線就靠近。看著牠，倒退著走。", "・你沒在看的時候，它會換位置。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.679B553C9EB70143.title: "拍到了"
+	quest.0112F7BE0114922D.title: "看門人"
+	quest.0112F7BE0114922D.quest_subtitle: "Entity 131"
+	quest.0112F7BE0114922D.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・對牠按右鍵，牠會帶你去出口。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 5"]
+	task.2D441AEE48057638.title: "拍到了"
+	quest.6DB7A207E828F61C.title: "電視腦袋"
+	quest.6DB7A207E828F61C.quest_subtitle: "Entity 132"
+	quest.6DB7A207E828F61C.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "", "&a&l出沒&r", "・Level 481"]
+	task.0E55E79E11F28527.title: "拍到了"
+	quest.55D4B616D4CE61CC.title: "信使"
+	quest.55D4B616D4CE61CC.quest_subtitle: "Entity 133"
+	quest.55D4B616D4CE61CC.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會跟著你走。", "・每天會送你一樣東西。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 11、186、906"]
+	task.3E53C8B43D63C031.title: "拍到了"
+	quest.570BB0D79D00DA5A.title: "恐懼蜈蚣"
+	quest.570BB0D79D00DA5A.quest_subtitle: "Entity 134"
+	quest.570BB0D79D00DA5A.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "・會爬牆，站高沒有用。", "・打中後眼前會變黑。", "", "&a&l出沒&r", "・Level 148、365"]
+	task.2A44022C62EF4783.title: "拍到了"
+	quest.41E7F5E10B231888.title: "行李員"
+	quest.41E7F5E10B231888.quest_subtitle: "Entity 135"
+	quest.41E7F5E10B231888.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・對牠按右鍵，牠會帶你去出口。", "", "&a&l出沒&r", "・Level 5"]
+	task.59BC3CDABB7FD1A4.title: "拍到了"
+	quest.46E0673758E9D44A.title: "音樂家"
+	quest.46E0673758E9D44A.quest_subtitle: "Entity 137"
+	quest.46E0673758E9D44A.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・牠的音樂會讓附近的敵對實體平靜下來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 128"]
+	task.418276849224B11F.title: "拍到了"
+	quest.421F34396AFAA38D.title: "Blanche"
+	quest.421F34396AFAA38D.quest_subtitle: "Entity 140"
+	quest.421F34396AFAA38D.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・待在牠旁邊，理智會慢慢回來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 153、158、216、222、246、340、731、906"]
+	task.1FFF2AD9633D6610.title: "拍到了"
+	quest.6717BEEA94771F0E.title: "特使"
+	quest.6717BEEA94771F0E.quest_subtitle: "Entity 141"
+	quest.6717BEEA94771F0E.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "・會穿牆。躲進房間沒有用。", "・打中會把你傳走。", "", "&a&l出沒&r", "・Level 598"]
+	task.6E0890DF356F6230.title: "拍到了"
+	quest.5EB07C87BA44D19F.title: "掠奪者雜草"
+	quest.5EB07C87BA44D19F.quest_subtitle: "Entity 143"
+	quest.5EB07C87BA44D19F.quest_desc: ["&6&l碰到牠的時候&r", "・不會動，但是靠太近就會受傷。", "・固定在原地，不會追過來。", "・手很長，隔著幾格就能把你拉過去。", "・打中會變慢。", "", "&a&l出沒&r", "・Level 182、540"]
+	task.4E9CC94B9AA88529.title: "拍到了"
+	quest.172F19517D5484EB.title: "偽皈依者"
+	quest.172F19517D5484EB.quest_subtitle: "Entity 144"
+	quest.172F19517D5484EB.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會從遠處攻擊，找東西擋住自己。", "・打中會變慢。", "", "&a&l出沒&r", "・Level 5、20"]
+	task.4E35B4F90852C029.title: "拍到了"
+	quest.568277E08613BEC5.title: "潛行者"
+	quest.568277E08613BEC5.quest_subtitle: "Entity 150"
+	quest.568277E08613BEC5.quest_desc: ["&6&l碰到牠的時候&r", "・遠遠跟著你，從不動手。待在牠附近理智會慢慢流失。", "・看著你太久會失去耐性，早點離開。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.4F1E6C7B3DE28C55.title: "拍到了"
+	quest.72B0743F4C55AD75.title: "易形複製者"
+	quest.72B0743F4C55AD75.quest_subtitle: "Entity 152"
+	quest.72B0743F4C55AD75.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・會裝成掉在地上的東西。撿之前多看一眼。", "・要靠得很近才會注意到你。", "", "&a&l出沒&r", "・Level 204、480"]
+	task.00870A9985BE3073.title: "拍到了"
+	quest.1013950D7E14E3C3.title: "這肉真黏牙"
+	quest.1013950D7E14E3C3.quest_subtitle: "Entity 155"
+	quest.1013950D7E14E3C3.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・可以咬一口充飢，味道不好。", "", "&a&l出沒&r", "・Level 300"]
+	task.384B96A7D4E0EB88.title: "拍到了"
+	quest.3DA12CDED6AFFE73.title: "跑壘手"
+	quest.3DA12CDED6AFFE73.quest_subtitle: "Entity 157"
+	quest.3DA12CDED6AFFE73.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會直線衝撞。往旁邊閃，別往後退。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.0F23D4359637AD5E.title: "拍到了"
+	quest.4320CAD60CC80768.title: "後室超級英雄"
+	quest.4320CAD60CC80768.quest_subtitle: "Entity 160"
+	quest.4320CAD60CC80768.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會對付敵對的實體。", "・很耐打。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.70FA11AAE41709EB.title: "拍到了"
+	quest.04A68B1CA849B866.title: "猩紅之眼"
+	quest.04A68B1CA849B866.quest_subtitle: "Entity 164"
+	quest.04A68B1CA849B866.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・平常只是看著你，等你受傷或分心才動手。", "・會爬牆，站高沒有用。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.79C19006FC768AFE.title: "拍到了"
+	quest.61EA9613B508B900.title: "裂械"
+	quest.61EA9613B508B900.quest_subtitle: "Entity 166"
+	quest.61EA9613B508B900.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會直線衝撞。往旁邊閃，別往後退。", "・很耐打。", "", "&a&l出沒&r", "・Level 183"]
+	task.54DB6A6B135D2687.title: "拍到了"
+	quest.6B62DCC2356E6B92.title: "派對之主"
+	quest.6B62DCC2356E6B92.quest_subtitle: "Entity 167"
+	quest.6B62DCC2356E6B92.quest_desc: ["&6&l碰到牠的時候&r", "・不會動，但是靠太近就會受傷。", "・手很長，隔著幾格就能把你拉過去。", "・想把你變成牠的同類。", "", "&a&l出沒&r", "・Level 26"]
+	task.50203878E5CCDD5F.title: "拍到了"
+	quest.791545F7ECA1D0EE.title: "BOING！"
+	quest.791545F7ECA1D0EE.quest_subtitle: "Entity 169"
+	quest.791545F7ECA1D0EE.quest_desc: ["&6&l碰到牠的時候&r", "・不會動，但是靠太近就會受傷。", "・打中會沾上孢子。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.718913F27C8F13AA.title: "拍到了"
+	quest.22A6F20A3E737F41.title: "呼喚"
+	quest.22A6F20A3E737F41.quest_subtitle: "Entity 173"
+	quest.22A6F20A3E737F41.quest_desc: ["&6&l碰到牠的時候&r", "・不會動，但是靠太近就會受傷。", "・會裝成掉在地上的東西。撿之前多看一眼。", "・碰到它會被帶走。", "", "&a&l出沒&r", "・Level 153、294"]
+	task.2261179A15E49B87.title: "拍到了"
+	quest.6F883C7FC2C21410.title: "織網者"
+	quest.6F883C7FC2C21410.quest_subtitle: "Entity 175"
+	quest.6F883C7FC2C21410.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・每天會送你一樣東西。", "・待在牠旁邊，理智會慢慢回來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 244"]
+	task.45AF99E9CE8C9497.title: "拍到了"
+	quest.74E24CAEE6578A1A.title: "Berry"
+	quest.74E24CAEE6578A1A.quest_subtitle: "Entity 180"
+	quest.74E24CAEE6578A1A.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・空手可以摸，摸了理智會回來一點。", "・會跟著你走。", "・待在牠旁邊，理智會慢慢回來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 181"]
+	task.22957F84F96518BA.title: "拍到了"
+	quest.55B50D5A8DBFD4E1.title: "蒙面信使"
+	quest.55B50D5A8DBFD4E1.quest_subtitle: "Entity 182"
+	quest.55B50D5A8DBFD4E1.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・每天會送你一樣東西。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.2A3BCDB98CDA69DD.title: "拍到了"
+	quest.0CF5E75D64D36654.title: "喜劇演員"
+	quest.0CF5E75D64D36654.quest_subtitle: "Entity 185"
+	quest.0CF5E75D64D36654.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・會講笑話，通常讓人心情變好。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 5"]
+	task.30221AA677FD61A4.title: "拍到了"
+	quest.4C7FFBD197B8B03C.title: "搖滾明星"
+	quest.4C7FFBD197B8B03C.quest_subtitle: "Entity 186"
+	quest.4C7FFBD197B8B03C.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・音樂太大聲，會把別的東西引過來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.29C32430B96A2DF9.title: "拍到了"
+	quest.339959904305CBD9.title: "僕從"
+	quest.339959904305CBD9.quest_subtitle: "Entity 187"
+	quest.339959904305CBD9.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・發現你會嚎叫，把同類都叫過來。", "", "&a&l出沒&r", "・Level 127、220、598"]
+	task.0B91664F594AFCD7.title: "拍到了"
+	quest.6BF5D072554EE2D3.title: "黑衣人"
+	quest.6BF5D072554EE2D3.quest_subtitle: "Entity 190"
+	quest.6BF5D072554EE2D3.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・不要盯著牠的眼睛看。", "・打中後會恍神。", "", "&a&l出沒&r", "・Level 234、246、365、710"]
+	task.2A1386081BA64E72.title: "拍到了"
+	quest.431D9EF18E5B1347.title: "欺詐鳥"
+	quest.431D9EF18E5B1347.quest_subtitle: "Entity 192"
+	quest.431D9EF18E5B1347.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・會搶走你手上的東西然後逃跑。追上牠就拿得回來。", "", "&a&l出沒&r", "・Level 2、11"]
+	task.4544DFD66A59F5E8.title: "拍到了"
+	quest.54E18F369638A87C.title: "殘垣子裔"
+	quest.54E18F369638A87C.quest_subtitle: "Entity 196"
+	quest.54E18F369638A87C.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・待在牠旁邊，理智會慢慢回來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 1"]
+	task.0AB4B394C54F0DB5.title: "拍到了"
+	quest.675A53AD0F111E02.title: "爵士腦"
+	quest.675A53AD0F111E02.quest_subtitle: "Entity 197"
+	quest.675A53AD0F111E02.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・牠的音樂讓人心情變好。", "", "&a&l出沒&r", "・Level 204、480"]
+	task.6D5513D7FFC9D582.title: "拍到了"
+	quest.0255F3CBEA7F7FFB.title: "毛絨恐龍"
+	quest.0255F3CBEA7F7FFB.quest_subtitle: "Entity 198"
+	quest.0255F3CBEA7F7FFB.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・對牠按右鍵，牠會帶你去出口。", "・待在牠旁邊，理智會慢慢回來。", "・空手可以摸，摸了理智會回來一點。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 18、628"]
+	task.715C494E3FE3F53D.title: "拍到了"
+	quest.17AAD5C9B384A3F5.title: "遊戲玩家"
+	quest.17AAD5C9B384A3F5.quest_subtitle: "Entity 199"
+	quest.17AAD5C9B384A3F5.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・每天會送你一樣東西。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 107"]
+	task.64199660C6CD1851.title: "拍到了"
+	quest.35A29F258C236C42.title: "我的朋友"
+	quest.35A29F258C236C42.quest_subtitle: "Entity 200"
+	quest.35A29F258C236C42.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・受傷時對牠按右鍵，牠會幫你治療。", "・待在牠旁邊，理智會慢慢回來。", "・會跟著你走。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.4F1DF1A6CEB0D676.title: "拍到了"
+	quest.31E8BD508D1CE9BC.title: "藍環鹿"
+	quest.31E8BD508D1CE9BC.quest_subtitle: "Entity 201"
+	quest.31E8BD508D1CE9BC.quest_desc: ["&6&l碰到牠的時候&r", "・怕人，看到你就躲。站遠一點、用長鏡頭拍。", "・有人靠近時身上會發光。", "", "&a&l出沒&r", "・Level 33"]
+	task.4791AE0CF7A24829.title: "拍到了"
+	quest.449F63E9074D98A1.title: "雙叉矛魔使"
+	quest.449F63E9074D98A1.quest_subtitle: "Entity 202"
+	quest.449F63E9074D98A1.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會直線衝撞。往旁邊閃，別往後退。", "・會朝你丟東西。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 466"]
+	task.7F4B9FD28CEB7F78.title: "拍到了"
+	quest.3ABCC882B67516BC.title: "鬼伴"
+	quest.3ABCC882B67516BC.quest_subtitle: "Entity 204"
+	quest.3ABCC882B67516BC.quest_desc: ["&6&l碰到牠的時候&r", "・遠遠跟著你，從不動手。待在牠附近理智會慢慢流失。", "・會打扮成別的樣子混在人群裡。&e用相機拍牠，照片不會騙人。&r", "", "&a&l出沒&r", "・Level 1"]
+	task.3F2AD21F6F1C7FEC.title: "拍到了"
+	quest.71FD5584634E1935.title: "浪引"
+	quest.71FD5584634E1935.quest_subtitle: "Entity 207"
+	quest.71FD5584634E1935.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・對牠按右鍵，牠會帶你去找箱子。", "・看到你會主動替你帶路。", "", "&a&l出沒&r", "・Level 422"]
+	task.12766F748C860703.title: "拍到了"
+	quest.6B58125D2FC9C0F5.title: "內鬼"
+	quest.6B58125D2FC9C0F5.quest_subtitle: "Entity 210"
+	quest.6B58125D2FC9C0F5.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・會打扮成別的樣子混在人群裡。&e用相機拍牠，照片不會騙人。&r", "", "&a&l出沒&r", "・Level 1、11"]
+	task.4FC3B962EDCFBD42.title: "拍到了"
+	quest.1B531591CA8D4C9B.title: "青銅建造者"
+	quest.1B531591CA8D4C9B.quest_subtitle: "Entity 215"
+	quest.1B531591CA8D4C9B.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・每天會送你一樣東西。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.1E5F064B838AB52E.title: "拍到了"
+	quest.05BAB7563C85443B.title: "源始神子之化形"
+	quest.05BAB7563C85443B.quest_subtitle: "Entity 216"
+	quest.05BAB7563C85443B.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・待在牠旁邊，理智會慢慢回來。", "", "&a&l出沒&r", "・Level 1、11"]
+	task.64DBF8339EB3C1B4.title: "拍到了"
+	quest.31507A458AC51965.title: "喵師"
+	quest.31507A458AC51965.quest_subtitle: "Entity 220"
+	quest.31507A458AC51965.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・餵牠任何食物就會變成朋友。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.0F6B88959E2B2A36.title: "拍到了"
+	quest.23C981D473C695B4.title: "噬靈人"
+	quest.23C981D473C695B4.quest_subtitle: "Entity 222"
+	quest.23C981D473C695B4.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・發現你會尖叫，附近的敵對實體都會過來。", "・打中會掉理智。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.65DDA12730B0315C.title: "拍到了"
+	quest.24068D42AF8C14B0.title: "律法之鴉"
+	quest.24068D42AF8C14B0.quest_subtitle: "Entity 226"
+	quest.24068D42AF8C14B0.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・傷害過無辜的實體，它就會來找你。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.056AB29B247BD58B.title: "拍到了"
+	quest.7C1B95A9D2241AE6.title: "模型戰鬥機"
+	quest.7C1B95A9D2241AE6.quest_subtitle: "Entity 227"
+	quest.7C1B95A9D2241AE6.quest_desc: ["&6&l碰到牠的時候&r", "・一小群一起來。退到窄的地方，一次面對一隻。", "・會從遠處攻擊，找東西擋住自己。", "", "&a&l出沒&r", "・Level 197、277"]
+	task.6E4A7A4B0AEA3329.title: "拍到了"
+	quest.70DFFD26F8FB67B1.title: "兜帽商人"
+	quest.70DFFD26F8FB67B1.quest_subtitle: "Entity 230"
+	quest.70DFFD26F8FB67B1.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "", "&a&l出沒&r", "・Level 230"]
+	task.5B50E154D4A5B5B5.title: "拍到了"
+	quest.7A8D7CA911CF12B6.title: "搬運工"
+	quest.7A8D7CA911CF12B6.quest_subtitle: "Entity 231"
+	quest.7A8D7CA911CF12B6.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會朝你丟東西。", "・很耐打。", "", "&a&l出沒&r", "・Level 230、902"]
+	task.2651F61DF8370137.title: "拍到了"
+	quest.18B94EA0DF20BDC5.title: "水鬼"
+	quest.18B94EA0DF20BDC5.quest_subtitle: "Entity 232"
+	quest.18B94EA0DF20BDC5.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・在水裡快得多，抓到會讓你溺水。別在水邊跟牠耗。", "", "&a&l出沒&r", "・Level 34、43、230"]
+	task.6439613E93FE6130.title: "拍到了"
+	quest.728BCA8E5A9A008E.title: "無謂敵意"
+	quest.728BCA8E5A9A008E.quest_subtitle: "Entity 234"
+	quest.728BCA8E5A9A008E.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會打扮成別的樣子混在人群裡。&e用相機拍牠，照片不會騙人。&r", "", "&a&l出沒&r", "・Level 218、831"]
+	task.3670F585294FB58D.title: "拍到了"
+	quest.3BEFEFAA880A81B4.title: "輪族"
+	quest.3BEFEFAA880A81B4.quest_subtitle: "Entity 250"
+	quest.3BEFEFAA880A81B4.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・可以騎。對牠按右鍵。", "・受傷時對牠按右鍵，牠會幫你治療。", "", "&a&l出沒&r", "・Level 216"]
+	task.4DF3751DC5454C8E.title: "拍到了"
+	quest.4C48BF9285E33D59.title: "飛鯊"
+	quest.4C48BF9285E33D59.quest_subtitle: "Entity 283"
+	quest.4C48BF9285E33D59.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "", "&a&l出沒&r", "・Level 7、29"]
+	task.345F87CBE5F2FD10.title: "拍到了"
+	quest.58FCB698630FFD19.title: "克拉肯"
+	quest.58FCB698630FFD19.quest_subtitle: "Entity 299"
+	quest.58FCB698630FFD19.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 29"]
+	task.6961AD175E27C488.title: "拍到了"
+	quest.65D883ECA5A162BA.title: "冥火蝶"
+	quest.65D883ECA5A162BA.quest_subtitle: "Entity 315"
+	quest.65D883ECA5A162BA.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・身體很燙，站太近會著火。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.3378F802BE9F1239.title: "拍到了"
+	quest.0661BC2582BE80C1.title: "依擁之魘"
+	quest.0661BC2582BE80C1.quest_subtitle: "Entity 326"
+	quest.0661BC2582BE80C1.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・手很長，隔著幾格就能把你拉過去。", "", "&a&l出沒&r", "・Level 33、151"]
+	task.6158F69DFEA3FF49.title: "拍到了"
+	quest.7B4DCFF55DFA1F01.title: "技工"
+	quest.7B4DCFF55DFA1F01.quest_subtitle: "Entity 332"
+	quest.7B4DCFF55DFA1F01.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・每天會送你一樣東西。", "", "&a&l出沒&r", "・Level 11"]
+	task.7953B7E437C491F6.title: "拍到了"
+	quest.1ECEDB744CC24D03.title: "月兔"
+	quest.1ECEDB744CC24D03.quest_subtitle: "Entity 346"
+	quest.1ECEDB744CC24D03.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・待在牠旁邊，理智會慢慢回來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.462EA38F00F52A3A.title: "拍到了"
+	quest.2212B51BBB16B971.title: "盲知"
+	quest.2212B51BBB16B971.quest_subtitle: "Entity 365"
+	quest.2212B51BBB16B971.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・別用金屬武器打它，會觸電。", "", "&a&l出沒&r", "・Level 234、365"]
+	task.28C666D46A3CA56B.title: "拍到了"
+	quest.5D5B7F7514C8190E.title: "行政哨兵構體"
+	quest.5D5B7F7514C8190E.quest_subtitle: "Entity 380"
+	quest.5D5B7F7514C8190E.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・一般的攻擊幾乎傷不了牠。", "・傷害過無辜的實體，它就會來找你。", "", "&a&l出沒&r", "・Level 214、216、600、678、812、910"]
+	task.0CC5EB767A2E7F78.title: "拍到了"
+	quest.084A5A1111DC9513.title: "狂獵"
+	quest.084A5A1111DC9513.quest_subtitle: "Entity 398"
+	quest.084A5A1111DC9513.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・發現你會嚎叫，把同類都叫過來。", "・會直線衝撞。往旁邊閃，別往後退。", "", "&a&l出沒&r", "・Level 398"]
+	task.0D7B005395DAE9B9.title: "拍到了"
+	quest.2890A6EFC85B39C0.title: "歷史學家"
+	quest.2890A6EFC85B39C0.quest_subtitle: "Entity 440"
+	quest.2890A6EFC85B39C0.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・不要盯著牠的眼睛看。", "・打中會看不見。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 718"]
+	task.482FC361B711854F.title: "拍到了"
+	quest.044184F864D13CEB.title: "霜野豬"
+	quest.044184F864D13CEB.quest_subtitle: "Entity 456"
+	quest.044184F864D13CEB.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・會直線衝撞。往旁邊閃，別往後退。", "", "&a&l出沒&r", "・Level 859"]
+	task.219D598C77F87F66.title: "拍到了"
+	quest.5A814C9CF1727764.title: "職員"
+	quest.5A814C9CF1727764.quest_subtitle: "Entity 467"
+	quest.5A814C9CF1727764.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "", "&a&l出沒&r", "・Level 70"]
+	task.364E1EC96A4289A3.title: "拍到了"
+	quest.21618E0EDD042E12.title: "羽蛻之士"
+	quest.21618E0EDD042E12.quest_subtitle: "Entity 471"
+	quest.21618E0EDD042E12.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・待在牠旁邊，理智會慢慢回來。", "・受傷時對牠按右鍵，牠會幫你治療。", "・每天會送你一樣東西。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.210B6AFB97D58D94.title: "拍到了"
+	quest.4B529FB9E6F681A2.title: "伏特"
+	quest.4B529FB9E6F681A2.quest_subtitle: "Entity 503"
+	quest.4B529FB9E6F681A2.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會從遠處攻擊，找東西擋住自己。", "・一般的攻擊幾乎傷不了牠。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.28F7D10CA8C3C4F8.title: "拍到了"
+	quest.4FEE23FEF55B12FB.title: "孤獨稻草人"
+	quest.4FEE23FEF55B12FB.quest_subtitle: "Entity 555"
+	quest.4FEE23FEF55B12FB.quest_desc: ["&6&l碰到牠的時候&r", "・有人看著時完全不動，一移開視線就靠近。看著牠，倒退著走。", "・別的敵對實體怕它，待在旁邊很安全。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 170"]
+	task.6DA68EF533A33088.title: "拍到了"
+	quest.0E3E28CDA5AD7520.title: "刺劍水母"
+	quest.0E3E28CDA5AD7520.quest_subtitle: "Entity 600"
+	quest.0E3E28CDA5AD7520.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・打中會中毒。", "", "&a&l出沒&r", "・Level 129、544、904"]
+	task.280A3AEB7714EEF5.title: "拍到了"
+	quest.7967C13456D8680F.title: "索菈里斯"
+	quest.7967C13456D8680F.quest_subtitle: "Entity 700"
+	quest.7967C13456D8680F.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・待在牠旁邊，理智會慢慢回來。", "・身體很燙，站太近會著火。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 51、78、217、599"]
+	task.6459C18DE39481AE.title: "拍到了"
+	quest.5C2CF1CB5B4A0B07.title: "判官"
+	quest.5C2CF1CB5B4A0B07.quest_subtitle: "Entity 740"
+	quest.5C2CF1CB5B4A0B07.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・傷害過無辜的實體，它就會來找你。", "・一般的攻擊幾乎傷不了牠。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 11、230"]
+	task.1929B32F09966EB1.title: "拍到了"
+	quest.724D3DA4833D8514.title: "狂野圾車"
+	quest.724D3DA4833D8514.quest_subtitle: "Entity 776"
+	quest.724D3DA4833D8514.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會直線衝撞。往旁邊閃，別往後退。", "・很耐打。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.60C73D41D0DA8C89.title: "拍到了"
+	quest.7B6E6041F4C01333.title: "死靈狂車"
+	quest.7B6E6041F4C01333.quest_subtitle: "Entity 777"
+	quest.7B6E6041F4C01333.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會直線衝撞。往旁邊閃，別往後退。", "・很耐打。", "・打中後眼前會變黑。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.7BEBC6917F7871AF.title: "拍到了"
+	quest.72644E31BBF8C014.title: "廚師"
+	quest.72644E31BBF8C014.quest_subtitle: "Entity 800"
+	quest.72644E31BBF8C014.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・被打中會虛弱、餓得特別快。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 5"]
+	task.469B655708014C41.title: "拍到了"
+	quest.05BA39D2BD8A516B.title: "令人不安之騎師"
+	quest.05BA39D2BD8A516B.quest_subtitle: "Entity 888"
+	quest.05BA39D2BD8A516B.quest_desc: ["&6&l碰到牠的時候&r", "・怕人，看到你就躲。站遠一點、用長鏡頭拍。", "・不要盯著牠的眼睛看。", "・同一層只會有一個。", "", "&a&l出沒&r", "・紀錄沒有寫清楚牠在哪裡。"]
+	task.784465184CAC6540.title: "拍到了"
+	quest.7EE2D08288F9AD0E.title: "九層之靈"
+	quest.7EE2D08288F9AD0E.quest_subtitle: "Entity 900"
+	quest.7EE2D08288F9AD0E.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 9"]
+	task.68C3E683D2F8F56A.title: "拍到了"
+	quest.50CC8329147416A4.title: "Level 532 之神"
+	quest.50CC8329147416A4.quest_subtitle: "Entity 987"
+	quest.50CC8329147416A4.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "・待在附近會掉理智。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 532"]
+	task.3DB5CCB5926818DC.title: "拍到了"
+	quest.144337BC1496BA8F.title: "七層之物"
+	quest.144337BC1496BA8F.quest_subtitle: "沒有編號"
+	quest.144337BC1496BA8F.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 7"]
+	task.245C350D6A172D81.title: "拍到了"
+	quest.528F7ECC4CED43DE.title: "月蟎"
+	quest.528F7ECC4CED43DE.quest_subtitle: "沒有編號"
+	quest.528F7ECC4CED43DE.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "", "&a&l出沒&r", "・Level 24"]
+	task.224CD6B8FD963914.title: "拍到了"
+	quest.322360295BA7C2ED.title: "記憶潛伏者"
+	quest.322360295BA7C2ED.quest_subtitle: "沒有編號"
+	quest.322360295BA7C2ED.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・手很長，隔著幾格就能把你拉過去。", "・被打中會忘掉一些事：掉一級經驗。", "・打中後會恍神。", "・待在附近會掉理智。", "", "&a&l出沒&r", "・Level 30"]
+	task.2B1169D073DA5F8B.title: "拍到了"
+	quest.197FC83370027C4A.title: "教練"
+	quest.197FC83370027C4A.quest_subtitle: "沒有編號"
+	quest.197FC83370027C4A.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 31"]
+	task.32D511B2E740AFA0.title: "拍到了"
+	quest.476B14A19F55E132.title: "骷髏女皇"
+	quest.476B14A19F55E132.quest_subtitle: "沒有編號"
+	quest.476B14A19F55E132.quest_desc: ["&6&l碰到牠的時候&r", "・遠遠跟著你，從不動手。待在牠附近理智會慢慢流失。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 32"]
+	task.2A8AE54F20C2311C.title: "拍到了"
+	quest.579D6B4B880312C3.title: "Pat"
+	quest.579D6B4B880312C3.quest_subtitle: "沒有編號"
+	quest.579D6B4B880312C3.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 40"]
+	task.7EE700F9AA5655FF.title: "拍到了"
+	quest.225457C60B3EE6F5.title: "膠原利維坦"
+	quest.225457C60B3EE6F5.quest_subtitle: "沒有編號"
+	quest.225457C60B3EE6F5.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "", "&a&l出沒&r", "・Level 41"]
+	task.45B9EE7765AB0ECD.title: "拍到了"
+	quest.35B0F3A4AEF7D0D9.title: "沙靈"
+	quest.35B0F3A4AEF7D0D9.quest_subtitle: "沒有編號"
+	quest.35B0F3A4AEF7D0D9.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・被打中會看不見。", "", "&a&l出沒&r", "・Level 46"]
+	task.36FA9A088A8AAEAB.title: "拍到了"
+	quest.379108B038CD68F4.title: "偵察狼"
+	quest.379108B038CD68F4.quest_subtitle: "沒有編號"
+	quest.379108B038CD68F4.quest_desc: ["&6&l碰到牠的時候&r", "・遠遠跟著你，從不動手。待在牠附近理智會慢慢流失。", "", "&a&l出沒&r", "・Level 47"]
+	task.6FA37430BDDA5245.title: "拍到了"
+	quest.0002D53901955C7F.title: "畫家"
+	quest.0002D53901955C7F.quest_subtitle: "沒有編號"
+	quest.0002D53901955C7F.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・每天會送你一樣東西。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 57"]
+	task.5E4829893AF82AAF.title: "拍到了"
+	quest.3593973ED6D8378E.title: "球童"
+	quest.3593973ED6D8378E.quest_subtitle: "沒有編號"
+	quest.3593973ED6D8378E.quest_desc: ["&6&l碰到牠的時候&r", "・怕人，看到你就躲。站遠一點、用長鏡頭拍。", "", "&a&l出沒&r", "・Level 61"]
+	task.6352466299C022E8.title: "拍到了"
+	quest.2502BE327084D108.title: "潛伏者"
+	quest.2502BE327084D108.quest_subtitle: "沒有編號"
+	quest.2502BE327084D108.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・怕光。拿著光源照牠，牠會逃。", "・會爬牆，站高沒有用。", "", "&a&l出沒&r", "・Level 64"]
+	task.0BE3481732645231.title: "拍到了"
+	quest.364DA92B5857BE39.title: "血蜈蚣"
+	quest.364DA92B5857BE39.quest_subtitle: "沒有編號"
+	quest.364DA92B5857BE39.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "", "&a&l出沒&r", "・Level 65"]
+	task.46931575A46F8699.title: "拍到了"
+	quest.4CF27CFD2750BC91.title: "Nguithr'xurh 女王"
+	quest.4CF27CFD2750BC91.quest_subtitle: "沒有編號"
+	quest.4CF27CFD2750BC91.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 77"]
+	task.28CB20DB2D6899E4.title: "拍到了"
+	quest.73301A9A139E4E50.title: "模糊的居民"
+	quest.73301A9A139E4E50.quest_subtitle: "沒有編號"
+	quest.73301A9A139E4E50.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "", "&a&l出沒&r", "・Level 80"]
+	task.22B7ADD78F378B62.title: "拍到了"
+	quest.2C0311652E8FEA97.title: "機器寵物"
+	quest.2C0311652E8FEA97.quest_subtitle: "沒有編號"
+	quest.2C0311652E8FEA97.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・發現你會嚎叫，把同類都叫過來。", "", "&a&l出沒&r", "・Level 85"]
+	task.09C05C292673CEB3.title: "拍到了"
+	quest.333BE93959FEC2B7.title: "食屍鬼"
+	quest.333BE93959FEC2B7.quest_subtitle: "沒有編號"
+	quest.333BE93959FEC2B7.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・固定在原地，不會追過來。", "・打中會變慢。", "", "&a&l出沒&r", "・Level 97"]
+	task.4F664323930C8E69.title: "拍到了"
+	quest.02738DBAB8C5F5DE.title: "失焦的客人"
+	quest.02738DBAB8C5F5DE.quest_subtitle: "沒有編號"
+	quest.02738DBAB8C5F5DE.quest_desc: ["&6&l碰到牠的時候&r", "・不會動。", "", "&a&l出沒&r", "・Level 98"]
+	task.076698B8532AE8B7.title: "拍到了"
+	quest.5896211E2CA7FAF8.title: "食屍鬼鎮民"
+	quest.5896211E2CA7FAF8.quest_subtitle: "沒有編號"
+	quest.5896211E2CA7FAF8.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・可以跟牠買東西。", "", "&a&l出沒&r", "・Level 99"]
+	task.3AD73ED629084EE9.title: "拍到了"
+	quest.78491C963DE76BF8.title: "小小"
+	quest.78491C963DE76BF8.quest_subtitle: "沒有編號"
+	quest.78491C963DE76BF8.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 7"]
+	task.32AAFD1F48EB3073.title: "拍到了"
+	quest.4832EF870CA32512.title: "紫眸者"
+	quest.4832EF870CA32512.quest_subtitle: "沒有編號"
+	quest.4832EF870CA32512.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "", "&a&l出沒&r", "・Level 121"]
+	task.55D6CAA871D58D08.title: "拍到了"
+	quest.1CADF0DB8FC0A61F.title: "躍鵝"
+	quest.1CADF0DB8FC0A61F.quest_subtitle: "沒有編號"
+	quest.1CADF0DB8FC0A61F.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・跳得很高。", "", "&a&l出沒&r", "・Level 121"]
+	task.2F353A12C9338AC2.title: "拍到了"
+	quest.75B16FA419A59F77.title: "貝麗"
+	quest.75B16FA419A59F77.quest_subtitle: "沒有編號"
+	quest.75B16FA419A59F77.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 32"]
+	task.5610499E4991D032.title: "拍到了"
+	quest.4860CE0AFAB4224A.title: "Effulgentine"
+	quest.4860CE0AFAB4224A.quest_subtitle: "沒有編號"
+	quest.4860CE0AFAB4224A.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "・眼睛會射出光束，照到你兩秒就會動手。離開光束就沒事。", "", "&a&l出沒&r", "・Level 144"]
+	task.1566E6D6639931AE.title: "拍到了"
+	quest.1AB18DB363C3075C.title: "熄燈的 Effulgentine"
+	quest.1AB18DB363C3075C.quest_subtitle: "沒有編號"
+	quest.1AB18DB363C3075C.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・發現你會尖叫，附近的敵對實體都會過來。", "", "&a&l出沒&r", "・Level 144"]
+	task.2554F3A11281D8E4.title: "拍到了"
+	quest.0E47D836AC4411E4.title: "壁畫師"
+	quest.0E47D836AC4411E4.quest_subtitle: "沒有編號"
+	quest.0E47D836AC4411E4.quest_desc: ["&6&l碰到牠的時候&r", "・友善。可以走過去，對牠按右鍵試試。", "・同一層只會有一個。", "", "&a&l出沒&r", "・Level 57"]
+	task.28BC3B91A578E171.title: "拍到了"
+	quest.0049E8DE5C2CE31B.title: "棋子"
+	quest.0049E8DE5C2CE31B.quest_subtitle: "沒有編號"
+	quest.0049E8DE5C2CE31B.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "", "&a&l出沒&r", "・Level 157"]
+	task.1F933604C7C36995.title: "拍到了"
+	quest.3ABBB1F753B47039.title: "果嶺維護員"
+	quest.3ABBB1F753B47039.quest_subtitle: "沒有編號"
+	quest.3ABBB1F753B47039.quest_desc: ["&6&l碰到牠的時候&r", "・只是在閒晃，被打就會逃。", "", "&a&l出沒&r", "・Level 61"]
+	task.273D83EA1DA7DBA2.title: "拍到了"
+	quest.4A7AFB9E8FAA7097.title: "草-垛"
+	quest.4A7AFB9E8FAA7097.quest_subtitle: "沒有編號"
+	quest.4A7AFB9E8FAA7097.quest_desc: ["&6&l碰到牠的時候&r", "・遠遠跟著你，從不動手。待在牠附近理智會慢慢流失。", "", "&a&l出沒&r", "・Level 187"]
+	task.589B6E36854A2560.title: "拍到了"
+	quest.56E67B8A6F1F6B32.title: "書寫者"
+	quest.56E67B8A6F1F6B32.quest_subtitle: "沒有編號"
+	quest.56E67B8A6F1F6B32.quest_desc: ["&6&l碰到牠的時候&r", "・遠遠跟著你，從不動手。待在牠附近理智會慢慢流失。", "", "&a&l出沒&r", "・Level 202"]
+	task.1078FEB0ECB64E0A.title: "拍到了"
+	quest.5885C5316136FD51.title: "鏽蝕體"
+	quest.5885C5316136FD51.quest_subtitle: "沒有編號"
+	quest.5885C5316136FD51.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・被打中會虛弱、餓得特別快。", "・打中會中毒。", "", "&a&l出沒&r", "・Level 215"]
+	task.3A6C27AE27CEC4A6.title: "拍到了"
+	quest.2F8E42A80BCD0F93.title: "擬形者"
+	quest.2F8E42A80BCD0F93.quest_subtitle: "沒有編號"
+	quest.2F8E42A80BCD0F93.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・會打扮成別的樣子混在人群裡。&e用相機拍牠，照片不會騙人。&r", "", "&a&l出沒&r", "・Level 234"]
+	task.06FB6BCEE84BD07D.title: "拍到了"
+	quest.67C6583526494C19.title: "園丁"
+	quest.67C6583526494C19.quest_subtitle: "沒有編號"
+	quest.67C6583526494C19.quest_desc: ["&6&l碰到牠的時候&r", "・不惹牠就沒事，打了才會還手。", "", "&a&l出沒&r", "・Level 247"]
+	task.44FFF962CF9ED8C2.title: "拍到了"
+	quest.140EDF1305953D34.title: "幼年無面靈"
+	quest.140EDF1305953D34.quest_subtitle: "沒有編號"
+	quest.140EDF1305953D34.quest_desc: ["&6&l碰到牠的時候&r", "・一動也不動，等你走到很近才撲過來。繞遠一點。", "・靠聲音找人。潛行走路沒有聲音，丟個東西可以引開牠。", "・打一隻，附近的同類會一起上。", "", "&a&l出沒&r", "・Level 253"]
+	task.0B2A45EE4F2F42A4.title: "拍到了"
+	quest.247807B4FCD6156E.title: "追逐者"
+	quest.247807B4FCD6156E.quest_subtitle: "沒有編號"
+	quest.247807B4FCD6156E.quest_desc: ["&6&l碰到牠的時候&r", "・看到你就會追。關門、轉彎、拉開距離，別在死路停下來。", "・你不動，它也不動。", "", "&a&l出沒&r", "・Level 280"]
+	task.69D0C7928C554A0D.title: "拍到了"
+	quest.553F4E56AFB26946.title: "「孩子」"
+	quest.553F4E56AFB26946.quest_subtitle: "沒有編號"
+	quest.553F4E56AFB26946.quest_desc: ["&6&l碰到牠的時候&r", "・有人看著時完全不動，一移開視線就靠近。看著牠，倒退著走。", "・看不到牠的時候會用人聲叫你。別回應、別過去。", "", "&a&l出沒&r", "・Level 298"]
+	task.74492A1A102D2C33.title: "拍到了"
 	quest.234BF76DC230C876.title: "有人在你前面"
 	quest.234BF76DC230C876.quest_subtitle: "撿起第一張紙。"
 	quest.234BF76DC230C876.quest_desc: ["走過&e兩個不同的層&r之後，附近會有紙落地的聲音。找地上微微發亮的地方。", "", "不撿也沒關係。不撿的話，這條主線不會打擾你。", "", "&8手冊第二頁隨時寫著下一步。&r"]
@@ -118,13 +963,17 @@
 	quest.1538DF671EB608EC.quest_subtitle: "做出出口定位器。"
 	quest.1538DF671EB608EC.quest_desc: ["研究 &e3&r 種東西。手電筒、電池、杏仁水都算。", "做好之後，它會指出最近的出口。以後每一層都用得到。"]
 	task.34D175BF6786DA4A.title: "做出出口定位器。"
+	quest.5DA2EF1BA010DB28.title: "照片不會配合它"
+	quest.5DA2EF1BA010DB28.quest_subtitle: "用相機拍下第一張照片。"
+	quest.5DA2EF1BA010DB28.quest_desc: ["相機：&e三個鐵錠、一個玻璃瓶、一顆電池、一個按鈕&r。", "底片：&e鐵粒、紙、骨粉、煤炭&r各一個。&e在背包裡拿起底片，對著相機按右鍵&r就會裝上去。", "", "拿著相機按右鍵舉起來，再按一次就是快門。", "&a每一層、每一種實體，第一次拍到都算一份證據&r，不用沖洗。後面的裝置要有證據才做得出來。", "", "拍到的實體會出現在「實體檔案」那一頁，連同應付牠的方法。"]
+	task.17E815CF5A046AF5.title: "用相機拍下第一張照片。"
 	quest.1A87A8EC9646A593.title: "藏起來的紙"
 	quest.1A87A8EC9646A593.quest_subtitle: "用定位器找到第二張。"
 	quest.1A87A8EC9646A593.quest_desc: ["走過 &e4&r 層之後，定位器會喀喀作響。使用它，跟著箭頭走。"]
 	task.31102A6661604CAC.title: "用定位器找到第二張。"
 	quest.62036D443E6BBE9B.title: "牠們討厭被看見"
 	quest.62036D443E6BBE9B.quest_subtitle: "做出閃光器。"
-	quest.62036D443E6BBE9B.quest_desc: ["研究 &e5&r 種東西。", "它不會傷害任何東西，只會讓牠們停住五秒。五秒夠你走掉了。"]
+	quest.62036D443E6BBE9B.quest_desc: ["研究 &e5&r 種東西，拍到 &e2&r 份證據。", "它不會傷害任何東西，只會讓牠們停住五秒。五秒夠你走掉了。"]
 	task.2E92A63CB7F50A2D.title: "做出閃光器。"
 	quest.7E30AFB9811D6C00.title: "它知道我知道了"
 	quest.7E30AFB9811D6C00.quest_subtitle: "找到第三張。"
@@ -140,7 +989,7 @@
 	task.19085E8428A1AF07.title: "找到第四張。"
 	quest.5843F800EE02A568.title: "釘住一小塊地方"
 	quest.5843F800EE02A568.quest_subtitle: "做出現實錨。"
-	quest.5843F800EE02A568.quest_desc: ["研究 &e7&r 種東西。", "開著的五分鐘裡，理智不會下降，它也看不見你。"]
+	quest.5843F800EE02A568.quest_desc: ["研究 &e7&r 種東西，拍到 &e5&r 份證據。", "開著的五分鐘裡，理智不會下降，它也看不見你。"]
 	task.479A38A060D53F1D.title: "做出現實錨。"
 	quest.62AAD307E648588E.title: "有點眼熟的字跡"
 	quest.62AAD307E648588E.quest_subtitle: "找到第五張。"
@@ -148,7 +997,7 @@
 	task.6C416E0BC3DE2F98.title: "找到第五張。"
 	quest.040788625A95E1C7.title: "一個空的框"
 	quest.040788625A95E1C7.quest_subtitle: "做出折疊門框。"
-	quest.040788625A95E1C7.quest_desc: ["研究 &e9&r 種東西。這是最後一件。"]
+	quest.040788625A95E1C7.quest_desc: ["研究 &e9&r 種東西，拍到 &e8&r 份證據。這是最後一件。"]
 	task.4D10E36EA26C5215.title: "做出折疊門框。"
 	quest.443AA692FCC7D3CA.title: "後室意志"
 	quest.443AA692FCC7D3CA.quest_subtitle: "讓它閉上眼睛。"
